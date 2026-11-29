@@ -9,7 +9,7 @@
 
 ![Power BI dashboard: who drives revenue and which campaign underperformed](docs/dashboard.png)
 
-Interactive file: [`dashboard/Marketing_Intelligence.pbix`](dashboard/Marketing_Intelligence.pbix) (Power BI Desktop). Built on two SQL views from `sql/06_powerbi_views.sql`; the Country slicer filters every visual and subtitle.
+Interactive file: [`dashboard/Marketing_Intelligence.pbix`](dashboard/Marketing_Intelligence.pbix) (Power BI Desktop). Built on two SQL views from `sql/06_powerbi_views.sql`; the Country slicer filters every visual and subtitle. The charts use the free [Deneb](https://deneb-viz.github.io/) custom visual (Vega-Lite); Power BI Desktop offers to install it when you open the file.
 
 ## TL;DR for a busy reader
 
@@ -23,15 +23,25 @@ Interactive file: [`dashboard/Marketing_Intelligence.pbix`](dashboard/Marketing_
 
 **Recommended actions** (hypotheses to test, since the data cannot show cause): protect Champion and Loyal customers before broad discounting; review Campaign 2's targeting and offer before reuse; use RFM as a targeting filter and A/B test it; give At Risk customers a low-cost win-back only.
 
-**Stack:** SQL Server (T-SQL: CTEs, window functions, `CROSS APPLY`, dynamic SQL, star schema) · Power BI (DAX measures, dynamic subtitles)
+**Stack:** SQL Server (T-SQL: CTEs, window functions, `CROSS APPLY`, dynamic SQL, star schema) · Power BI (DAX measures, dynamic subtitles, Deneb custom visuals)
 
-**Contents:** [What this project shows](#what-this-project-shows) · [How to run](#how-to-run) · [Business problem](#business-problem) · [Data source](#data-source) · [Profiling and cleaning](#profiling-and-cleaning) · [Validation](#validation-18-checks-all-pass) · [Data model](#data-model) · [Key findings](#key-findings) · [Recommendations](#recommendations-hypotheses-to-test) · [Limitations](#limitations) · [More screenshots](#more-screenshots)
+**Contents:** [What this project shows](#what-this-project-shows) · [Dashboard](#dashboard) · [How to run](#how-to-run) · [Business problem](#business-problem) · [Data source](#data-source) · [Profiling and cleaning](#profiling-and-cleaning) · [Validation](#validation-18-checks-all-pass) · [Data model](#data-model) · [Key findings](#key-findings) · [Recommendations](#recommendations-hypotheses-to-test) · [Limitations](#limitations) · [More screenshots](#more-screenshots)
 
 ## What this project shows
 
 - **Data quality as a process:** profiling, 7 logged cleaning rules, a rejected-rows table and 18 validation checks. The raw table is never changed.
 - **BI delivery:** a one-page Power BI dashboard (DAX measures, dynamic subtitles) built on SQL views, with every number reconciled to the SQL results.
 - **SQL depth:** CTEs, window functions, `CROSS APPLY` unpivot, dynamic SQL, a star schema with keys, and McNemar's paired test written in T-SQL.
+
+## Dashboard
+
+One page, five panels, all driven by the Country slicer (click a country; click it again, or "Select all", to reset). Every number was checked against the SQL results for the full dataset and for Spain.
+
+- **Revenue is concentrated:** cumulative revenue against customers ranked by spend; 827 customers (37.7%) make 80% of revenue.
+- **Higher-value segments respond more:** final-campaign acceptance by RFM segment (bubble size = customers). Spend is an RFM input, so the response gap is the finding, not the spend axis.
+- **Campaign 2 stands out:** acceptance by campaign, with the gap to Campaign 1 (+113 accepters, assuming the same customers were contacted, which the data does not confirm).
+- **Segment scorecard:** customers, average spend, share of revenue and final-campaign acceptance for the five segments.
+- **Footer:** association, not cause; no cost or targeting data; cleaning reconciliation (2,240 = 2,193 + 47) and the 18/18 validation result.
 
 ## Repository layout
 
@@ -44,7 +54,7 @@ Interactive file: [`dashboard/Marketing_Intelligence.pbix`](dashboard/Marketing_
 │   ├── 04_star_schema_and_rfm.sql   # star schema, RFM, sensitivity check
 │   ├── 05_campaign_analysis.sql     # campaigns, segments, channels, categories, countries
 │   └── 06_powerbi_views.sql         # two views that feed the Power BI dashboard
-├── dashboard/                       # Power BI file (.pbix) and theme
+├── dashboard/                       # Power BI file (.pbix), theme and a backup of the Deneb chart specs
 ├── data/                            # source CSV and data dictionary
 ├── docs/                            # ER diagram, dashboard image, analysis notes
 ├── screenshots/                     # SQL Server query output for every step
@@ -56,7 +66,7 @@ Interactive file: [`dashboard/Marketing_Intelligence.pbix`](dashboard/Marketing_
 1. In SSMS, create the database: `CREATE DATABASE MarketingIntelligence;`
 2. Import `data/marketing_data.csv` (right-click the database, Tasks, Import Flat File). This creates the raw table `marketing_data`. Confirm with `SELECT COUNT(*) FROM marketing_data` (2,240 rows).
 3. Run the scripts in `sql/` in order. Each can be re-run, and none modifies `marketing_data`.
-4. Optional: open `dashboard/Marketing_Intelligence.pbix` in Power BI Desktop (it holds a data snapshot; to refresh, point it at your `MarketingIntelligence` database).
+4. Optional: open `dashboard/Marketing_Intelligence.pbix` in Power BI Desktop (it holds a data snapshot; to refresh, point it at your `MarketingIntelligence` database). The charts use the free Deneb visual, which Power BI Desktop offers to install on first open.
 
 Requires SQL Server 2017 or later (`STRING_AGG`). Column definitions: `data/data_dictionary.csv`.
 
@@ -188,6 +198,6 @@ Both campaigns cover the same customers, so Campaign 1 vs 2 uses McNemar's paire
 
 ## Author
 
-**Prasobh R** · [LinkedIn](https://www.linkedin.com/in/YOUR-PROFILE) · [Portfolio](https://YOUR-PORTFOLIO-URL) · MIT licence (see [LICENSE](LICENSE)).
+**Prasobh R** · [Portfolio](https://prasobh-r.github.io/portfolio-website/) · MIT licence (see [LICENSE](LICENSE)).
 
-Skills demonstrated: data profiling and cleaning with audit trail, automated validation, RFM segmentation, campaign analysis (McNemar paired test), T-SQL star schema, Power BI with DAX.
+Skills demonstrated: data profiling and cleaning with audit trail, automated validation, RFM segmentation, campaign analysis (McNemar paired test), T-SQL star schema, Power BI with DAX and Deneb.

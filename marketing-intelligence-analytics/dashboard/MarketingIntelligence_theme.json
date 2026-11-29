@@ -1,49 +1,27 @@
 {
-  "name": "Marketing Intelligence",
-  "dataColors": ["#8B97A6", "#1B9AAA", "#E07B1F", "#16253B", "#5B7C99", "#B8C4D0", "#2E8B57", "#A23B72"],
-  "background": "#FFFFFF",
-  "foreground": "#16253B",
-  "tableAccent": "#1B9AAA",
-  "good": "#1B9AAA",
-  "neutral": "#8B97A6",
-  "bad": "#E07B1F",
+  "name": "Marketing Intelligence Dark",
+  "dataColors": ["#2DD4BF", "#38BDF8", "#A78BFA", "#F59E0B", "#FB7185", "#7E92B2", "#8DA2C0", "#E8EEF9"],
+  "background": "#0B1220",
+  "foreground": "#E8EEF9",
+  "tableAccent": "#2DD4BF",
+  "good": "#2DD4BF",
+  "neutral": "#F59E0B",
+  "bad": "#FB7185",
+  "maximum": "#2DD4BF",
+  "center": "#F59E0B",
+  "minimum": "#FB7185",
   "textClasses": {
-    "callout": { "fontSize": 32, "fontFace": "Segoe UI Semibold", "color": "#16253B" },
-    "title": { "fontSize": 16, "fontFace": "Segoe UI Semibold", "color": "#16253B" },
-    "header": { "fontSize": 14, "fontFace": "Segoe UI Semibold", "color": "#16253B" },
-    "label": { "fontSize": 12, "fontFace": "Segoe UI", "color": "#4A5A6E" }
+    "label": { "fontFace": "Segoe UI", "fontSize": 11, "color": "#8DA2C0" },
+    "callout": { "fontFace": "Segoe UI Semibold", "fontSize": 33, "color": "#E8EEF9" },
+    "title": { "fontFace": "Segoe UI Semibold", "fontSize": 16, "color": "#E8EEF9" },
+    "header": { "fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#8DA2C0" }
   },
   "visualStyles": {
     "*": {
       "*": {
-        "title": [
-          { "show": true, "fontSize": 16, "fontFamily": "Segoe UI Semibold", "fontColor": { "solid": { "color": "#16253B" } }, "alignment": "left" }
-        ],
-        "categoryAxis": [
-          { "fontSize": 12, "labelColor": { "solid": { "color": "#4A5A6E" } }, "showAxisTitle": false }
-        ],
-        "valueAxis": [
-          { "fontSize": 12, "labelColor": { "solid": { "color": "#4A5A6E" } }, "showAxisTitle": false, "gridlineShow": false }
-        ],
-        "legend": [
-          { "fontSize": 12, "labelColor": { "solid": { "color": "#4A5A6E" } } }
-        ],
-        "labels": [
-          { "fontSize": 12, "color": { "solid": { "color": "#16253B" } } }
-        ],
-        "background": [
-          { "show": true, "color": { "solid": { "color": "#FFFFFF" } }, "transparency": 0 }
-        ],
-        "border": [
-          { "show": true, "color": { "solid": { "color": "#C9D1DB" } }, "radius": 8 }
-        ]
-      }
-    },
-    "page": {
-      "*": {
-        "background": [
-          { "color": { "solid": { "color": "#F6F7F9" } }, "transparency": 0 }
-        ]
+        "background": [{ "color": { "solid": { "color": "#121B2E" } }, "transparency": 0 }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#22304A" } }, "radius": 14 }],
+        "title": [{ "fontColor": { "solid": { "color": "#E8EEF9" } } }]
       }
     }
   }
