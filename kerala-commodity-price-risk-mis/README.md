@@ -17,9 +17,9 @@
 | Does a high score predict a price rise? | **Only weakly, and the project says so.** Red and Amber flags are followed by a 5%+ rise about twice as often as average (29.1% and 33.0% vs a 14.7% base rate), but most of that comes from some commodities simply being volatile. Three months after a Red flag the price is usually lower (71% of cases). Read it as "a spike is in progress", not "a surge is coming". |
 | Where does the data come from? | Department of Economics and Statistics, Government of Kerala. The cleaning, scoring and workbook are independent work, not official statistics. |
 
-**Stack:** Advanced Excel (formula-driven scoring, drop-down dashboard) · Python (pandas: independent validation and backtest)
+**Stack:** Advanced Excel (formula-driven scoring, drop-down dashboard) · Python (pandas: independent validation and backtest) · SQL on Google BigQuery (star schema, window functions)
 
-**Contents:** [Business question](#business-question) · [Key findings](#key-findings) · [Using the workbook](#using-the-workbook) · [Data source and attribution](#data-source-and-attribution) · [Method](#method-in-brief) · [Validation](#validation) · [Backtest](#backtest) · [Reproduce](#reproduce) · [Limitations](#limitations) · [Repository layout](#repository-layout)
+**Contents:** [Business question](#business-question) · [Key findings](#key-findings) · [Using the workbook](#using-the-workbook) · [Data source and attribution](#data-source-and-attribution) · [Method](#method-in-brief) · [Validation](#validation) · [Backtest](#backtest) · [BigQuery SQL rebuild](#bigquery-sql-rebuild) · [Reproduce](#reproduce) · [Limitations](#limitations) · [Repository layout](#repository-layout)
 
 ## Business question
 
@@ -106,6 +106,41 @@ Base rate: 14.7%. What the test shows, and what it does not:
 
 ![Backtest](docs/screenshots/backtest.png)
 
+## BigQuery SQL rebuild
+
+An extension that rebuilds the monthly aggregation and two of the score inputs in **Google BigQuery** (free sandbox), to show the same logic running in SQL on a cloud data warehouse. The four star-schema tables in `data/` (1 fact + 3 dimensions, 701,948 daily rows) were loaded as they are. The Excel workbook and the pandas pipeline remain the main deliverable.
+
+| File | What it does |
+|---|---|
+| [`sql/01_profile_and_validate.sql`](sql/01_profile_and_validate.sql) | Row counts by year; missing and non-positive prices; duplicate (date, district, commodity) keys |
+| [`sql/02_district_month_and_monthly_item.sql`](sql/02_district_month_and_monthly_item.sql) | District-month means (a district-month needs 5 or more daily observations), then state average, number of districts and district dispersion (CV) per commodity-month |
+| [`sql/03_item_signals.sql`](sql/03_item_signals.sql) | Month-on-month change and deviation from the prior 12-month average, using window functions (`LAG`, `ROWS BETWEEN 12 PRECEDING AND 1 PRECEDING`) |
+| [`sql/04_verify.sql`](sql/04_verify.sql) | Row and null counts of the signals table; Tomato spot-check against the workbook |
+
+**Checks**
+
+- Row counts by year in BigQuery match the source table above (2023: 220,899; 2024: 220,689; 2025: 225,092; 2026: 35,268; total 701,948), with 0 missing prices, 0 non-positive prices and 0 duplicate (date, district, commodity) keys.
+- `item_signals` has 2,694 rows (one per commodity-month with data). `dev_vs_12m` is empty for 576 rows: the first 8 months of each of the 72 commodities, which do not yet have the 8 prior months the rule requires.
+- Spot-check of the Tomato state average (Rs per the item's unit) against `Data_Calc` in the workbook:
+
+| Month | BigQuery | Excel workbook |
+|---|---:|---:|
+| Feb 2026 | 34.0000 | 34.0000 |
+| Jan 2026 | 47.0463 | 47.0463 |
+| Dec 2025 | 61.4124 | 61.4124 |
+
+![Row counts by year](docs/screenshots/01a_row_counts_by_year.png)
+
+![Data quality checks](docs/screenshots/01b_data_quality_checks.png)
+
+![item_signals row check](docs/screenshots/04_item_signals_row_check.png)
+
+![Tomato spot-check](docs/screenshots/05_tomato_state_avg_check.png)
+
+**Scope:** the SQL covers the monthly aggregation, month-on-month change and 12-month deviation only. The full seven-indicator score, breadth of rise, seasonal index and backtest stay in Excel and pandas. The check above is a spot-check of one commodity, not a full reconciliation.
+
+**To reproduce in BigQuery:** create a dataset named `kerala_prices`, upload the four CSVs from `data/` (`fact_daily_prices_clean`, `dim_date`, `dim_item`, `dim_district`) as tables with the same names (auto-detect schema, skip 1 header row), then run the SQL files in order. The sandbox has no billing, so tables expire after 60 days and the queries are run manually (no scheduled queries). More screenshots are in `docs/screenshots/`.
+
 ## Reproduce
 
 **Option A: Jupyter notebook (step by step)**
@@ -144,6 +179,11 @@ The four that matter most for reading the results. All nine are listed in [docs/
 ├── Kerala_Commodity_Price_Risk_MIS.xlsx   # main deliverable (already recalculated)
 ├── data/                                  # 9 input files used by the workbook
 ├── backtest/                              # backtest outputs (CSV)
+├── sql/                                   # BigQuery rebuild of the monthly aggregation and signals
+│   ├── 01_profile_and_validate.sql
+│   ├── 02_district_month_and_monthly_item.sql
+│   ├── 03_item_signals.sql
+│   └── 04_verify.sql
 ├── archive/                               # earlier outputs kept for transparency (superseded or cross-check; not inputs)
 ├── notebooks/
 │   └── Kerala_Commodity_Risk_Pipeline.ipynb
@@ -170,8 +210,8 @@ The four that matter most for reading the results. All nine are listed in [docs/
 
 ## Author and licence
 
-**Prasobh R** · [LinkedIn](https://www.linkedin.com/in/YOUR-PROFILE) · [Portfolio](https://YOUR-PORTFOLIO-URL)
+**Prasobh R** · [LinkedIn](https://www.linkedin.com/in/prasobh04) · [Portfolio](https://prasobh-r.github.io/portfolio-website/)
 
-Skills demonstrated: formula-driven Excel modelling and dashboards, composite risk scoring, independent validation in pandas, backtesting with bootstrap intervals, data cleaning and quality checks on 700K+ records.
+Skills demonstrated: formula-driven Excel modelling and dashboards, composite risk scoring, independent validation in pandas, backtesting with bootstrap intervals, data cleaning and quality checks on 700K+ records, SQL on Google BigQuery (star schema, window functions).
 
 Code licence: MIT (see `LICENSE`; it covers the code only). Source data remains subject to the terms of the Department of Economics and Statistics, Government of Kerala; confirm them before redistributing the data files.
