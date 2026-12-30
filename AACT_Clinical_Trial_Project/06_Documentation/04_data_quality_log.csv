@@ -1,0 +1,13 @@
+metric,value
+trials_in_analysis,1493.0
+group_rows,4021.0
+participants_started,817867.0
+participants_completed,701280.0
+participants_dropped,116587.0
+pooled_retention_pct,85.74
+groups_without_reason_rows,471.0
+reason_rows_reported,9577.0
+reason_rows_zero_participants_removed,4281.0
+reason_rows_derived,471.0
+distinct_reason_labels_mapped,782.0
+groups_where_reasons_do_not_add_up,0.0

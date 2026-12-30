@@ -1,0 +1,30 @@
+# Raw and processed data are large and come from a public source: do not upload them
+01_Raw_Data/*
+!01_Raw_Data/README.md
+02_Processed_Data/*
+!02_Processed_Data/final/
+!02_Processed_Data/README.md
+*.zip
+*.bak
+*.mdf
+*.ldf
+
+# Old backups and intermediate drafts (notebook 03 can recreate the draft files)
+*draft*.csv
+*_old.*
+*backup*
+
+# Python / Jupyter
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Office and OS temp files
+~$*
+*.tmp
+Thumbs.db
+.DS_Store
+
+# Power BI temporary files
+*.pbi
+.pbi/

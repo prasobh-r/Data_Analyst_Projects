@@ -1,0 +1,104 @@
+{
+ "name": "AACT Retention Clinical Teal",
+ "dataColors": [
+  "#0E5C63",
+  "#2A9D8F",
+  "#E9C46A",
+  "#E76F51",
+  "#264653",
+  "#8AB0AB",
+  "#B8C2CC",
+  "#6C757D"
+ ],
+ "background": "#FFFFFF",
+ "foreground": "#1F2933",
+ "tableAccent": "#0E5C63",
+ "good": "#2A9D8F",
+ "neutral": "#E9C46A",
+ "bad": "#E76F51",
+ "maximum": "#0E5C63",
+ "center": "#EEF2F2",
+ "minimum": "#E76F51",
+ "textClasses": {
+  "title": {
+   "fontSize": 12,
+   "fontFace": "Segoe UI Semibold",
+   "color": "#1F2933"
+  },
+  "header": {
+   "fontSize": 10,
+   "fontFace": "Segoe UI Semibold",
+   "color": "#52606D"
+  },
+  "label": {
+   "fontSize": 10,
+   "fontFace": "Segoe UI",
+   "color": "#52606D"
+  },
+  "callout": {
+   "fontSize": 26,
+   "fontFace": "Segoe UI Semibold",
+   "color": "#0E5C63"
+  }
+ },
+ "visualStyles": {
+  "*": {
+   "*": {
+    "title": [
+     {
+      "show": true,
+      "fontSize": 12,
+      "fontFamily": "Segoe UI Semibold",
+      "fontColor": {
+       "solid": {
+        "color": "#1F2933"
+       }
+      },
+      "alignment": "left"
+     }
+    ],
+    "background": [
+     {
+      "show": true,
+      "color": {
+       "solid": {
+        "color": "#FFFFFF"
+       }
+      },
+      "transparency": 0
+     }
+    ],
+    "border": [
+     {
+      "show": true,
+      "color": {
+       "solid": {
+        "color": "#DCE6E6"
+       }
+      },
+      "radius": 6
+     }
+    ],
+    "visualHeader": [
+     {
+      "show": false
+     }
+    ]
+   }
+  },
+  "page": {
+   "*": {
+    "background": [
+     {
+      "color": {
+       "solid": {
+        "color": "#F2F7F7"
+       }
+      },
+      "transparency": 0
+     }
+    ]
+   }
+  }
+ }
+}

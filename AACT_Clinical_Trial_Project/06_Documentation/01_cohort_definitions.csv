@@ -1,0 +1,5 @@
+definition,trials,with_participant_flow,with_flow_groups,with_milestones,with_drop_reason_rows,with_all_three_tables,flow_coverage_pct
+A  any 'diabetes' text,23837,3792,3792,3792,2437,2437,15.9
+B  type 2 / T2DM regex,11190,1985,1985,1985,1445,1445,17.7
+C  strict text + exact MeSH,10773,1931,1931,1931,1406,1406,17.9
+D  exact MeSH-list only,10065,1854,1854,1854,1365,1365,18.4

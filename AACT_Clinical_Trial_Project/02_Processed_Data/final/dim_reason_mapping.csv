@@ -1,0 +1,783 @@
+reason_clean,reason_category,review_status,suggested_category,rows,reason_group
+withdrawal by subject,Withdrawal by subject,rule_only_scanned,Withdrawal by subject,2113,Participant-driven
+adverse event,Adverse event / safety,rule_only_scanned,Adverse event / safety,1874,Safety & efficacy
+lost to follow-up,Lost to follow-up,rule_only_scanned,Lost to follow-up,1838,Participant-driven
+protocol violation,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,1025,Clinician & protocol
+physician decision,Physician / investigator decision,rule_only_scanned,Physician / investigator decision,817,Clinician & protocol
+lack of efficacy,Lack of efficacy / progression,rule_only_scanned,Lack of efficacy / progression,650,Safety & efficacy
+death,Death,rule_only_scanned,Death,554,Safety & efficacy
+other,Other / unspecified,rule_only_scanned,Other / unspecified,306,Unclassified
+unclassified,Other / unspecified,rule_only_scanned,Other / unspecified,157,Unclassified
+sponsor decision,Study / sponsor / administrative,rule_only_scanned,Study / sponsor / administrative,154,Study-level
+pregnancy,Pregnancy,rule_only_scanned,Pregnancy,141,Safety & efficacy
+withdrawal criteria,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,105,Clinician & protocol
+entry criteria not met,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,87,Clinician & protocol
+non-compliance with study drug,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,78,Clinician & protocol
+poor compliance to protocol,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,76,Clinician & protocol
+study terminated by sponsor,Study / sponsor / administrative,rule_only_scanned,Study / sponsor / administrative,75,Study-level
+not treated,Not treated after randomisation,reviewed_changed,Other / unspecified,68,Clinician & protocol
+other reason not defined above,Other / unspecified,rule_only_scanned,Other / unspecified,58,Unclassified
+voluntary withdrawal,Withdrawal by subject,rule_only_scanned,Withdrawal by subject,44,Participant-driven
+reason not specified,Reason not reported,rule_only_scanned,Reason not reported,44,Unclassified
+randomized but not treated,Not treated after randomisation,reviewed_changed,Other / unspecified,39,Clinician & protocol
+hyperglycemic rescue,Lack of efficacy / progression,rule_only_scanned,Lack of efficacy / progression,38,Safety & efficacy
+subject no longer meets study criteria,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,38,Clinician & protocol
+loss of glucose control,Lack of efficacy / progression,rule_only_scanned,Lack of efficacy / progression,35,Safety & efficacy
+poor/non-compliance,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,35,Clinician & protocol
+protocol deviation,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,34,Clinician & protocol
+non compliant with protocol,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,33,Clinician & protocol
+subject decision,Withdrawal by subject,rule_only_scanned,Withdrawal by subject,32,Participant-driven
+hyperglycemia,Lack of efficacy / progression,rule_only_scanned,Lack of efficacy / progression,32,Safety & efficacy
+non-compliance,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,32,Clinician & protocol
+major protocol deviation,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,29,Clinician & protocol
+investigator decision,Physician / investigator decision,rule_only_scanned,Physician / investigator decision,27,Clinician & protocol
+patient moved,Personal / logistical,rule_only_scanned,Personal / logistical,26,Participant-driven
+missing follow-up information,Lost to follow-up,rule_only_scanned,Lost to follow-up,26,Participant-driven
+other reason,Other / unspecified,rule_only_scanned,Other / unspecified,25,Unclassified
+screen failure,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,25,Clinician & protocol
+other than specified,Other / unspecified,rule_only_scanned,Other / unspecified,24,Unclassified
+withdrawal of consent,Withdrawal by subject,rule_only_scanned,Withdrawal by subject,24,Participant-driven
+at the participant's own request,Withdrawal by subject,rule_only_scanned,Withdrawal by subject,23,Participant-driven
+subject withdrew consent,Withdrawal by subject,rule_only_scanned,Withdrawal by subject,23,Participant-driven
+pretreatment event/adverse event,Adverse event / safety,rule_only_scanned,Adverse event / safety,23,Safety & efficacy
+other reasons,Other / unspecified,rule_only_scanned,Other / unspecified,22,Unclassified
+familial and personal reasons,Personal / logistical,rule_only_scanned,Personal / logistical,22,Participant-driven
+incorrect enrollment,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,22,Clinician & protocol
+excluded medication,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,22,Clinician & protocol
+site closure,Study / sponsor / administrative,rule_only_scanned,Study / sponsor / administrative,21,Study-level
+site terminated by sponsor,Study / sponsor / administrative,rule_only_scanned,Study / sponsor / administrative,19,Study-level
+various,Other / unspecified,rule_only_scanned,Other / unspecified,19,Unclassified
+scheduling conflict,Personal / logistical,rule_only_scanned,Personal / logistical,18,Participant-driven
+administrative problems,Study / sponsor / administrative,rule_only_scanned,Study / sponsor / administrative,17,Study-level
+"patient refusal to continue,not due toae",Withdrawal by subject,rule_only_scanned,Withdrawal by subject,17,Participant-driven
+hypoglycemia,Adverse event / safety,rule_only_scanned,Adverse event / safety,17,Safety & efficacy
+other than specified above,Other / unspecified,rule_only_scanned,Other / unspecified,16,Unclassified
+other incl. lack of efficacy,Other / unspecified,reviewed_confirmed,Other / unspecified,16,Unclassified
+missing fitbit data but not lost to follow up,Other / unspecified,reviewed_changed,Lost to follow-up,16,Unclassified
+inadvertent enrollment,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,16,Clinician & protocol
+missing fitbit data and lost to follow up,Lost to follow-up,rule_only_scanned,Lost to follow-up,16,Participant-driven
+did not attend final study visit but had fitbit data,Protocol violation / eligibility,reviewed_changed,Lost to follow-up,16,Clinician & protocol
+persistent hyperglycemia,Lack of efficacy / progression,rule_only_scanned,Lack of efficacy / progression,15,Safety & efficacy
+study specific discontinuation criteria,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,14,Clinician & protocol
+investigator's decision,Physician / investigator decision,rule_only_scanned,Physician / investigator decision,14,Clinician & protocol
+participant moved,Personal / logistical,rule_only_scanned,Personal / logistical,14,Participant-driven
+laboratory adverse event,Adverse event / safety,rule_only_scanned,Adverse event / safety,14,Safety & efficacy
+randomized in error,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,14,Clinician & protocol
+liver function test abnormality,Adverse event / safety,rule_only_scanned,Adverse event / safety,14,Safety & efficacy
+study termination,Study / sponsor / administrative,rule_only_scanned,Study / sponsor / administrative,13,Study-level
+did not continue in extension,Study / sponsor / administrative,rule_only_scanned,Study / sponsor / administrative,13,Study-level
+discontinued in preceding trial,Study / sponsor / administrative,rule_only_scanned,Study / sponsor / administrative,13,Study-level
+other reason (not specified),Other / unspecified,rule_only_scanned,Other / unspecified,13,Unclassified
+safety reasons,Adverse event / safety,rule_only_scanned,Adverse event / safety,13,Safety & efficacy
+administrative reason by sponsor,Study / sponsor / administrative,rule_only_scanned,Study / sponsor / administrative,13,Study-level
+inclusion/exclusion criteria not met,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,13,Clinician & protocol
+subject non-compliance,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,12,Clinician & protocol
+severe non-compliance to protocol,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,12,Clinician & protocol
+other - as reported by the investigator,Other / unspecified,reviewed_confirmed,Other / unspecified,12,Unclassified
+no longer met study criteria,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,12,Clinician & protocol
+did not meet entrance criteria,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,12,Clinician & protocol
+administrative error,Study / sponsor / administrative,rule_only_scanned,Study / sponsor / administrative,12,Study-level
+moved out of state,Personal / logistical,rule_only_scanned,Personal / logistical,12,Participant-driven
+hyperglycemia meeting discontinuation criteria,Lack of efficacy / progression,reviewed_changed,Protocol violation / eligibility,11,Safety & efficacy
+investigator's discretion,Physician / investigator decision,rule_only_scanned,Physician / investigator decision,11,Clinician & protocol
+hypoglycaemia,Adverse event / safety,rule_only_scanned,Adverse event / safety,11,Safety & efficacy
+other than listed,Other / unspecified,rule_only_scanned,Other / unspecified,11,Unclassified
+safety,Adverse event / safety,rule_only_scanned,Adverse event / safety,11,Safety & efficacy
+patient decision,Withdrawal by subject,rule_only_scanned,Withdrawal by subject,10,Participant-driven
+refused to continue trial medication,Withdrawal by subject,rule_only_scanned,Withdrawal by subject,10,Participant-driven
+other protocol specified criteria,Protocol violation / eligibility,reviewed_changed,Other / unspecified,10,Clinician & protocol
+administrative,Study / sponsor / administrative,rule_only_scanned,Study / sponsor / administrative,10,Study-level
+treatment eligibility criteria not met,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,10,Clinician & protocol
+administrative problems; misrandomized,Study / sponsor / administrative,rule_only_scanned,Study / sponsor / administrative,10,Study-level
+different monotherapy diabetic drug,Protocol violation / eligibility,reviewed_changed,Other / unspecified,10,Clinician & protocol
+violation of exclusion criteria,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,10,Clinician & protocol
+wrong monotherapy administered,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,10,Clinician & protocol
+abnormal laboratory values,Adverse event / safety,rule_only_scanned,Adverse event / safety,10,Safety & efficacy
+family emergency; had to go to england,Personal / logistical,rule_only_scanned,Personal / logistical,10,Participant-driven
+physician prescribed antidiabetic drug,Physician / investigator decision,rule_only_scanned,Physician / investigator decision,10,Clinician & protocol
+withdrawal from trial before exposure,Withdrawal by subject,rule_only_scanned,Withdrawal by subject,10,Participant-driven
+withdrew consent,Withdrawal by subject,rule_only_scanned,Withdrawal by subject,10,Participant-driven
+personal reason,Personal / logistical,rule_only_scanned,Personal / logistical,9,Participant-driven
+"sponsor decision, arm discontinued",Study / sponsor / administrative,rule_only_scanned,Study / sponsor / administrative,9,Study-level
+unsatisfactory therapeutic effect,Lack of efficacy / progression,rule_only_scanned,Lack of efficacy / progression,9,Safety & efficacy
+"refusal to continue, not due to ae",Withdrawal by subject,rule_only_scanned,Withdrawal by subject,9,Participant-driven
+noncompliance with study drug,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,9,Clinician & protocol
+reason other than those specified,Other / unspecified,rule_only_scanned,Other / unspecified,9,Unclassified
+incorrect enrolment,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,9,Clinician & protocol
+failure to meet randomization criteria,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,9,Clinician & protocol
+non-treatment-related reasons,Other / unspecified,rule_only_scanned,Other / unspecified,9,Unclassified
+participant unavailability,Personal / logistical,rule_only_scanned,Personal / logistical,9,Participant-driven
+participant non-compliance,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,9,Clinician & protocol
+withdrawn due to major protocol violation,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,9,Clinician & protocol
+participant decided to discontinue treatment and only return for single final visit,Withdrawal by subject,rule_only_scanned,Withdrawal by subject,9,Participant-driven
+participant was unresponsive and too far out of window to resume treatment,Lost to follow-up,reviewed_confirmed,Lost to follow-up,9,Participant-driven
+patient decision due to changes in personal life,Personal / logistical,rule_only_scanned,Personal / logistical,9,Participant-driven
+site terminated participant due to sponsor directions,Study / sponsor / administrative,rule_only_scanned,Study / sponsor / administrative,9,Study-level
+sponsor decision due to inadvertent enrollment,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,9,Clinician & protocol
+did not complete year 4 follow-up,Lost to follow-up,rule_only_scanned,Lost to follow-up,8,Participant-driven
+missed closeout visit,Lost to follow-up,rule_only_scanned,Lost to follow-up,8,Participant-driven
+investigator discretion,Physician / investigator decision,rule_only_scanned,Physician / investigator decision,8,Clinician & protocol
+covid 19,Study / sponsor / administrative,rule_only_scanned,Study / sponsor / administrative,8,Study-level
+assigned treatment by mistake,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,8,Clinician & protocol
+fasting plasma glucose level increased,Lack of efficacy / progression,rule_only_scanned,Lack of efficacy / progression,8,Safety & efficacy
+site terminated,Study / sponsor / administrative,rule_only_scanned,Study / sponsor / administrative,8,Study-level
+study site terminated by sponsor,Study / sponsor / administrative,rule_only_scanned,Study / sponsor / administrative,8,Study-level
+sponsor's decision,Study / sponsor / administrative,rule_only_scanned,Study / sponsor / administrative,8,Study-level
+inconvenient schedule,Personal / logistical,rule_only_scanned,Personal / logistical,8,Participant-driven
+did not meet continuation criteria,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,8,Clinician & protocol
+schedule conflict,Personal / logistical,rule_only_scanned,Personal / logistical,8,Participant-driven
+eligibility criteria not met,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,8,Clinician & protocol
+fasting plasma glucose >240 mg/dl,Lack of efficacy / progression,rule_only_scanned,Lack of efficacy / progression,8,Safety & efficacy
+glycemia over 13.3 millimole per litre,Lack of efficacy / progression,reviewed_changed,Other / unspecified,8,Safety & efficacy
+non-compliance with study medication,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,8,Clinician & protocol
+participant out of assessment window,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,8,Clinician & protocol
+participant travelled overseas,Personal / logistical,rule_only_scanned,Personal / logistical,8,Participant-driven
+withdrawal by participant,Withdrawal by subject,rule_only_scanned,Withdrawal by subject,8,Participant-driven
+terminated by sponsor,Study / sponsor / administrative,rule_only_scanned,Study / sponsor / administrative,7,Study-level
+protocol specified discontinuation,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,7,Clinician & protocol
+reasons other than stated above,Other / unspecified,rule_only_scanned,Other / unspecified,7,Unclassified
+termination of study by sponsor,Study / sponsor / administrative,rule_only_scanned,Study / sponsor / administrative,7,Study-level
+closed site,Study / sponsor / administrative,rule_only_scanned,Study / sponsor / administrative,7,Study-level
+other reason (incl. lack of efficacy),Other / unspecified,reviewed_confirmed,Other / unspecified,7,Unclassified
+poor compliance,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,7,Clinician & protocol
+reason not provided,Reason not reported,rule_only_scanned,Reason not reported,7,Unclassified
+creatinine / creatinine clearance,Adverse event / safety,rule_only_scanned,Adverse event / safety,7,Safety & efficacy
+conflict with the stopping criteria,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,7,Clinician & protocol
+other reason than listed,Other / unspecified,rule_only_scanned,Other / unspecified,7,Unclassified
+progressive disease,Lack of efficacy / progression,rule_only_scanned,Lack of efficacy / progression,7,Safety & efficacy
+non compliance with protocol,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,7,Clinician & protocol
+required restricted medication,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,7,Clinician & protocol
+early termination criteria met,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,7,Clinician & protocol
+contraindication,Adverse event / safety,rule_only_scanned,Adverse event / safety,7,Safety & efficacy
+diabetologist nurse in the study,Other / unspecified,reviewed_confirmed,Other / unspecified,7,Unclassified
+didn't return for continuation of study,Lost to follow-up,rule_only_scanned,Lost to follow-up,7,Participant-driven
+exclusion citeria not met on visit 4,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,7,Clinician & protocol
+increased serum creatinine from baseline,Adverse event / safety,rule_only_scanned,Adverse event / safety,7,Safety & efficacy
+noncompliance with study drug regimen,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,7,Clinician & protocol
+other (house moving),Personal / logistical,reviewed_changed,Other / unspecified,7,Participant-driven
+participant was randomized by mistake,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,7,Clinician & protocol
+per medical monitor regarding thyroid-stimulating hormone level,Physician / investigator decision,rule_only_scanned,Physician / investigator decision,7,Clinician & protocol
+protocol violated,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,7,Clinician & protocol
+sponsor decided to withdraw participant,Study / sponsor / administrative,reviewed_confirmed,Study / sponsor / administrative,7,Study-level
+st depression at randomisation in ecg,Protocol violation / eligibility,reviewed_changed,Other / unspecified,7,Clinician & protocol
+state ban of biological samples export,Study / sponsor / administrative,reviewed_changed,Other / unspecified,7,Study-level
+therapeutic failure/lack of efficacy,Lack of efficacy / progression,rule_only_scanned,Lack of efficacy / progression,7,Safety & efficacy
+unable to place catheter for blood draws,Other / unspecified,reviewed_confirmed,Other / unspecified,7,Unclassified
+noncompliance,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,6,Clinician & protocol
+other reasons not specified,Other / unspecified,rule_only_scanned,Other / unspecified,6,Unclassified
+creatinine or egfr withdrawal criteria,Adverse event / safety,reviewed_confirmed,Adverse event / safety,6,Safety & efficacy
+"non-compliance, not met criteria, etc.",Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,6,Clinician & protocol
+protocol non-compliance,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,6,Clinician & protocol
+lack of efficacy-loss of glucose control,Lack of efficacy / progression,rule_only_scanned,Lack of efficacy / progression,6,Safety & efficacy
+"non-compliance, not met criteria etc.",Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,6,Clinician & protocol
+refused to continue medication,Withdrawal by subject,rule_only_scanned,Withdrawal by subject,6,Participant-driven
+hyperglycemia discontinuation criteria,Lack of efficacy / progression,reviewed_changed,Protocol violation / eligibility,6,Safety & efficacy
+refused treatment,Withdrawal by subject,rule_only_scanned,Withdrawal by subject,6,Participant-driven
+treatment non-compliance,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,6,Clinician & protocol
+failure to return,Lost to follow-up,reviewed_changed,Other / unspecified,6,Participant-driven
+participants discontinued study treatment due to other reasons,Other / unspecified,reviewed_confirmed,Other / unspecified,6,Unclassified
+randomized and not treated,Not treated after randomisation,reviewed_changed,Other / unspecified,6,Clinician & protocol
+dose discontinued per sponsor decision,Study / sponsor / administrative,rule_only_scanned,Study / sponsor / administrative,6,Study-level
+no longer requires study treatment,Other / unspecified,reviewed_confirmed,Other / unspecified,6,Unclassified
+non compliance with study drug,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,6,Clinician & protocol
+not compliant with the protocol,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,6,Clinician & protocol
+personal matter,Personal / logistical,rule_only_scanned,Personal / logistical,6,Participant-driven
+transfer,Personal / logistical,reviewed_changed,Other / unspecified,6,Participant-driven
+covid-19 (coronavirus disease) lockdown,Study / sponsor / administrative,rule_only_scanned,Study / sponsor / administrative,6,Study-level
+failed screening,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,6,Clinician & protocol
+jury duty,Personal / logistical,reviewed_changed,Other / unspecified,6,Participant-driven
+left the city to get a job,Personal / logistical,reviewed_changed,Other / unspecified,6,Participant-driven
+participant started new diabetic drug,Protocol violation / eligibility,reviewed_changed,Other / unspecified,6,Clinician & protocol
+principle investigator decision,Physician / investigator decision,rule_only_scanned,Physician / investigator decision,6,Clinician & protocol
+protocol-specified withdrawal criterion met,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,6,Clinician & protocol
+study drug non-compliance,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,6,Clinician & protocol
+"subjects randomised, not treated, protocol deviation",Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,6,Clinician & protocol
+"subjects randomised, not treated, withdrawal by subject",Withdrawal by subject,rule_only_scanned,Withdrawal by subject,6,Participant-driven
+completion status unknown,Other / unspecified,rule_only_scanned,Other / unspecified,5,Unclassified
+other reason not specified,Other / unspecified,rule_only_scanned,Other / unspecified,5,Unclassified
+requirement for restricted medication,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,5,Clinician & protocol
+gcp violation,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,5,Clinician & protocol
+disposition missing due to fire at site,Study / sponsor / administrative,reviewed_changed,Other / unspecified,5,Study-level
+non compliance,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,5,Clinician & protocol
+patient withdrawal (not due to ae),Withdrawal by subject,rule_only_scanned,Withdrawal by subject,5,Participant-driven
+poor/noncompliance,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,5,Clinician & protocol
+all other reasons combined,Other / unspecified,reviewed_confirmed,Other / unspecified,5,Unclassified
+died,Death,rule_only_scanned,Death,5,Safety & efficacy
+for other reason,Other / unspecified,reviewed_confirmed,Other / unspecified,5,Unclassified
+significant protocol deviation,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,5,Clinician & protocol
+clearly not eligible for the study,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,5,Clinician & protocol
+lost to follow up,Lost to follow-up,rule_only_scanned,Lost to follow-up,5,Participant-driven
+subject moved,Personal / logistical,rule_only_scanned,Personal / logistical,5,Participant-driven
+subject/guardian decision,Withdrawal by subject,reviewed_changed,Other / unspecified,5,Participant-driven
+withdrawal by parent/guardian,Withdrawal by subject,rule_only_scanned,Withdrawal by subject,5,Participant-driven
+principal investigator discretion,Physician / investigator decision,rule_only_scanned,Physician / investigator decision,5,Clinician & protocol
+received steroids,Protocol violation / eligibility,reviewed_changed,Other / unspecified,5,Clinician & protocol
+covid-19,Study / sponsor / administrative,rule_only_scanned,Study / sponsor / administrative,5,Study-level
+reason not available,Reason not reported,rule_only_scanned,Reason not reported,5,Unclassified
+adverse event in pre-treatment period,Adverse event / safety,rule_only_scanned,Adverse event / safety,5,Safety & efficacy
+chest x-ray showed a suspicious shadow,Other / unspecified,reviewed_confirmed,Other / unspecified,5,Unclassified
+develop anemia,Adverse event / safety,reviewed_changed,Other / unspecified,5,Safety & efficacy
+other:family emergency,Personal / logistical,reviewed_changed,Other / unspecified,5,Participant-driven
+other:randomised by error,Protocol violation / eligibility,reviewed_changed,Other / unspecified,5,Clinician & protocol
+other:subject hasa to fly to greece for a family emergency and will not be back till 4-5 months,Personal / logistical,reviewed_changed,Other / unspecified,5,Participant-driven
+personal emergency,Personal / logistical,rule_only_scanned,Personal / logistical,5,Participant-driven
+subject request to discontinue treatment,Withdrawal by subject,rule_only_scanned,Withdrawal by subject,5,Participant-driven
+time issues,Personal / logistical,reviewed_changed,Other / unspecified,5,Participant-driven
+withdrawal by principal investigator due to protocol deviation,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,5,Clinician & protocol
+lost to follow-up for all-cause death,Lost to follow-up,reviewed_confirmed,Lost to follow-up,4,Participant-driven
+gcp violations,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,4,Clinician & protocol
+participant withdrew consent,Withdrawal by subject,rule_only_scanned,Withdrawal by subject,4,Participant-driven
+received rescue therapy,Lack of efficacy / progression,rule_only_scanned,Lack of efficacy / progression,4,Safety & efficacy
+diverse reasons,Other / unspecified,reviewed_confirmed,Other / unspecified,4,Unclassified
+non-compliant or unable to contact,Lost to follow-up,reviewed_confirmed,Lost to follow-up,4,Participant-driven
+site discontinued study participation,Study / sponsor / administrative,reviewed_changed,Other / unspecified,4,Study-level
+patient withdrawn,Withdrawal by subject,rule_only_scanned,Withdrawal by subject,4,Participant-driven
+missing,Reason not reported,reviewed_changed,Other / unspecified,4,Unclassified
+"study criteria,compliance,safety, other",Other / unspecified,reviewed_changed,Adverse event / safety,4,Unclassified
+consent withdrawn,Withdrawal by subject,rule_only_scanned,Withdrawal by subject,4,Participant-driven
+therapeutic failure/ lack of efficacy,Lack of efficacy / progression,rule_only_scanned,Lack of efficacy / progression,4,Safety & efficacy
+clinical endpoint (esrd),Other / unspecified,reviewed_confirmed,Other / unspecified,4,Unclassified
+lack of compliance,Protocol violation / eligibility,reviewed_changed,Other / unspecified,4,Clinician & protocol
+did not receive study drug,Not treated after randomisation,reviewed_changed,Other / unspecified,4,Clinician & protocol
+clinical adverse event,Adverse event / safety,rule_only_scanned,Adverse event / safety,4,Safety & efficacy
+non-compliance issues,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,4,Clinician & protocol
+did not receive study medication,Not treated after randomisation,reviewed_changed,Other / unspecified,4,Clinician & protocol
+illness or injury unrelated to research study,Other / unspecified,reviewed_confirmed,Other / unspecified,4,Unclassified
+loss glucose control,Lack of efficacy / progression,rule_only_scanned,Lack of efficacy / progression,4,Safety & efficacy
+not recorded,Reason not reported,reviewed_changed,Other / unspecified,4,Unclassified
+protocol required discontinuation,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,4,Clinician & protocol
+censored - study completion,Study / sponsor / administrative,reviewed_changed,Other / unspecified,4,Study-level
+excluded due to data integrity issues,Study / sponsor / administrative,reviewed_changed,Other / unspecified,4,Study-level
+not reported,Reason not reported,rule_only_scanned,Reason not reported,4,Unclassified
+protocol discontinuation criteria,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,4,Clinician & protocol
+lack of trial product,Study / sponsor / administrative,reviewed_changed,Other / unspecified,4,Study-level
+allergic reaction,Adverse event / safety,reviewed_changed,Other / unspecified,4,Safety & efficacy
+not interested in participating,Withdrawal by subject,reviewed_changed,Other / unspecified,4,Participant-driven
+perceived lack of efficacy,Lack of efficacy / progression,rule_only_scanned,Lack of efficacy / progression,4,Safety & efficacy
+withdrawal,Withdrawal by subject,rule_only_scanned,Withdrawal by subject,4,Participant-driven
+intro of new anti-diabetic medication,Protocol violation / eligibility,reviewed_changed,Other / unspecified,4,Clinician & protocol
+missed study visits,Lost to follow-up,rule_only_scanned,Lost to follow-up,4,Participant-driven
+poor venous access,Other / unspecified,reviewed_confirmed,Other / unspecified,4,Unclassified
+quality issues,Other / unspecified,reviewed_confirmed,Other / unspecified,4,Unclassified
+covid-19 infection,Study / sponsor / administrative,rule_only_scanned,Study / sponsor / administrative,4,Study-level
+false treatment,Protocol violation / eligibility,reviewed_changed,Other / unspecified,4,Clinician & protocol
+insufficient clinical response,Lack of efficacy / progression,rule_only_scanned,Lack of efficacy / progression,4,Safety & efficacy
+no longer willing to participate,Withdrawal by subject,rule_only_scanned,Withdrawal by subject,4,Participant-driven
+patient was non-compliant,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,4,Clinician & protocol
+patient's private reason,Personal / logistical,reviewed_changed,Other / unspecified,4,Participant-driven
+study-specific withdrawal criteria,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,4,Clinician & protocol
+did not meet trial criteria,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,4,Clinician & protocol
+fasting glucose more than 270 mg/dl,Lack of efficacy / progression,rule_only_scanned,Lack of efficacy / progression,4,Safety & efficacy
+"inv decision, hba1c not controlled",Lack of efficacy / progression,rule_only_scanned,Lack of efficacy / progression,4,Safety & efficacy
+met discontinuation criteria,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,4,Clinician & protocol
+no longer met eligibility criteria,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,4,Clinician & protocol
+study site reason,Study / sponsor / administrative,reviewed_changed,Other / unspecified,4,Study-level
+treatment noncompliance,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,4,Clinician & protocol
+withdrawal by patient,Withdrawal by subject,rule_only_scanned,Withdrawal by subject,4,Participant-driven
+did not receive treatment,Not treated after randomisation,reviewed_changed,Other / unspecified,4,Clinician & protocol
+insufficient therapeutic effects,Lack of efficacy / progression,rule_only_scanned,Lack of efficacy / progression,4,Safety & efficacy
+investigator judgment,Physician / investigator decision,rule_only_scanned,Physician / investigator decision,4,Clinician & protocol
+lab value,Adverse event / safety,reviewed_changed,Other / unspecified,4,Safety & efficacy
+non-adherence,Protocol violation / eligibility,reviewed_changed,Other / unspecified,4,Clinician & protocol
+not-specifed,Reason not reported,reviewed_changed,Other / unspecified,4,Unclassified
+participant could not continue due to work related reasons,Personal / logistical,rule_only_scanned,Personal / logistical,4,Participant-driven
+taken inhibition medication eg prandin,Protocol violation / eligibility,reviewed_changed,Other / unspecified,4,Clinician & protocol
+failed to attend safety followup period,Lost to follow-up,reviewed_changed,Adverse event / safety,4,Participant-driven
+family-related issues,Personal / logistical,rule_only_scanned,Personal / logistical,4,Participant-driven
+hcg positive (not pregnant),Other / unspecified,reviewed_changed,Pregnancy,4,Unclassified
+head injury not related to study,Other / unspecified,reviewed_confirmed,Other / unspecified,4,Unclassified
+"late syphilis, latent",Protocol violation / eligibility,reviewed_changed,Other / unspecified,4,Clinician & protocol
+new job,Personal / logistical,reviewed_changed,Other / unspecified,4,Participant-driven
+non-accommodating anatomy,Other / unspecified,reviewed_confirmed,Other / unspecified,4,Unclassified
+noncompliant with study requirements,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,4,Clinician & protocol
+notification of change in address,Personal / logistical,reviewed_changed,Other / unspecified,4,Participant-driven
+participant did not come for the visit,Lost to follow-up,reviewed_changed,Other / unspecified,4,Participant-driven
+participant left the country,Personal / logistical,reviewed_changed,Other / unspecified,4,Participant-driven
+participant not entering safety follow-up,Lost to follow-up,reviewed_changed,Adverse event / safety,4,Participant-driven
+participant thought there were too many adverse events,Adverse event / safety,rule_only_scanned,Adverse event / safety,4,Safety & efficacy
+participant was reluctant to follow-up,Withdrawal by subject,reviewed_changed,Lost to follow-up,4,Participant-driven
+procedural complication,Adverse event / safety,reviewed_changed,Other / unspecified,4,Safety & efficacy
+recommendation of primary care physician,Physician / investigator decision,rule_only_scanned,Physician / investigator decision,4,Clinician & protocol
+relocation to other city,Personal / logistical,rule_only_scanned,Personal / logistical,4,Participant-driven
+study specific withdrawal criteria,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,4,Clinician & protocol
+subject required long-term initiation of rescue antihyperglycemic medication,Lack of efficacy / progression,rule_only_scanned,Lack of efficacy / progression,4,Safety & efficacy
+treatment discontinuation,Other / unspecified,reviewed_confirmed,Other / unspecified,4,Unclassified
+unable to attend future visits,Personal / logistical,reviewed_changed,Other / unspecified,4,Participant-driven
+weight loss,Other / unspecified,reviewed_confirmed,Other / unspecified,4,Unclassified
+withdrew treatment,Withdrawal by subject,rule_only_scanned,Withdrawal by subject,4,Participant-driven
+"participants who died, withdrew or did not enroll into dppos",Other / unspecified,reviewed_changed,Death,3,Unclassified
+only one reason for discontinuation,Other / unspecified,reviewed_confirmed,Other / unspecified,3,Unclassified
+study was stopped early,Study / sponsor / administrative,reviewed_changed,Other / unspecified,3,Study-level
+withdrawal of consent by subject,Withdrawal by subject,rule_only_scanned,Withdrawal by subject,3,Participant-driven
+discontinuation of study,Other / unspecified,reviewed_confirmed,Other / unspecified,3,Unclassified
+two or more reasons for discontinuation,Other / unspecified,reviewed_confirmed,Other / unspecified,3,Unclassified
+hyperglycemia rescue,Lack of efficacy / progression,rule_only_scanned,Lack of efficacy / progression,3,Safety & efficacy
+unable to take rescue therapy,Lack of efficacy / progression,rule_only_scanned,Lack of efficacy / progression,3,Safety & efficacy
+physician decision (other than adverse event),Physician / investigator decision,rule_only_scanned,Physician / investigator decision,3,Clinician & protocol
+study terminated,Study / sponsor / administrative,rule_only_scanned,Study / sponsor / administrative,3,Study-level
+study-specific discontinuation criteria,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,3,Clinician & protocol
+no reason for withdrawal,Reason not reported,rule_only_scanned,Reason not reported,3,Unclassified
+sbirt program ended,Study / sponsor / administrative,rule_only_scanned,Study / sponsor / administrative,3,Study-level
+at the subject's own request,Withdrawal by subject,rule_only_scanned,Withdrawal by subject,3,Participant-driven
+no data from central lab (protocol violation),Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,3,Clinician & protocol
+any other reason,Other / unspecified,reviewed_confirmed,Other / unspecified,3,Unclassified
+moved/studycenter unable to participate,Personal / logistical,rule_only_scanned,Personal / logistical,3,Participant-driven
+received regimen < 24 hours,Protocol violation / eligibility,reviewed_changed,Other / unspecified,3,Clinician & protocol
+other cause,Other / unspecified,rule_only_scanned,Other / unspecified,3,Unclassified
+unsclassified,Other / unspecified,reviewed_confirmed,Other / unspecified,3,Unclassified
+"non-compl., not met criteria, etc.",Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,3,Clinician & protocol
+patient non-compliant,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,3,Clinician & protocol
+participant moves,Personal / logistical,reviewed_changed,Other / unspecified,3,Participant-driven
+treated but excluded at 1 trial site,Study / sponsor / administrative,reviewed_changed,Other / unspecified,3,Study-level
+missing hba1c and cgms of end-point,Other / unspecified,reviewed_changed,Lack of efficacy / progression,3,Unclassified
+subject met discontinuation criteria,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,3,Clinician & protocol
+withdrawal by pi,Physician / investigator decision,reviewed_changed,Withdrawal by subject,3,Clinician & protocol
+deemed ineligible after randomization,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,3,Clinician & protocol
+developed study withdrawal criteria,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,3,Clinician & protocol
+did not take medication,Not treated after randomisation,reviewed_changed,Other / unspecified,3,Clinician & protocol
+other - as reported by investigator,Other / unspecified,reviewed_confirmed,Other / unspecified,3,Unclassified
+withdrawal by subject and other,Withdrawal by subject,rule_only_scanned,Withdrawal by subject,3,Participant-driven
+never took study drug,Not treated after randomisation,reviewed_changed,Other / unspecified,3,Clinician & protocol
+protocol specified criteria,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,3,Clinician & protocol
+unknown/missing data,Other / unspecified,rule_only_scanned,Other / unspecified,3,Unclassified
+early withdraw,Withdrawal by subject,rule_only_scanned,Withdrawal by subject,3,Participant-driven
+irb withheld the data,Study / sponsor / administrative,reviewed_changed,Other / unspecified,3,Study-level
+uncontrolled hyperglycaemia,Lack of efficacy / progression,rule_only_scanned,Lack of efficacy / progression,3,Safety & efficacy
+dissat w/# of study medication (40/day),Withdrawal by subject,reviewed_changed,Other / unspecified,3,Participant-driven
+hypoglycemic event,Adverse event / safety,rule_only_scanned,Adverse event / safety,3,Safety & efficacy
+not treated with double-blind study drug,Not treated after randomisation,reviewed_changed,Other / unspecified,3,Clinician & protocol
+other reason than specified above,Other / unspecified,rule_only_scanned,Other / unspecified,3,Unclassified
+transferred to icu,Adverse event / safety,reviewed_changed,Other / unspecified,3,Safety & efficacy
+administrative. site closed,Study / sponsor / administrative,rule_only_scanned,Study / sponsor / administrative,3,Study-level
+discharged before med given,Not treated after randomisation,reviewed_changed,Other / unspecified,3,Clinician & protocol
+discontinue study treatment,Other / unspecified,reviewed_confirmed,Other / unspecified,3,Unclassified
+missing completion status but alive at last contact,Other / unspecified,reviewed_confirmed,Other / unspecified,3,Unclassified
+non-specified,Reason not reported,reviewed_changed,Other / unspecified,3,Unclassified
+participant moved out of area,Personal / logistical,rule_only_scanned,Personal / logistical,3,Participant-driven
+"patient withdrawal, not due to ae",Withdrawal by subject,rule_only_scanned,Withdrawal by subject,3,Participant-driven
+patient/guardian decision,Withdrawal by subject,reviewed_changed,Other / unspecified,3,Participant-driven
+randomized by mistake,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,3,Clinician & protocol
+voluntary withdrawal of consent,Withdrawal by subject,rule_only_scanned,Withdrawal by subject,3,Participant-driven
+contraindications,Adverse event / safety,rule_only_scanned,Adverse event / safety,3,Safety & efficacy
+dev. of study spec. withdrawal criteria,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,3,Clinician & protocol
+development of study-specific withdrawal criteria,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,3,Clinician & protocol
+dosing error,Protocol violation / eligibility,reviewed_changed,Other / unspecified,3,Clinician & protocol
+glycemic withdrawal criteria,Lack of efficacy / progression,reviewed_changed,Protocol violation / eligibility,3,Safety & efficacy
+incomplete survey,Other / unspecified,reviewed_confirmed,Other / unspecified,3,Unclassified
+loss of site personnel,Study / sponsor / administrative,reviewed_changed,Other / unspecified,3,Study-level
+missing cgms of end-point,Other / unspecified,reviewed_confirmed,Other / unspecified,3,Unclassified
+missing hba1c of end-point,Other / unspecified,reviewed_changed,Lack of efficacy / progression,3,Unclassified
+non-compliance or lack of cooperation,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,3,Clinician & protocol
+non-compliance towards treatment,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,3,Clinician & protocol
+non-compliant with study drug,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,3,Clinician & protocol
+participant moved out of country,Personal / logistical,rule_only_scanned,Personal / logistical,3,Participant-driven
+reason 'other' in the protocol,Other / unspecified,reviewed_changed,Protocol violation / eligibility,3,Unclassified
+rescue criteria,Lack of efficacy / progression,reviewed_changed,Protocol violation / eligibility,3,Safety & efficacy
+screen fail after consent,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,3,Clinician & protocol
+screening failure,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,3,Clinician & protocol
+"sponsor decision, randomized in error",Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,3,Clinician & protocol
+starting hba1c below 7%,Protocol violation / eligibility,reviewed_changed,Lack of efficacy / progression,3,Clinician & protocol
+subject meets glycemic withdrawal crit.,Lack of efficacy / progression,reviewed_changed,Withdrawal by subject,3,Safety & efficacy
+withdrawn consent,Withdrawal by subject,rule_only_scanned,Withdrawal by subject,3,Participant-driven
+administrative decision,Study / sponsor / administrative,rule_only_scanned,Study / sponsor / administrative,3,Study-level
+arterial line unable to be placed,Other / unspecified,reviewed_confirmed,Other / unspecified,3,Unclassified
+blood pressure withdrawal criteria,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,3,Clinician & protocol
+could not speak with the participant,Lost to follow-up,reviewed_changed,Other / unspecified,3,Participant-driven
+creatinine/egfr,Adverse event / safety,rule_only_scanned,Adverse event / safety,3,Safety & efficacy
+difficultulty in use of device,Other / unspecified,reviewed_confirmed,Other / unspecified,3,Unclassified
+discontinued prior to treatment,Not treated after randomisation,reviewed_changed,Other / unspecified,3,Clinician & protocol
+fasting blood glucose outside protocol,Lack of efficacy / progression,reviewed_changed,Protocol violation / eligibility,3,Safety & efficacy
+immigration,Personal / logistical,reviewed_changed,Other / unspecified,3,Participant-driven
+incorrect study drug,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,3,Clinician & protocol
+incorrect treatment assignment,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,3,Clinician & protocol
+lack of study medication compliance,Protocol violation / eligibility,reviewed_changed,Other / unspecified,3,Clinician & protocol
+lung cancer detected before transplant,Other / unspecified,reviewed_confirmed,Other / unspecified,3,Unclassified
+medication error without associated ae,Protocol violation / eligibility,reviewed_changed,Adverse event / safety,3,Clinician & protocol
+no longer meets criteria,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,3,Clinician & protocol
+noncompliant with study visits,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,3,Clinician & protocol
+other: colon cancer,Other / unspecified,rule_only_scanned,Other / unspecified,3,Unclassified
+other: stroke,Adverse event / safety,reviewed_changed,Other / unspecified,3,Safety & efficacy
+other:depression,Other / unspecified,rule_only_scanned,Other / unspecified,3,Unclassified
+participant duplicated at another site,Protocol violation / eligibility,reviewed_changed,Other / unspecified,3,Clinician & protocol
+participant moved or relocated,Personal / logistical,rule_only_scanned,Personal / logistical,3,Participant-driven
+participant started taking glipizide,Protocol violation / eligibility,reviewed_changed,Other / unspecified,3,Clinician & protocol
+participant was in rehabilitation,Personal / logistical,reviewed_changed,Other / unspecified,3,Participant-driven
+participant was out of town,Personal / logistical,reviewed_changed,Other / unspecified,3,Participant-driven
+participant's private reason,Personal / logistical,reviewed_changed,Other / unspecified,3,Participant-driven
+patient required surgery,Other / unspecified,reviewed_confirmed,Other / unspecified,3,Unclassified
+primary care physician recommendation,Physician / investigator decision,rule_only_scanned,Physician / investigator decision,3,Clinician & protocol
+prohibited concomitant medication,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,3,Clinician & protocol
+randomized but not exposed,Not treated after randomisation,reviewed_changed,Other / unspecified,3,Clinician & protocol
+randomized in error. did not start investigational product. considered an et.,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,3,Clinician & protocol
+randomized. not transplanted,Not treated after randomisation,reviewed_changed,Other / unspecified,3,Clinician & protocol
+relocated to another country,Personal / logistical,rule_only_scanned,Personal / logistical,3,Participant-driven
+severe hypoglycaemic episode,Adverse event / safety,rule_only_scanned,Adverse event / safety,3,Safety & efficacy
+study drug error,Protocol violation / eligibility,reviewed_changed,Other / unspecified,3,Clinician & protocol
+subject incarcerated,Personal / logistical,reviewed_changed,Other / unspecified,3,Participant-driven
+subject relocated,Personal / logistical,rule_only_scanned,Personal / logistical,3,Participant-driven
+subject unable to receive medication,Not treated after randomisation,reviewed_changed,Other / unspecified,3,Clinician & protocol
+treatment complications,Adverse event / safety,reviewed_changed,Other / unspecified,3,Safety & efficacy
+unable to visit site on schedule,Personal / logistical,rule_only_scanned,Personal / logistical,3,Participant-driven
+undetermined,Other / unspecified,reviewed_confirmed,Other / unspecified,3,Unclassified
+unspecified reason,Reason not reported,reviewed_changed,Other / unspecified,3,Unclassified
+inadequate glycaemic control,Lack of efficacy / progression,rule_only_scanned,Lack of efficacy / progression,2,Safety & efficacy
+alive,Other / unspecified,reviewed_confirmed,Other / unspecified,2,Unclassified
+sponsor terminated study,Study / sponsor / administrative,rule_only_scanned,Study / sponsor / administrative,2,Study-level
+discontinued due to ''randomization in error'',Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,2,Clinician & protocol
+patient met glycemic withdrawal criteria,Lack of efficacy / progression,reviewed_changed,Protocol violation / eligibility,2,Safety & efficacy
+did not meet revised inclusion criteria,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,2,Clinician & protocol
+nonparticipation in extension study,Study / sponsor / administrative,rule_only_scanned,Study / sponsor / administrative,2,Study-level
+other not defined above,Other / unspecified,rule_only_scanned,Other / unspecified,2,Unclassified
+"patient refusal to cont., not due to ae",Withdrawal by subject,rule_only_scanned,Withdrawal by subject,2,Participant-driven
+participant decision:discontinue insulin,Withdrawal by subject,rule_only_scanned,Withdrawal by subject,2,Participant-driven
+withdrawn when sponsor terminated study,Study / sponsor / administrative,reviewed_confirmed,Study / sponsor / administrative,2,Study-level
+administrative reason,Study / sponsor / administrative,rule_only_scanned,Study / sponsor / administrative,2,Study-level
+patient received glycemic medication,Protocol violation / eligibility,reviewed_changed,Other / unspecified,2,Clinician & protocol
+study was terminated by the sponsor due to poor recruitment/severe recruitment delay,Study / sponsor / administrative,rule_only_scanned,Study / sponsor / administrative,2,Study-level
+site prematurely closed by sponsor,Study / sponsor / administrative,rule_only_scanned,Study / sponsor / administrative,2,Study-level
+did not enter long-term study,Study / sponsor / administrative,reviewed_changed,Other / unspecified,2,Study-level
+close out sites,Study / sponsor / administrative,reviewed_changed,Other / unspecified,2,Study-level
+lost insurance eligibility,Personal / logistical,reviewed_changed,Protocol violation / eligibility,2,Participant-driven
+insufficient therapeutic effect,Lack of efficacy / progression,rule_only_scanned,Lack of efficacy / progression,2,Safety & efficacy
+patient moving,Personal / logistical,reviewed_changed,Other / unspecified,2,Participant-driven
+exclusion from mbfas,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,2,Clinician & protocol
+study specific discontinuation criteris,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,2,Clinician & protocol
+familial or personal reasons,Personal / logistical,rule_only_scanned,Personal / logistical,2,Participant-driven
+protocol specific criteria,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,2,Clinician & protocol
+trial terminated,Study / sponsor / administrative,rule_only_scanned,Study / sponsor / administrative,2,Study-level
+had other reason,Other / unspecified,reviewed_confirmed,Other / unspecified,2,Unclassified
+protocol entry criteria not met,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,2,Clinician & protocol
+randomized but not dosed,Not treated after randomisation,reviewed_changed,Other / unspecified,2,Clinician & protocol
+subject noncompliance,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,2,Clinician & protocol
+reason other than stated above,Other / unspecified,rule_only_scanned,Other / unspecified,2,Unclassified
+mostly lost to follow up,Lost to follow-up,rule_only_scanned,Lost to follow-up,2,Participant-driven
+selection criterion/protocol violation,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,2,Clinician & protocol
+study paused to address technical issues related to the app. participants removed from study .,Study / sponsor / administrative,reviewed_changed,Personal / logistical,2,Study-level
+no session data recorded,Study / sponsor / administrative,reviewed_changed,Other / unspecified,2,Study-level
+condition under investigation worsened,Lack of efficacy / progression,reviewed_changed,Other / unspecified,2,Safety & efficacy
+"drug noncompliance, other",Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,2,Clinician & protocol
+< 24 hours of insulin treatment,Protocol violation / eligibility,reviewed_changed,Other / unspecified,2,Clinician & protocol
+discharged within 48 hours of study medication,Protocol violation / eligibility,reviewed_changed,Other / unspecified,2,Clinician & protocol
+new therapy for study indication,Protocol violation / eligibility,reviewed_changed,Other / unspecified,2,Clinician & protocol
+reason not reported,Reason not reported,rule_only_scanned,Reason not reported,2,Unclassified
+adverse event other than hyperglycemia,Adverse event / safety,reviewed_confirmed,Adverse event / safety,2,Safety & efficacy
+did not complete home monitoring activities after baseline visit,Protocol violation / eligibility,reviewed_changed,Other / unspecified,2,Clinician & protocol
+pretreatment event/adverse event (ae),Adverse event / safety,rule_only_scanned,Adverse event / safety,2,Safety & efficacy
+unable to complete study visits due to covid-19,Study / sponsor / administrative,rule_only_scanned,Study / sponsor / administrative,2,Study-level
+administrative withdrawal of consent,Study / sponsor / administrative,reviewed_confirmed,Study / sponsor / administrative,2,Study-level
+"creatinine and egfr, excluded medication",Adverse event / safety,reviewed_confirmed,Adverse event / safety,2,Safety & efficacy
+hyperglycemia criteria,Lack of efficacy / progression,reviewed_changed,Protocol violation / eligibility,2,Safety & efficacy
+serious protocol violation,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,2,Clinician & protocol
+stopped using the meters,Withdrawal by subject,reviewed_changed,Other / unspecified,2,Participant-driven
+withdrawn - does not allow contact,Withdrawal by subject,rule_only_scanned,Withdrawal by subject,2,Participant-driven
+hospital readmission,Adverse event / safety,reviewed_changed,Other / unspecified,2,Safety & efficacy
+randomized but did not receive treatment,Not treated after randomisation,reviewed_changed,Other / unspecified,2,Clinician & protocol
+rejected the need of injections,Withdrawal by subject,reviewed_changed,Other / unspecified,2,Participant-driven
+abnormal laboratory value(s),Adverse event / safety,rule_only_scanned,Adverse event / safety,2,Safety & efficacy
+investigator site closed,Study / sponsor / administrative,reviewed_confirmed,Study / sponsor / administrative,2,Study-level
+lack of family interest,Personal / logistical,rule_only_scanned,Personal / logistical,2,Participant-driven
+moved or medical reason,Personal / logistical,reviewed_confirmed,Personal / logistical,2,Participant-driven
+withdrawal due to covid-19,Study / sponsor / administrative,reviewed_confirmed,Study / sponsor / administrative,2,Study-level
+withdrawn,Withdrawal by subject,rule_only_scanned,Withdrawal by subject,2,Participant-driven
+bone mass density (bmd) loss >6%,Adverse event / safety,reviewed_changed,Other / unspecified,2,Safety & efficacy
+did not meet qualifying criteria,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,2,Clinician & protocol
+do not meet inclusion criteria,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,2,Clinician & protocol
+protocol specified,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,2,Clinician & protocol
+did not receive randomized treatment,Not treated after randomisation,reviewed_changed,Other / unspecified,2,Clinician & protocol
+including: subject change of address,Personal / logistical,reviewed_changed,Other / unspecified,2,Participant-driven
+incorrectly randomised,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,2,Clinician & protocol
+intolerant to side effects,Adverse event / safety,rule_only_scanned,Adverse event / safety,2,Safety & efficacy
+procedure/device failure,Other / unspecified,reviewed_confirmed,Other / unspecified,2,Unclassified
+protocol specified withdrawal criterion met,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,2,Clinician & protocol
+severity of outcome,Other / unspecified,reviewed_confirmed,Other / unspecified,2,Unclassified
+site closure for noncompliance,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,2,Clinician & protocol
+no reason provided,Reason not reported,rule_only_scanned,Reason not reported,2,Unclassified
+reasons unknown,Other / unspecified,rule_only_scanned,Other / unspecified,2,Unclassified
+screen failure-after randomization,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,2,Clinician & protocol
+switched to oral hypoglycemic or diet,Other / unspecified,reviewed_changed,Adverse event / safety,2,Unclassified
+"trial stopped, reason missing",Study / sponsor / administrative,reviewed_changed,Other / unspecified,2,Study-level
+bmd loss >7%,Adverse event / safety,reviewed_changed,Other / unspecified,2,Safety & efficacy
+device associated symptoms,Adverse event / safety,reviewed_changed,Other / unspecified,2,Safety & efficacy
+did not initiate study procedures,Not treated after randomisation,reviewed_changed,Other / unspecified,2,Clinician & protocol
+incomplete visit/missing data,Study / sponsor / administrative,reviewed_changed,Other / unspecified,2,Study-level
+insulin dropped below authorized dose,Protocol violation / eligibility,reviewed_changed,Other / unspecified,2,Clinician & protocol
+patient's willing,Withdrawal by subject,reviewed_changed,Other / unspecified,2,Participant-driven
+randomized but not dispensed study med,Not treated after randomisation,reviewed_changed,Other / unspecified,2,Clinician & protocol
+serious noncompliance,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,2,Clinician & protocol
+site closure/site withdrawal,Study / sponsor / administrative,reviewed_confirmed,Study / sponsor / administrative,2,Study-level
+undefined,Reason not reported,reviewed_changed,Other / unspecified,2,Unclassified
+various not noted previously,Other / unspecified,reviewed_confirmed,Other / unspecified,2,Unclassified
+early termination of study prior to participant completion,Study / sponsor / administrative,rule_only_scanned,Study / sponsor / administrative,2,Study-level
+hyperglycemia that met protocol-specifie,Lack of efficacy / progression,reviewed_changed,Protocol violation / eligibility,2,Safety & efficacy
+logistic reason,Personal / logistical,rule_only_scanned,Personal / logistical,2,Participant-driven
+missing medication data at 6 and 12 months.,Study / sponsor / administrative,reviewed_changed,Other / unspecified,2,Study-level
+non-compliance & consent withdrawn,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,2,Clinician & protocol
+other adverse event,Adverse event / safety,reviewed_changed,Other / unspecified,2,Safety & efficacy
+patient's refusal to come,Withdrawal by subject,rule_only_scanned,Withdrawal by subject,2,Participant-driven
+personal and familial reason,Personal / logistical,rule_only_scanned,Personal / logistical,2,Participant-driven
+positive pregnancy test,Pregnancy,rule_only_scanned,Pregnancy,2,Safety & efficacy
+protocol defined stopping criteria,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,2,Clinician & protocol
+protocol specified withdrawal critera,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,2,Clinician & protocol
+relocation,Personal / logistical,rule_only_scanned,Personal / logistical,2,Participant-driven
+stopping criteria,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,2,Clinician & protocol
+unable to establish iv access,Other / unspecified,reviewed_confirmed,Other / unspecified,2,Unclassified
+worsening of glycosolated hemoglobin,Lack of efficacy / progression,rule_only_scanned,Lack of efficacy / progression,2,Safety & efficacy
+abnormal laboratory measure,Adverse event / safety,rule_only_scanned,Adverse event / safety,2,Safety & efficacy
+computer problem,Study / sponsor / administrative,reviewed_changed,Other / unspecified,2,Study-level
+continuous insulin infusion during tpn,Protocol violation / eligibility,reviewed_changed,Other / unspecified,2,Clinician & protocol
+device migration,Adverse event / safety,reviewed_changed,Other / unspecified,2,Safety & efficacy
+diagnosed with type 1 diabetes mellitus,Protocol violation / eligibility,reviewed_changed,Other / unspecified,2,Clinician & protocol
+did not complete study but contacted at week 52,Other / unspecified,reviewed_confirmed,Other / unspecified,2,Unclassified
+did not receive insulin,Not treated after randomisation,reviewed_changed,Other / unspecified,2,Clinician & protocol
+early study closure,Study / sponsor / administrative,rule_only_scanned,Study / sponsor / administrative,2,Study-level
+entry criterion not met,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,2,Clinician & protocol
+fasting glucose > 240 mg/dl,Lack of efficacy / progression,rule_only_scanned,Lack of efficacy / progression,2,Safety & efficacy
+hyperglycemia meeting protocol-specified discontinuation criteria,Lack of efficacy / progression,reviewed_changed,Protocol violation / eligibility,2,Safety & efficacy
+incorrect enrolment to study,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,2,Clinician & protocol
+medical diagnosis,Other / unspecified,reviewed_confirmed,Other / unspecified,2,Unclassified
+medication intolerance,Adverse event / safety,rule_only_scanned,Adverse event / safety,2,Safety & efficacy
+no evidence of study drug intake,Not treated after randomisation,reviewed_changed,Other / unspecified,2,Clinician & protocol
+no post baseline data,Study / sponsor / administrative,reviewed_changed,Other / unspecified,2,Study-level
+non-compliance with study schedule,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,2,Clinician & protocol
+not performed pre-dose examination,Protocol violation / eligibility,reviewed_changed,Other / unspecified,2,Clinician & protocol
+other eligibility criteria,Protocol violation / eligibility,reviewed_changed,Other / unspecified,2,Clinician & protocol
+other listed,Other / unspecified,rule_only_scanned,Other / unspecified,2,Unclassified
+other reasons incl. lost for follow-up,Other / unspecified,reviewed_confirmed,Other / unspecified,2,Unclassified
+"potential misconduct,gcpcompliance issue",Protocol violation / eligibility,reviewed_changed,Other / unspecified,2,Clinician & protocol
+"randomized, but not treated",Not treated after randomisation,reviewed_changed,Other / unspecified,2,Clinician & protocol
+screen failures,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,2,Clinician & protocol
+used prohibited medication,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,2,Clinician & protocol
+> three moderate hypoglycemic episodes,Adverse event / safety,rule_only_scanned,Adverse event / safety,2,Safety & efficacy
+abnormal laboratory value,Adverse event / safety,rule_only_scanned,Adverse event / safety,2,Safety & efficacy
+accidentally randomized,Protocol violation / eligibility,reviewed_changed,Other / unspecified,2,Clinician & protocol
+anaemia or excess drop in glycaemia,Adverse event / safety,reviewed_changed,Other / unspecified,2,Safety & efficacy
+antidiabetic drug prematurely stopped,Other / unspecified,reviewed_confirmed,Other / unspecified,2,Unclassified
+cancelled surgery,Other / unspecified,reviewed_confirmed,Other / unspecified,2,Unclassified
+change in injection schedule,Protocol violation / eligibility,reviewed_changed,Personal / logistical,2,Clinician & protocol
+change insulin dosage exceeding criteria,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,2,Clinician & protocol
+contradiction to study medication,Adverse event / safety,reviewed_changed,Other / unspecified,2,Safety & efficacy
+creatinine/creatinine clearance,Adverse event / safety,rule_only_scanned,Adverse event / safety,2,Safety & efficacy
+creatinine/creatinine clearance criteria,Adverse event / safety,reviewed_confirmed,Adverse event / safety,2,Safety & efficacy
+developed discontinuation criteria,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,2,Clinician & protocol
+did not receive iv loop diuretics,Not treated after randomisation,reviewed_changed,Other / unspecified,2,Clinician & protocol
+didn't meet entry criteria,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,2,Clinician & protocol
+discharged same day,Protocol violation / eligibility,reviewed_changed,Other / unspecified,2,Clinician & protocol
+discontinued due to injection,Other / unspecified,reviewed_confirmed,Other / unspecified,2,Unclassified
+found to not meet inclusion criteria during baseline session data collection.,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,2,Clinician & protocol
+glycemic discontinuation criteria,Lack of efficacy / progression,reviewed_changed,Protocol violation / eligibility,2,Safety & efficacy
+high fasting triglyceride,Adverse event / safety,reviewed_changed,Other / unspecified,2,Safety & efficacy
+hypoglycaemic episodes,Adverse event / safety,rule_only_scanned,Adverse event / safety,2,Safety & efficacy
+incarceration,Personal / logistical,reviewed_changed,Other / unspecified,2,Participant-driven
+lab abnormalities,Adverse event / safety,rule_only_scanned,Adverse event / safety,2,Safety & efficacy
+lab unable to analyze btm,Study / sponsor / administrative,reviewed_changed,Other / unspecified,2,Study-level
+laboratory test,Adverse event / safety,rule_only_scanned,Adverse event / safety,2,Safety & efficacy
+lack of complance to study procedures and less than 14 days on closed-loop,Protocol violation / eligibility,reviewed_changed,Other / unspecified,2,Clinician & protocol
+lack of glycaemic control,Lack of efficacy / progression,rule_only_scanned,Lack of efficacy / progression,2,Safety & efficacy
+lack of insurance,Personal / logistical,reviewed_changed,Other / unspecified,2,Participant-driven
+mis-randomization,Protocol violation / eligibility,reviewed_changed,Other / unspecified,2,Clinician & protocol
+miss 3 classes in a row in first 12 wks,Protocol violation / eligibility,reviewed_changed,Other / unspecified,2,Clinician & protocol
+n=1 each arm,Other / unspecified,reviewed_confirmed,Other / unspecified,2,Unclassified
+needed excluded medication,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,2,Clinician & protocol
+new diagnosis,Other / unspecified,reviewed_confirmed,Other / unspecified,2,Unclassified
+no documented reason,Reason not reported,reviewed_changed,Other / unspecified,2,Unclassified
+no longer requires study drug,Other / unspecified,reviewed_confirmed,Other / unspecified,2,Unclassified
+non serious hypoglycemia,Adverse event / safety,rule_only_scanned,Adverse event / safety,2,Safety & efficacy
+non-compliance with protocol,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,2,Clinician & protocol
+participant moving out of state,Personal / logistical,reviewed_changed,Other / unspecified,2,Participant-driven
+participant non-compliance: orientation not completed prior to class #2,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,2,Clinician & protocol
+principal investigator requested that the patient withdraw from the study,Physician / investigator decision,reviewed_changed,Withdrawal by subject,2,Clinician & protocol
+protocol deviation w/o increased risk to pt,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,2,Clinician & protocol
+safety reason,Adverse event / safety,rule_only_scanned,Adverse event / safety,2,Safety & efficacy
+severe non-compliance to the protocol,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,2,Clinician & protocol
+started insulin,Protocol violation / eligibility,reviewed_changed,Other / unspecified,2,Clinician & protocol
+subject non-compliant,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,2,Clinician & protocol
+surgery/illness,Other / unspecified,reviewed_confirmed,Other / unspecified,2,Unclassified
+unexplained,Reason not reported,reviewed_changed,Other / unspecified,2,Unclassified
+7.6% bone loss,Adverse event / safety,reviewed_changed,Other / unspecified,2,Safety & efficacy
+abnormal lab value,Adverse event / safety,rule_only_scanned,Adverse event / safety,2,Safety & efficacy
+abnormal test procedure result(s),Adverse event / safety,rule_only_scanned,Adverse event / safety,2,Safety & efficacy
+administered prohibit prior medication,Protocol violation / eligibility,reviewed_changed,Other / unspecified,2,Clinician & protocol
+administrative problem,Study / sponsor / administrative,rule_only_scanned,Study / sponsor / administrative,2,Study-level
+administrative reasons by sponsor,Study / sponsor / administrative,rule_only_scanned,Study / sponsor / administrative,2,Study-level
+adverse event (not hypoglycaemia),Adverse event / safety,rule_only_scanned,Adverse event / safety,2,Safety & efficacy
+adverse event + elevated fasting glucose,Adverse event / safety,reviewed_confirmed,Adverse event / safety,2,Safety & efficacy
+adverse event or serious adverse event,Adverse event / safety,rule_only_scanned,Adverse event / safety,2,Safety & efficacy
+adverse event prior to treatment,Adverse event / safety,rule_only_scanned,Adverse event / safety,2,Safety & efficacy
+"adverse event, prior to treatment",Adverse event / safety,rule_only_scanned,Adverse event / safety,2,Safety & efficacy
+bad metabolic control & patient security,Lack of efficacy / progression,reviewed_changed,Other / unspecified,2,Safety & efficacy
+bmd <2.5,Adverse event / safety,reviewed_changed,Other / unspecified,2,Safety & efficacy
+bone loss by dxa bone scan,Adverse event / safety,reviewed_changed,Other / unspecified,2,Safety & efficacy
+cgms data collection failed,Study / sponsor / administrative,reviewed_changed,Other / unspecified,2,Study-level
+chest pain,Adverse event / safety,reviewed_changed,Other / unspecified,2,Safety & efficacy
+clinical adverse experience,Adverse event / safety,rule_only_scanned,Adverse event / safety,2,Safety & efficacy
+conflicting hba1c results at screening,Protocol violation / eligibility,reviewed_confirmed,Protocol violation / eligibility,2,Clinician & protocol
+consecutive elevated hba1c,Lack of efficacy / progression,reviewed_changed,Adverse event / safety,2,Safety & efficacy
+consistently high glucose values,Lack of efficacy / progression,rule_only_scanned,Lack of efficacy / progression,2,Safety & efficacy
+contraindication metformin/glimepiride,Adverse event / safety,rule_only_scanned,Adverse event / safety,2,Safety & efficacy
+covid,Study / sponsor / administrative,rule_only_scanned,Study / sponsor / administrative,2,Study-level
+covid shutdown march 2020,Study / sponsor / administrative,rule_only_scanned,Study / sponsor / administrative,2,Study-level
+dbp 93 mmhg at randomization,Protocol violation / eligibility,reviewed_changed,Other / unspecified,2,Clinician & protocol
+"death, prior to treatment",Death,rule_only_scanned,Death,2,Safety & efficacy
+did not attend the termination visit,Lost to follow-up,reviewed_confirmed,Lost to follow-up,2,Participant-driven
+did not receive any treatment,Not treated after randomisation,reviewed_changed,Other / unspecified,2,Clinician & protocol
+did not take study medication,Not treated after randomisation,reviewed_changed,Other / unspecified,2,Clinician & protocol
+due to bariatric surgery,Other / unspecified,reviewed_confirmed,Other / unspecified,2,Unclassified
+due to long-term overseas business trips,Personal / logistical,reviewed_changed,Other / unspecified,2,Participant-driven
+early termination,Study / sponsor / administrative,rule_only_scanned,Study / sponsor / administrative,2,Study-level
+elevated triglyceride,Adverse event / safety,rule_only_scanned,Adverse event / safety,2,Safety & efficacy
+error in data records,Study / sponsor / administrative,reviewed_changed,Other / unspecified,2,Study-level
+excessive bone loss vs. baseline value,Adverse event / safety,reviewed_changed,Other / unspecified,2,Safety & efficacy
+exclusion criterion found the day after initiation visit,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,2,Clinician & protocol
+failure to comply with an eligibility,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,2,Clinician & protocol
+glucose >300mg/dl,Lack of efficacy / progression,rule_only_scanned,Lack of efficacy / progression,2,Safety & efficacy
+hb1ac >8%,Lack of efficacy / progression,reviewed_changed,Other / unspecified,2,Safety & efficacy
+hospitalized due to kidney transplant,Adverse event / safety,rule_only_scanned,Adverse event / safety,2,Safety & efficacy
+impossible to determine hba1c,Other / unspecified,reviewed_changed,Lack of efficacy / progression,2,Unclassified
+in receipt of disallowed medication,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,2,Clinician & protocol
+inability to obtain intravenous (iv) access,Other / unspecified,reviewed_confirmed,Other / unspecified,2,Unclassified
+incarcerated,Personal / logistical,reviewed_changed,Other / unspecified,2,Participant-driven
+inclusion criteria were not met,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,2,Clinician & protocol
+inclusion/exclusion,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,2,Clinician & protocol
+incomplete cgm dataset,Study / sponsor / administrative,reviewed_changed,Other / unspecified,2,Study-level
+incorrect medication administration,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,2,Clinician & protocol
+incorrect randomization (not treated),Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,2,Clinician & protocol
+incorrectly enrolled in study,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,2,Clinician & protocol
+indigestion,Adverse event / safety,reviewed_changed,Other / unspecified,2,Safety & efficacy
+informed consent withdrawal,Withdrawal by subject,rule_only_scanned,Withdrawal by subject,2,Participant-driven
+ingestion of drugs not allowed in study,Protocol violation / eligibility,reviewed_changed,Other / unspecified,2,Clinician & protocol
+inter-current finding at procedure,Other / unspecified,reviewed_confirmed,Other / unspecified,2,Unclassified
+iodinated contrast allergy,Adverse event / safety,reviewed_changed,Other / unspecified,2,Safety & efficacy
+laboratory findings,Adverse event / safety,rule_only_scanned,Adverse event / safety,2,Safety & efficacy
+lack of efficacy and subject compliance,Lack of efficacy / progression,rule_only_scanned,Lack of efficacy / progression,2,Safety & efficacy
+lack of time and intolerance to drug,Adverse event / safety,rule_only_scanned,Adverse event / safety,2,Safety & efficacy
+medical history of anemia,Protocol violation / eligibility,reviewed_changed,Other / unspecified,2,Clinician & protocol
+metformin dose haven't decreasd to 2.5 g,Protocol violation / eligibility,reviewed_changed,Other / unspecified,2,Clinician & protocol
+minor infection,Adverse event / safety,reviewed_changed,Other / unspecified,2,Safety & efficacy
+missed measurement,Other / unspecified,reviewed_changed,Lost to follow-up,2,Unclassified
+move,Personal / logistical,reviewed_changed,Other / unspecified,2,Participant-driven
+move to another city,Personal / logistical,reviewed_changed,Other / unspecified,2,Participant-driven
+move to another state,Personal / logistical,reviewed_changed,Other / unspecified,2,Participant-driven
+moved out of country,Personal / logistical,rule_only_scanned,Personal / logistical,2,Participant-driven
+mri incompatibility: pacemaker implanted prior to subject final mri scan,Protocol violation / eligibility,reviewed_changed,Other / unspecified,2,Clinician & protocol
+nausea,Adverse event / safety,reviewed_changed,Other / unspecified,2,Safety & efficacy
+no longer interested in participating,Withdrawal by subject,reviewed_changed,Other / unspecified,2,Participant-driven
+no longer met criteria,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,2,Clinician & protocol
+no more need of insulin,Other / unspecified,reviewed_confirmed,Other / unspecified,2,Unclassified
+no need of study drug to treat diabetes,Other / unspecified,reviewed_confirmed,Other / unspecified,2,Unclassified
+no wish to keep taking avandia,Withdrawal by subject,reviewed_changed,Other / unspecified,2,Participant-driven
+non-completion of visit activity,Protocol violation / eligibility,reviewed_changed,Other / unspecified,2,Clinician & protocol
+non-compliance with study procedures,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,2,Clinician & protocol
+non-serious hypoglycemia,Adverse event / safety,rule_only_scanned,Adverse event / safety,2,Safety & efficacy
+noncompliance with study procedures,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,2,Clinician & protocol
+not eligible,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,2,Clinician & protocol
+not received study drug,Not treated after randomisation,reviewed_changed,Other / unspecified,2,Clinician & protocol
+open-label aha treatment requested,Other / unspecified,reviewed_confirmed,Other / unspecified,2,Unclassified
+osteoporosis,Adverse event / safety,reviewed_changed,Other / unspecified,2,Safety & efficacy
+osteoporosis findings on visit 2 dxa,Adverse event / safety,reviewed_changed,Other / unspecified,2,Safety & efficacy
+other than listed above,Other / unspecified,rule_only_scanned,Other / unspecified,2,Unclassified
+other than the reason specified,Other / unspecified,rule_only_scanned,Other / unspecified,2,Unclassified
+"other, subject moved out of the country",Personal / logistical,reviewed_changed,Other / unspecified,2,Participant-driven
+"other, subject wanted hba1c to be > 7%",Withdrawal by subject,reviewed_changed,Other / unspecified,2,Participant-driven
+"other, weight gain, hypoglycaemic events",Adverse event / safety,reviewed_changed,Other / unspecified,2,Safety & efficacy
+out of country for 2 months,Personal / logistical,reviewed_changed,Other / unspecified,2,Participant-driven
+out of country for 5 months,Personal / logistical,reviewed_changed,Other / unspecified,2,Participant-driven
+pancreatic cancer,Adverse event / safety,reviewed_changed,Other / unspecified,2,Safety & efficacy
+participant did not have diabetes,Protocol violation / eligibility,reviewed_changed,Other / unspecified,2,Clinician & protocol
+participant living too far from hospital,Personal / logistical,reviewed_changed,Other / unspecified,2,Participant-driven
+participant randomized in error,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,2,Clinician & protocol
+participant unavailable due to extended travel,Personal / logistical,rule_only_scanned,Personal / logistical,2,Participant-driven
+participant's concern due to cpk levels,Adverse event / safety,reviewed_changed,Other / unspecified,2,Safety & efficacy
+participant's pcp wanted to stop drug,Physician / investigator decision,reviewed_changed,Other / unspecified,2,Clinician & protocol
+patient accidentally unblinded,Protocol violation / eligibility,reviewed_changed,Other / unspecified,2,Clinician & protocol
+patient was not eligible,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,2,Clinician & protocol
+patient withdrew consent,Withdrawal by subject,rule_only_scanned,Withdrawal by subject,2,Participant-driven
+planned major surgery,Other / unspecified,reviewed_confirmed,Other / unspecified,2,Unclassified
+positive drug screen,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,2,Clinician & protocol
+positive drug screen at admission,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,2,Clinician & protocol
+prolonged bleeding,Adverse event / safety,reviewed_changed,Other / unspecified,2,Safety & efficacy
+randomised more than once,Protocol violation / eligibility,reviewed_changed,Other / unspecified,2,Clinician & protocol
+reason not given,Reason not reported,rule_only_scanned,Reason not reported,2,Unclassified
+removed from analysis,Other / unspecified,reviewed_changed,Personal / logistical,2,Unclassified
+revascularization,Adverse event / safety,reviewed_changed,Other / unspecified,2,Safety & efficacy
+scheduled kidney transplant,Other / unspecified,reviewed_changed,Personal / logistical,2,Unclassified
+"scheduled, but no show",Lost to follow-up,reviewed_confirmed,Lost to follow-up,2,Participant-driven
+site closing,Study / sponsor / administrative,rule_only_scanned,Study / sponsor / administrative,2,Study-level
+sponsor request,Study / sponsor / administrative,rule_only_scanned,Study / sponsor / administrative,2,Study-level
+sponsor termination,Study / sponsor / administrative,rule_only_scanned,Study / sponsor / administrative,2,Study-level
+stopping criterion met,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,2,Clinician & protocol
+study terminated prematurely,Study / sponsor / administrative,rule_only_scanned,Study / sponsor / administrative,2,Study-level
+subject discontinued intervention,Withdrawal by subject,reviewed_changed,Other / unspecified,2,Participant-driven
+subject does not want to continue with pi,Withdrawal by subject,reviewed_changed,Other / unspecified,2,Participant-driven
+subject missed the schedule,Lost to follow-up,reviewed_confirmed,Lost to follow-up,2,Participant-driven
+subject moving out of state,Personal / logistical,reviewed_changed,Other / unspecified,2,Participant-driven
+subject off study drug for too long,Protocol violation / eligibility,reviewed_changed,Other / unspecified,2,Clinician & protocol
+technical problems,Study / sponsor / administrative,reviewed_changed,Other / unspecified,2,Study-level
+the patient moved to another city,Personal / logistical,rule_only_scanned,Personal / logistical,2,Participant-driven
+the sponsor was not able to provide the investigational product,Study / sponsor / administrative,rule_only_scanned,Study / sponsor / administrative,2,Study-level
+took avandamet instead of glim/met,Protocol violation / eligibility,reviewed_changed,Other / unspecified,2,Clinician & protocol
+toothache,Adverse event / safety,reviewed_changed,Other / unspecified,2,Safety & efficacy
+treatment refusal,Withdrawal by subject,rule_only_scanned,Withdrawal by subject,2,Participant-driven
+trial terminated ( site closed),Study / sponsor / administrative,rule_only_scanned,Study / sponsor / administrative,2,Study-level
+unable to re-enter us,Personal / logistical,reviewed_changed,Other / unspecified,2,Participant-driven
+unacceptable inability of site visit,Personal / logistical,reviewed_changed,Other / unspecified,2,Participant-driven
+unsatisfactory response,Lack of efficacy / progression,rule_only_scanned,Lack of efficacy / progression,2,Safety & efficacy
+unsuccessful procedure,Other / unspecified,reviewed_confirmed,Other / unspecified,2,Unclassified
+use of corticosteroid,Protocol violation / eligibility,reviewed_changed,Other / unspecified,2,Clinician & protocol
+use of lipid lowering drug,Protocol violation / eligibility,reviewed_changed,Other / unspecified,2,Clinician & protocol
+veins would not stay open during the pet scan.,Other / unspecified,reviewed_confirmed,Other / unspecified,2,Unclassified
+visit 11 dxa showed excessive bone loss,Adverse event / safety,reviewed_changed,Other / unspecified,2,Safety & efficacy
+withdrawal by parent,Withdrawal by subject,rule_only_scanned,Withdrawal by subject,2,Participant-driven
+withdrawn as birth control pill stopped,Protocol violation / eligibility,reviewed_changed,Withdrawal by subject,2,Clinician & protocol
+withdrawn by pi due to dietary miscompliance,Protocol violation / eligibility,reviewed_changed,Withdrawal by subject,2,Clinician & protocol
+withdrawn by pi due to veins not suitable for multiple blood draws,Physician / investigator decision,reviewed_changed,Withdrawal by subject,2,Clinician & protocol
+screen failed,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,1,Clinician & protocol
+study terminated due to slow enrolment,Study / sponsor / administrative,reviewed_changed,Protocol violation / eligibility,1,Study-level
+non-compliance with trial procedures,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,1,Clinician & protocol
+withdrawal by investigator,Physician / investigator decision,reviewed_changed,Withdrawal by subject,1,Clinician & protocol
+discontinuation of the study,Other / unspecified,reviewed_confirmed,Other / unspecified,1,Unclassified
+inadvertent enrolment,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,1,Clinician & protocol
+inclusion/exclusion criteria violation,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,1,Clinician & protocol
+study closed/terminated,Study / sponsor / administrative,rule_only_scanned,Study / sponsor / administrative,1,Study-level
+withdrawal of informed consent,Withdrawal by subject,rule_only_scanned,Withdrawal by subject,1,Participant-driven
+did not show up for visit 2,Lost to follow-up,rule_only_scanned,Lost to follow-up,1,Participant-driven
+poor enrollment,Study / sponsor / administrative,reviewed_changed,Protocol violation / eligibility,1,Study-level
+ineligible,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,1,Clinician & protocol
+participant dropped out as required laboratory test was not performed,Protocol violation / eligibility,reviewed_changed,Adverse event / safety,1,Clinician & protocol
+additional antihypertensive required,Protocol violation / eligibility,reviewed_changed,Other / unspecified,1,Clinician & protocol
+inability to tolerate trial medication,Adverse event / safety,reviewed_changed,Other / unspecified,1,Safety & efficacy
+"bood sugar too high, etc.",Lack of efficacy / progression,reviewed_changed,Other / unspecified,1,Safety & efficacy
+could not place iv lines.,Other / unspecified,reviewed_confirmed,Other / unspecified,1,Unclassified
+migration from the study site such that follow up visits are not possible,Personal / logistical,reviewed_changed,Lost to follow-up,1,Participant-driven
+"poor abpm, noncompliance, lab mas",Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,1,Clinician & protocol
+protocol violation/non-compliance,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,1,Clinician & protocol
+scheduling conflicts,Personal / logistical,rule_only_scanned,Personal / logistical,1,Participant-driven
+"study closed, sponsor decision",Study / sponsor / administrative,rule_only_scanned,Study / sponsor / administrative,1,Study-level
+unsuccessful implant procedure,Other / unspecified,reviewed_confirmed,Other / unspecified,1,Unclassified
+did not return for the clinic visit,Lost to follow-up,rule_only_scanned,Lost to follow-up,1,Participant-driven
+did not use the intervention,Not treated after randomisation,reviewed_changed,Other / unspecified,1,Clinician & protocol
+non-compliance by subject,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,1,Clinician & protocol
+volunteer failed to make the next visit,Lost to follow-up,reviewed_changed,Other / unspecified,1,Participant-driven
+"abdominal tumor, unrelated to device",Adverse event / safety,reviewed_changed,Other / unspecified,1,Safety & efficacy
+clamp protocol deviation; excluded from ultrasound insonification effect pop; included in safety pop,Protocol violation / eligibility,reviewed_changed,Adverse event / safety,1,Clinician & protocol
+concomitant medication,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,1,Clinician & protocol
+device did not connect,Other / unspecified,reviewed_confirmed,Other / unspecified,1,Unclassified
+diagnosis changed from type 2 to type 1,Protocol violation / eligibility,reviewed_changed,Other / unspecified,1,Clinician & protocol
+dropout due to insulin administration,Other / unspecified,reviewed_confirmed,Other / unspecified,1,Unclassified
+drug/dose adjustment required,Protocol violation / eligibility,reviewed_changed,Other / unspecified,1,Clinician & protocol
+due to low fasting blood sugar levels,Adverse event / safety,reviewed_changed,Other / unspecified,1,Safety & efficacy
+due to unavailable glucometer,Study / sponsor / administrative,reviewed_changed,Personal / logistical,1,Study-level
+early discontinuation due to hyperglycemia,Lack of efficacy / progression,rule_only_scanned,Lack of efficacy / progression,1,Safety & efficacy
+failure to control blood pressure,Lack of efficacy / progression,reviewed_changed,Other / unspecified,1,Safety & efficacy
+high plasma glucose-fasting and hba1c; investigator decision to withdraw participant,Lack of efficacy / progression,reviewed_changed,Withdrawal by subject,1,Safety & efficacy
+investigator's request,Physician / investigator decision,rule_only_scanned,Physician / investigator decision,1,Clinician & protocol
+non-compliance with study,Protocol violation / eligibility,rule_only_scanned,Protocol violation / eligibility,1,Clinician & protocol
+participant had low absolute neutrophil count value,Adverse event / safety,reviewed_changed,Other / unspecified,1,Safety & efficacy
+participant moved out of state,Personal / logistical,rule_only_scanned,Personal / logistical,1,Participant-driven
+participant moved to another city and will not come back to santiago,Personal / logistical,rule_only_scanned,Personal / logistical,1,Participant-driven
+"participant no longer wants to participate in study, has other priorities",Withdrawal by subject,reviewed_changed,Other / unspecified,1,Participant-driven
+participant was suffering from anaemia,Adverse event / safety,reviewed_changed,Other / unspecified,1,Safety & efficacy
+personal reasons,Personal / logistical,rule_only_scanned,Personal / logistical,1,Participant-driven
+"subject missed visit 3,4, came in for v5",Protocol violation / eligibility,reviewed_changed,Lost to follow-up,1,Clinician & protocol
+unevaluable data; excluded from ultrasound insonification effect pop; included in safety pop,Other / unspecified,reviewed_changed,Adverse event / safety,1,Unclassified
+well controlled fpg without insulin,Other / unspecified,reviewed_changed,Lack of efficacy / progression,1,Unclassified
+worsening of asthma symptoms resulting in oral prednisolone use.,Adverse event / safety,reviewed_changed,Lack of efficacy / progression,1,Safety & efficacy

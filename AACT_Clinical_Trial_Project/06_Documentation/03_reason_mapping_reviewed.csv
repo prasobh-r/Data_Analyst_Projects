@@ -1,0 +1,783 @@
+﻿reason_clean,rows,participants,trials,cum_share_rows,cum_share_participants,suggested_category,needs_review,matched_by,rules_matched,standard_category,final_category,review_status
+withdrawal by subject,2113,17366,721,0.1525,0.1701,Withdrawal by subject,FALSE,rule,1,,Withdrawal by subject,rule_only_scanned
+adverse event,1874,10049,625,0.2877,0.2685,Adverse event / safety,FALSE,rule,1,,Adverse event / safety,rule_only_scanned
+lost to follow-up,1838,18437,640,0.4203,0.4491,Lost to follow-up,FALSE,rule,1,,Lost to follow-up,rule_only_scanned
+protocol violation,1025,2573,360,0.4943,0.4744,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+physician decision,817,1475,280,0.5533,0.4888,Physician / investigator decision,FALSE,rule,1,,Physician / investigator decision,rule_only_scanned
+lack of efficacy,650,1886,211,0.6002,0.5073,Lack of efficacy / progression,FALSE,rule,1,,Lack of efficacy / progression,rule_only_scanned
+death,554,3335,200,0.6401,0.5399,Death,FALSE,rule,1,,Death,rule_only_scanned
+other,306,1814,97,0.6622,0.5577,Other / unspecified,FALSE,generic_other,0,,Other / unspecified,rule_only_scanned
+unclassified,157,887,66,0.6735,0.5664,Other / unspecified,FALSE,generic_other,0,,Other / unspecified,rule_only_scanned
+sponsor decision,154,411,53,0.6847,0.5704,Study / sponsor / administrative,FALSE,rule,1,,Study / sponsor / administrative,rule_only_scanned
+pregnancy,141,95,43,0.6948,0.5714,Pregnancy,FALSE,rule,1,,Pregnancy,rule_only_scanned
+withdrawal criteria,105,650,46,0.7024,0.5777,Protocol violation / eligibility,FALSE,rule,2,,Protocol violation / eligibility,rule_only_scanned
+entry criteria not met,87,181,32,0.7087,0.5795,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+non-compliance with study drug,78,70,27,0.7143,0.5802,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+poor compliance to protocol,76,185,28,0.7198,0.582,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+study terminated by sponsor,75,21153,27,0.7252,0.7892,Study / sponsor / administrative,FALSE,rule,1,,Study / sponsor / administrative,rule_only_scanned
+not treated,68,57,15,0.7301,0.7898,Other / unspecified,TRUE,no_rule,0,Not treated after randomisation,Not treated after randomisation,reviewed_changed
+other reason not defined above,58,90,10,0.7343,0.7906,Other / unspecified,FALSE,generic_other,0,,Other / unspecified,rule_only_scanned
+voluntary withdrawal,44,912,15,0.7375,0.7996,Withdrawal by subject,FALSE,rule,1,,Withdrawal by subject,rule_only_scanned
+reason not specified,44,240,16,0.7407,0.8019,Reason not reported,FALSE,blank_or_not_provided,0,,Reason not reported,rule_only_scanned
+randomized but not treated,39,79,15,0.7435,0.8027,Other / unspecified,TRUE,no_rule,0,Not treated after randomisation,Not treated after randomisation,reviewed_changed
+hyperglycemic rescue,38,1339,9,0.7462,0.8158,Lack of efficacy / progression,FALSE,rule,1,,Lack of efficacy / progression,rule_only_scanned
+subject no longer meets study criteria,38,185,13,0.749,0.8176,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+loss of glucose control,35,52,13,0.7515,0.8181,Lack of efficacy / progression,FALSE,rule,1,,Lack of efficacy / progression,rule_only_scanned
+poor/non-compliance,35,49,14,0.754,0.8186,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+protocol deviation,34,107,13,0.7565,0.8197,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+non compliant with protocol,33,68,7,0.7588,0.8203,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+subject decision,32,133,13,0.7611,0.8216,Withdrawal by subject,FALSE,rule,1,,Withdrawal by subject,rule_only_scanned
+hyperglycemia,32,103,10,0.7635,0.8226,Lack of efficacy / progression,FALSE,rule,1,,Lack of efficacy / progression,rule_only_scanned
+non-compliance,32,70,9,0.7658,0.8233,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+major protocol deviation,29,195,8,0.7679,0.8252,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+investigator decision,27,46,9,0.7698,0.8257,Physician / investigator decision,FALSE,rule,1,,Physician / investigator decision,rule_only_scanned
+patient moved,26,57,11,0.7717,0.8262,Personal / logistical,FALSE,rule,1,,Personal / logistical,rule_only_scanned
+missing follow-up information,26,38,6,0.7736,0.8266,Lost to follow-up,FALSE,rule,1,,Lost to follow-up,rule_only_scanned
+other reason,25,95,10,0.7754,0.8275,Other / unspecified,FALSE,generic_other,0,,Other / unspecified,rule_only_scanned
+screen failure,25,13,8,0.7772,0.8277,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+other than specified,24,631,7,0.7789,0.8339,Other / unspecified,FALSE,generic_other,0,,Other / unspecified,rule_only_scanned
+withdrawal of consent,24,154,7,0.7806,0.8354,Withdrawal by subject,FALSE,rule,1,,Withdrawal by subject,rule_only_scanned
+at the participant's own request,23,297,8,0.7823,0.8383,Withdrawal by subject,FALSE,rule,1,,Withdrawal by subject,rule_only_scanned
+subject withdrew consent,23,78,9,0.784,0.839,Withdrawal by subject,FALSE,rule,1,,Withdrawal by subject,rule_only_scanned
+pretreatment event/adverse event,23,70,8,0.7856,0.8397,Adverse event / safety,FALSE,rule,1,,Adverse event / safety,rule_only_scanned
+other reasons,22,177,8,0.7872,0.8415,Other / unspecified,FALSE,generic_other,0,,Other / unspecified,rule_only_scanned
+familial and personal reasons,22,149,9,0.7888,0.8429,Personal / logistical,FALSE,rule,1,,Personal / logistical,rule_only_scanned
+incorrect enrollment,22,52,10,0.7904,0.8434,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+excluded medication,22,19,7,0.792,0.8436,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+site closure,21,31,9,0.7935,0.8439,Study / sponsor / administrative,FALSE,rule,1,,Study / sponsor / administrative,rule_only_scanned
+site terminated by sponsor,19,627,6,0.7948,0.8501,Study / sponsor / administrative,FALSE,rule,1,,Study / sponsor / administrative,rule_only_scanned
+various,19,113,8,0.7962,0.8512,Other / unspecified,FALSE,generic_other,0,,Other / unspecified,rule_only_scanned
+scheduling conflict,18,1,1,0.7975,0.8512,Personal / logistical,FALSE,rule,1,,Personal / logistical,rule_only_scanned
+administrative problems,17,198,4,0.7987,0.8531,Study / sponsor / administrative,FALSE,rule,1,,Study / sponsor / administrative,rule_only_scanned
+"patient refusal to continue,not due toae",17,73,4,0.8,0.8538,Withdrawal by subject,FALSE,rule,1,,Withdrawal by subject,rule_only_scanned
+hypoglycemia,17,15,6,0.8012,0.854,Adverse event / safety,FALSE,rule,1,,Adverse event / safety,rule_only_scanned
+other than specified above,16,184,8,0.8024,0.8558,Other / unspecified,FALSE,generic_other,0,,Other / unspecified,rule_only_scanned
+other incl. lack of efficacy,16,58,6,0.8035,0.8563,Other / unspecified,TRUE,generic_other,1,Other / unspecified,Other / unspecified,reviewed_confirmed
+missing fitbit data but not lost to follow up,16,17,1,0.8047,0.8565,Lost to follow-up,FALSE,rule,1,Other / unspecified,Other / unspecified,reviewed_changed
+inadvertent enrollment,16,13,3,0.8058,0.8566,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+missing fitbit data and lost to follow up,16,11,1,0.807,0.8567,Lost to follow-up,FALSE,rule,1,,Lost to follow-up,rule_only_scanned
+did not attend final study visit but had fitbit data,16,1,1,0.8081,0.8568,Lost to follow-up,FALSE,rule,1,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_changed
+persistent hyperglycemia,15,26,3,0.8092,0.857,Lack of efficacy / progression,FALSE,rule,1,,Lack of efficacy / progression,rule_only_scanned
+study specific discontinuation criteria,14,577,7,0.8102,0.8627,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+investigator's decision,14,44,3,0.8112,0.8631,Physician / investigator decision,FALSE,rule,1,,Physician / investigator decision,rule_only_scanned
+participant moved,14,9,4,0.8122,0.8632,Personal / logistical,FALSE,rule,1,,Personal / logistical,rule_only_scanned
+laboratory adverse event,14,5,3,0.8132,0.8632,Adverse event / safety,FALSE,rule,1,,Adverse event / safety,rule_only_scanned
+randomized in error,14,4,4,0.8143,0.8633,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+liver function test abnormality,14,2,2,0.8153,0.8633,Adverse event / safety,FALSE,rule,1,,Adverse event / safety,rule_only_scanned
+study termination,13,2444,5,0.8162,0.8872,Study / sponsor / administrative,FALSE,rule,1,,Study / sponsor / administrative,rule_only_scanned
+did not continue in extension,13,603,1,0.8171,0.8931,Study / sponsor / administrative,FALSE,rule,1,,Study / sponsor / administrative,rule_only_scanned
+discontinued in preceding trial,13,241,1,0.8181,0.8955,Study / sponsor / administrative,FALSE,rule,1,,Study / sponsor / administrative,rule_only_scanned
+other reason (not specified),13,70,5,0.819,0.8962,Other / unspecified,FALSE,generic_other,0,,Other / unspecified,rule_only_scanned
+safety reasons,13,9,6,0.82,0.8963,Adverse event / safety,FALSE,rule,1,,Adverse event / safety,rule_only_scanned
+administrative reason by sponsor,13,6,5,0.8209,0.8963,Study / sponsor / administrative,FALSE,rule,1,,Study / sponsor / administrative,rule_only_scanned
+inclusion/exclusion criteria not met,13,6,3,0.8218,0.8964,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+subject non-compliance,12,50,6,0.8227,0.8969,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+severe non-compliance to protocol,12,22,6,0.8236,0.8971,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+other - as reported by the investigator,12,21,3,0.8244,0.8973,Other / unspecified,TRUE,generic_other,1,Other / unspecified,Other / unspecified,reviewed_confirmed
+no longer met study criteria,12,20,4,0.8253,0.8975,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+did not meet entrance criteria,12,15,3,0.8262,0.8976,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+administrative error,12,6,3,0.827,0.8977,Study / sponsor / administrative,FALSE,rule,1,,Study / sponsor / administrative,rule_only_scanned
+moved out of state,12,3,2,0.8279,0.8977,Personal / logistical,FALSE,rule,1,,Personal / logistical,rule_only_scanned
+hyperglycemia meeting discontinuation criteria,11,103,2,0.8287,0.8987,Protocol violation / eligibility,TRUE,rule,2,Lack of efficacy / progression,Lack of efficacy / progression,reviewed_changed
+investigator's discretion,11,15,5,0.8295,0.8989,Physician / investigator decision,FALSE,rule,1,,Physician / investigator decision,rule_only_scanned
+hypoglycaemia,11,11,4,0.8303,0.899,Adverse event / safety,FALSE,rule,1,,Adverse event / safety,rule_only_scanned
+other than listed,11,11,2,0.8311,0.8991,Other / unspecified,FALSE,generic_other,0,,Other / unspecified,rule_only_scanned
+safety,11,5,4,0.8319,0.8992,Adverse event / safety,FALSE,rule,1,,Adverse event / safety,rule_only_scanned
+patient decision,10,43,4,0.8326,0.8996,Withdrawal by subject,FALSE,rule,1,,Withdrawal by subject,rule_only_scanned
+refused to continue trial medication,10,42,2,0.8333,0.9,Withdrawal by subject,FALSE,rule,1,,Withdrawal by subject,rule_only_scanned
+other protocol specified criteria,10,26,3,0.834,0.9002,Other / unspecified,TRUE,generic_other,1,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_changed
+administrative,10,10,4,0.8348,0.9003,Study / sponsor / administrative,FALSE,rule,1,,Study / sponsor / administrative,rule_only_scanned
+treatment eligibility criteria not met,10,6,1,0.8355,0.9004,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+administrative problems; misrandomized,10,2,1,0.8362,0.9004,Study / sponsor / administrative,FALSE,rule,1,,Study / sponsor / administrative,rule_only_scanned
+different monotherapy diabetic drug,10,2,1,0.8369,0.9004,Other / unspecified,TRUE,no_rule,0,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_changed
+violation of exclusion criteria,10,2,1,0.8376,0.9005,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+wrong monotherapy administered,10,2,1,0.8384,0.9005,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+abnormal laboratory values,10,1,1,0.8391,0.9005,Adverse event / safety,FALSE,rule,1,,Adverse event / safety,rule_only_scanned
+family emergency; had to go to england,10,1,1,0.8398,0.9005,Personal / logistical,FALSE,rule,1,,Personal / logistical,rule_only_scanned
+physician prescribed antidiabetic drug,10,1,1,0.8405,0.9005,Physician / investigator decision,FALSE,rule,1,,Physician / investigator decision,rule_only_scanned
+withdrawal from trial before exposure,10,1,1,0.8412,0.9005,Withdrawal by subject,FALSE,rule,1,,Withdrawal by subject,rule_only_scanned
+withdrew consent,10,1,1,0.842,0.9005,Withdrawal by subject,FALSE,rule,1,,Withdrawal by subject,rule_only_scanned
+personal reason,9,89,3,0.8426,0.9014,Personal / logistical,FALSE,rule,1,,Personal / logistical,rule_only_scanned
+"sponsor decision, arm discontinued",9,85,1,0.8433,0.9022,Study / sponsor / administrative,FALSE,rule,1,,Study / sponsor / administrative,rule_only_scanned
+unsatisfactory therapeutic effect,9,58,4,0.8439,0.9028,Lack of efficacy / progression,FALSE,rule,1,,Lack of efficacy / progression,rule_only_scanned
+"refusal to continue, not due to ae",9,38,1,0.8446,0.9032,Withdrawal by subject,FALSE,rule,1,,Withdrawal by subject,rule_only_scanned
+noncompliance with study drug,9,15,3,0.8452,0.9033,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+reason other than those specified,9,14,1,0.8459,0.9035,Other / unspecified,FALSE,generic_other,0,,Other / unspecified,rule_only_scanned
+incorrect enrolment,9,6,3,0.8465,0.9035,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+failure to meet randomization criteria,9,5,3,0.8472,0.9036,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+non-treatment-related reasons,9,3,1,0.8478,0.9036,Other / unspecified,FALSE,generic_other,0,,Other / unspecified,rule_only_scanned
+participant unavailability,9,3,2,0.8485,0.9036,Personal / logistical,FALSE,rule,1,,Personal / logistical,rule_only_scanned
+participant non-compliance,9,2,2,0.8491,0.9036,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+withdrawn due to major protocol violation,9,2,1,0.8498,0.9037,Protocol violation / eligibility,FALSE,rule,2,,Protocol violation / eligibility,rule_only_scanned
+participant decided to discontinue treatment and only return for single final visit,9,1,1,0.8504,0.9037,Withdrawal by subject,FALSE,rule,1,,Withdrawal by subject,rule_only_scanned
+participant was unresponsive and too far out of window to resume treatment,9,1,1,0.8511,0.9037,Lost to follow-up,TRUE,rule,2,Lost to follow-up,Lost to follow-up,reviewed_confirmed
+patient decision due to changes in personal life,9,1,1,0.8517,0.9037,Personal / logistical,FALSE,rule,2,,Personal / logistical,rule_only_scanned
+site terminated participant due to sponsor directions,9,1,1,0.8524,0.9037,Study / sponsor / administrative,FALSE,rule,1,,Study / sponsor / administrative,rule_only_scanned
+sponsor decision due to inadvertent enrollment,9,1,1,0.853,0.9037,Protocol violation / eligibility,FALSE,rule,2,,Protocol violation / eligibility,rule_only_scanned
+did not complete year 4 follow-up,8,616,1,0.8536,0.9097,Lost to follow-up,FALSE,rule,1,,Lost to follow-up,rule_only_scanned
+missed closeout visit,8,160,1,0.8542,0.9113,Lost to follow-up,FALSE,rule,1,,Lost to follow-up,rule_only_scanned
+investigator discretion,8,108,3,0.8547,0.9124,Physician / investigator decision,FALSE,rule,1,,Physician / investigator decision,rule_only_scanned
+covid 19,8,55,3,0.8553,0.9129,Study / sponsor / administrative,FALSE,rule,1,,Study / sponsor / administrative,rule_only_scanned
+assigned treatment by mistake,8,23,3,0.8559,0.9131,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+fasting plasma glucose level increased,8,19,2,0.8565,0.9133,Lack of efficacy / progression,FALSE,rule,1,,Lack of efficacy / progression,rule_only_scanned
+site terminated,8,11,3,0.8571,0.9134,Study / sponsor / administrative,FALSE,rule,1,,Study / sponsor / administrative,rule_only_scanned
+study site terminated by sponsor,8,11,3,0.8576,0.9135,Study / sponsor / administrative,FALSE,rule,1,,Study / sponsor / administrative,rule_only_scanned
+sponsor's decision,8,7,3,0.8582,0.9136,Study / sponsor / administrative,FALSE,rule,1,,Study / sponsor / administrative,rule_only_scanned
+inconvenient schedule,8,4,2,0.8588,0.9136,Personal / logistical,FALSE,rule,1,,Personal / logistical,rule_only_scanned
+did not meet continuation criteria,8,3,1,0.8594,0.9137,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+schedule conflict,8,2,2,0.8599,0.9137,Personal / logistical,FALSE,rule,1,,Personal / logistical,rule_only_scanned
+eligibility criteria not met,8,1,1,0.8605,0.9137,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+fasting plasma glucose >240 mg/dl,8,1,1,0.8611,0.9137,Lack of efficacy / progression,FALSE,rule,1,,Lack of efficacy / progression,rule_only_scanned
+glycemia over 13.3 millimole per litre,8,1,1,0.8617,0.9137,Other / unspecified,TRUE,no_rule,0,Lack of efficacy / progression,Lack of efficacy / progression,reviewed_changed
+non-compliance with study medication,8,1,1,0.8622,0.9137,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+participant out of assessment window,8,1,1,0.8628,0.9137,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+participant travelled overseas,8,1,1,0.8634,0.9138,Personal / logistical,FALSE,rule,1,,Personal / logistical,rule_only_scanned
+withdrawal by participant,8,1,1,0.864,0.9138,Withdrawal by subject,FALSE,rule,1,,Withdrawal by subject,rule_only_scanned
+terminated by sponsor,7,144,3,0.8645,0.9152,Study / sponsor / administrative,FALSE,rule,1,,Study / sponsor / administrative,rule_only_scanned
+protocol specified discontinuation,7,131,2,0.865,0.9165,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+reasons other than stated above,7,95,1,0.8655,0.9174,Other / unspecified,FALSE,generic_other,0,,Other / unspecified,rule_only_scanned
+termination of study by sponsor,7,82,1,0.866,0.9182,Study / sponsor / administrative,FALSE,rule,1,,Study / sponsor / administrative,rule_only_scanned
+closed site,7,59,3,0.8665,0.9188,Study / sponsor / administrative,FALSE,rule,1,,Study / sponsor / administrative,rule_only_scanned
+other reason (incl. lack of efficacy),7,31,1,0.867,0.9191,Other / unspecified,TRUE,generic_other,1,Other / unspecified,Other / unspecified,reviewed_confirmed
+poor compliance,7,22,3,0.8675,0.9193,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+reason not provided,7,15,2,0.868,0.9194,Reason not reported,FALSE,blank_or_not_provided,0,,Reason not reported,rule_only_scanned
+creatinine / creatinine clearance,7,12,1,0.8685,0.9195,Adverse event / safety,FALSE,rule,1,,Adverse event / safety,rule_only_scanned
+conflict with the stopping criteria,7,9,4,0.869,0.9196,Protocol violation / eligibility,FALSE,rule,2,,Protocol violation / eligibility,rule_only_scanned
+other reason than listed,7,9,1,0.8695,0.9197,Other / unspecified,FALSE,generic_other,0,,Other / unspecified,rule_only_scanned
+progressive disease,7,7,3,0.87,0.9198,Lack of efficacy / progression,FALSE,rule,1,,Lack of efficacy / progression,rule_only_scanned
+non compliance with protocol,7,6,1,0.8705,0.9199,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+required restricted medication,7,3,2,0.871,0.9199,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+early termination criteria met,7,2,1,0.8716,0.9199,Protocol violation / eligibility,FALSE,rule,2,,Protocol violation / eligibility,rule_only_scanned
+contraindication,7,1,1,0.8721,0.9199,Adverse event / safety,FALSE,rule,1,,Adverse event / safety,rule_only_scanned
+diabetologist nurse in the study,7,1,1,0.8726,0.9199,Other / unspecified,TRUE,no_rule,0,Other / unspecified,Other / unspecified,reviewed_confirmed
+didn't return for continuation of study,7,1,1,0.8731,0.9199,Lost to follow-up,FALSE,rule,1,,Lost to follow-up,rule_only_scanned
+exclusion citeria not met on visit 4,7,1,1,0.8736,0.9199,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+increased serum creatinine from baseline,7,1,1,0.8741,0.92,Adverse event / safety,FALSE,rule,1,,Adverse event / safety,rule_only_scanned
+noncompliance with study drug regimen,7,1,1,0.8746,0.92,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+other (house moving),7,1,1,0.8751,0.92,Other / unspecified,FALSE,generic_other,0,Personal / logistical,Personal / logistical,reviewed_changed
+participant was randomized by mistake,7,1,1,0.8756,0.92,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+per medical monitor regarding thyroid-stimulating hormone level,7,1,1,0.8761,0.92,Physician / investigator decision,FALSE,rule,1,,Physician / investigator decision,rule_only_scanned
+protocol violated,7,1,1,0.8766,0.92,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+sponsor decided to withdraw participant,7,1,1,0.8771,0.92,Study / sponsor / administrative,TRUE,rule,2,Study / sponsor / administrative,Study / sponsor / administrative,reviewed_confirmed
+st depression at randomisation in ecg,7,1,1,0.8776,0.92,Other / unspecified,TRUE,no_rule,0,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_changed
+state ban of biological samples export,7,1,1,0.8781,0.92,Other / unspecified,TRUE,no_rule,0,Study / sponsor / administrative,Study / sponsor / administrative,reviewed_changed
+therapeutic failure/lack of efficacy,7,1,1,0.8786,0.92,Lack of efficacy / progression,FALSE,rule,1,,Lack of efficacy / progression,rule_only_scanned
+unable to place catheter for blood draws,7,1,1,0.8791,0.92,Other / unspecified,TRUE,no_rule,0,Other / unspecified,Other / unspecified,reviewed_confirmed
+noncompliance,6,48,3,0.8796,0.9205,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+other reasons not specified,6,34,2,0.88,0.9209,Other / unspecified,FALSE,generic_other,0,,Other / unspecified,rule_only_scanned
+creatinine or egfr withdrawal criteria,6,32,2,0.8804,0.9212,Adverse event / safety,TRUE,rule,3,Adverse event / safety,Adverse event / safety,reviewed_confirmed
+"non-compliance, not met criteria, etc.",6,29,2,0.8809,0.9214,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+protocol non-compliance,6,29,3,0.8813,0.9217,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+lack of efficacy-loss of glucose control,6,18,2,0.8817,0.9219,Lack of efficacy / progression,FALSE,rule,1,,Lack of efficacy / progression,rule_only_scanned
+"non-compliance, not met criteria etc.",6,16,2,0.8822,0.9221,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+refused to continue medication,6,12,1,0.8826,0.9222,Withdrawal by subject,FALSE,rule,1,,Withdrawal by subject,rule_only_scanned
+hyperglycemia discontinuation criteria,6,11,2,0.883,0.9223,Protocol violation / eligibility,TRUE,rule,2,Lack of efficacy / progression,Lack of efficacy / progression,reviewed_changed
+refused treatment,6,10,1,0.8835,0.9224,Withdrawal by subject,FALSE,rule,1,,Withdrawal by subject,rule_only_scanned
+treatment non-compliance,6,10,2,0.8839,0.9225,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+failure to return,6,8,1,0.8843,0.9226,Other / unspecified,TRUE,no_rule,0,Lost to follow-up,Lost to follow-up,reviewed_changed
+participants discontinued study treatment due to other reasons,6,5,1,0.8848,0.9226,Other / unspecified,TRUE,no_rule,0,Other / unspecified,Other / unspecified,reviewed_confirmed
+randomized and not treated,6,4,2,0.8852,0.9227,Other / unspecified,TRUE,no_rule,0,Not treated after randomisation,Not treated after randomisation,reviewed_changed
+dose discontinued per sponsor decision,6,3,1,0.8856,0.9227,Study / sponsor / administrative,FALSE,rule,1,,Study / sponsor / administrative,rule_only_scanned
+no longer requires study treatment,6,3,2,0.8861,0.9227,Other / unspecified,TRUE,no_rule,0,Other / unspecified,Other / unspecified,reviewed_confirmed
+non compliance with study drug,6,3,2,0.8865,0.9227,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+not compliant with the protocol,6,2,1,0.8869,0.9228,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+personal matter,6,2,2,0.8874,0.9228,Personal / logistical,FALSE,rule,1,,Personal / logistical,rule_only_scanned
+transfer,6,2,1,0.8878,0.9228,Other / unspecified,TRUE,no_rule,0,Personal / logistical,Personal / logistical,reviewed_changed
+covid-19 (coronavirus disease) lockdown,6,1,1,0.8882,0.9228,Study / sponsor / administrative,FALSE,rule,1,,Study / sponsor / administrative,rule_only_scanned
+failed screening,6,1,1,0.8887,0.9228,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+jury duty,6,1,1,0.8891,0.9228,Other / unspecified,TRUE,no_rule,0,Personal / logistical,Personal / logistical,reviewed_changed
+left the city to get a job,6,1,1,0.8895,0.9228,Other / unspecified,TRUE,no_rule,0,Personal / logistical,Personal / logistical,reviewed_changed
+participant started new diabetic drug,6,1,1,0.89,0.9229,Other / unspecified,TRUE,no_rule,0,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_changed
+principle investigator decision,6,1,1,0.8904,0.9229,Physician / investigator decision,FALSE,rule,1,,Physician / investigator decision,rule_only_scanned
+protocol-specified withdrawal criterion met,6,1,1,0.8908,0.9229,Protocol violation / eligibility,FALSE,rule,2,,Protocol violation / eligibility,rule_only_scanned
+study drug non-compliance,6,1,1,0.8913,0.9229,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+"subjects randomised, not treated, protocol deviation",6,1,1,0.8917,0.9229,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+"subjects randomised, not treated, withdrawal by subject",6,1,1,0.8921,0.9229,Withdrawal by subject,FALSE,rule,1,,Withdrawal by subject,rule_only_scanned
+completion status unknown,5,57,1,0.8925,0.9235,Other / unspecified,FALSE,generic_other,0,,Other / unspecified,rule_only_scanned
+other reason not specified,5,36,2,0.8928,0.9238,Other / unspecified,FALSE,generic_other,0,,Other / unspecified,rule_only_scanned
+requirement for restricted medication,5,23,2,0.8932,0.924,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+gcp violation,5,17,2,0.8936,0.9242,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+disposition missing due to fire at site,5,16,1,0.8939,0.9244,Other / unspecified,TRUE,no_rule,0,Study / sponsor / administrative,Study / sponsor / administrative,reviewed_changed
+non compliance,5,16,2,0.8943,0.9245,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+patient withdrawal (not due to ae),5,15,1,0.8946,0.9247,Withdrawal by subject,FALSE,rule,1,,Withdrawal by subject,rule_only_scanned
+poor/noncompliance,5,14,2,0.895,0.9248,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+all other reasons combined,5,10,1,0.8954,0.9249,Other / unspecified,TRUE,no_rule,0,Other / unspecified,Other / unspecified,reviewed_confirmed
+died,5,9,2,0.8957,0.925,Death,FALSE,rule,1,,Death,rule_only_scanned
+for other reason,5,7,1,0.8961,0.9251,Other / unspecified,TRUE,no_rule,0,Other / unspecified,Other / unspecified,reviewed_confirmed
+significant protocol deviation,5,6,2,0.8964,0.9251,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+clearly not eligible for the study,5,5,2,0.8968,0.9252,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+lost to follow up,5,5,2,0.8972,0.9252,Lost to follow-up,FALSE,rule,1,,Lost to follow-up,rule_only_scanned
+subject moved,5,5,2,0.8975,0.9253,Personal / logistical,FALSE,rule,1,,Personal / logistical,rule_only_scanned
+subject/guardian decision,5,5,1,0.8979,0.9253,Other / unspecified,TRUE,no_rule,0,Withdrawal by subject,Withdrawal by subject,reviewed_changed
+withdrawal by parent/guardian,5,5,2,0.8983,0.9254,Withdrawal by subject,FALSE,rule,1,,Withdrawal by subject,rule_only_scanned
+principal investigator discretion,5,4,2,0.8986,0.9254,Physician / investigator decision,FALSE,rule,1,,Physician / investigator decision,rule_only_scanned
+received steroids,5,4,2,0.899,0.9254,Other / unspecified,TRUE,no_rule,0,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_changed
+covid-19,5,3,1,0.8993,0.9255,Study / sponsor / administrative,FALSE,rule,1,,Study / sponsor / administrative,rule_only_scanned
+reason not available,5,3,1,0.8997,0.9255,Reason not reported,FALSE,blank_or_not_provided,0,,Reason not reported,rule_only_scanned
+adverse event in pre-treatment period,5,1,1,0.9001,0.9255,Adverse event / safety,FALSE,rule,1,,Adverse event / safety,rule_only_scanned
+chest x-ray showed a suspicious shadow,5,1,1,0.9004,0.9255,Other / unspecified,TRUE,no_rule,0,Other / unspecified,Other / unspecified,reviewed_confirmed
+develop anemia,5,1,1,0.9008,0.9255,Other / unspecified,TRUE,no_rule,0,Adverse event / safety,Adverse event / safety,reviewed_changed
+other:family emergency,5,1,1,0.9011,0.9255,Other / unspecified,TRUE,generic_other,1,Personal / logistical,Personal / logistical,reviewed_changed
+other:randomised by error,5,1,1,0.9015,0.9255,Other / unspecified,FALSE,generic_other,0,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_changed
+other:subject hasa to fly to greece for a family emergency and will not be back till 4-5 months,5,1,1,0.9019,0.9256,Other / unspecified,TRUE,generic_other,1,Personal / logistical,Personal / logistical,reviewed_changed
+personal emergency,5,1,1,0.9022,0.9256,Personal / logistical,FALSE,rule,1,,Personal / logistical,rule_only_scanned
+subject request to discontinue treatment,5,1,1,0.9026,0.9256,Withdrawal by subject,FALSE,rule,1,,Withdrawal by subject,rule_only_scanned
+time issues,5,1,1,0.9029,0.9256,Other / unspecified,TRUE,no_rule,0,Personal / logistical,Personal / logistical,reviewed_changed
+withdrawal by principal investigator due to protocol deviation,5,1,1,0.9033,0.9256,Protocol violation / eligibility,FALSE,rule,3,,Protocol violation / eligibility,rule_only_scanned
+lost to follow-up for all-cause death,4,1211,1,0.9036,0.9375,Lost to follow-up,TRUE,rule,2,Lost to follow-up,Lost to follow-up,reviewed_confirmed
+gcp violations,4,145,2,0.9039,0.9389,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+participant withdrew consent,4,139,1,0.9042,0.9402,Withdrawal by subject,FALSE,rule,1,,Withdrawal by subject,rule_only_scanned
+received rescue therapy,4,108,2,0.9045,0.9413,Lack of efficacy / progression,FALSE,rule,1,,Lack of efficacy / progression,rule_only_scanned
+diverse reasons,4,79,2,0.9047,0.9421,Other / unspecified,TRUE,no_rule,0,Other / unspecified,Other / unspecified,reviewed_confirmed
+non-compliant or unable to contact,4,62,1,0.905,0.9427,Lost to follow-up,TRUE,rule,2,Lost to follow-up,Lost to follow-up,reviewed_confirmed
+site discontinued study participation,4,51,2,0.9053,0.9432,Other / unspecified,TRUE,no_rule,0,Study / sponsor / administrative,Study / sponsor / administrative,reviewed_changed
+patient withdrawn,4,29,1,0.9056,0.9435,Withdrawal by subject,FALSE,rule,1,,Withdrawal by subject,rule_only_scanned
+missing,4,26,2,0.9059,0.9437,Other / unspecified,TRUE,no_rule,0,Reason not reported,Reason not reported,reviewed_changed
+"study criteria,compliance,safety, other",4,24,1,0.9062,0.9439,Adverse event / safety,TRUE,rule,2,Other / unspecified,Other / unspecified,reviewed_changed
+consent withdrawn,4,20,2,0.9065,0.9441,Withdrawal by subject,FALSE,rule,1,,Withdrawal by subject,rule_only_scanned
+therapeutic failure/ lack of efficacy,4,19,1,0.9068,0.9443,Lack of efficacy / progression,FALSE,rule,1,,Lack of efficacy / progression,rule_only_scanned
+clinical endpoint (esrd),4,18,1,0.9071,0.9445,Other / unspecified,TRUE,no_rule,0,Other / unspecified,Other / unspecified,reviewed_confirmed
+lack of compliance,4,17,2,0.9073,0.9447,Other / unspecified,TRUE,no_rule,0,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_changed
+did not receive study drug,4,16,2,0.9076,0.9448,Other / unspecified,TRUE,no_rule,0,Not treated after randomisation,Not treated after randomisation,reviewed_changed
+clinical adverse event,4,15,2,0.9079,0.945,Adverse event / safety,FALSE,rule,1,,Adverse event / safety,rule_only_scanned
+non-compliance issues,4,14,2,0.9082,0.9451,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+did not receive study medication,4,13,2,0.9085,0.9452,Other / unspecified,TRUE,no_rule,0,Not treated after randomisation,Not treated after randomisation,reviewed_changed
+illness or injury unrelated to research study,4,13,1,0.9088,0.9454,Other / unspecified,TRUE,no_rule,0,Other / unspecified,Other / unspecified,reviewed_confirmed
+loss glucose control,4,12,2,0.9091,0.9455,Lack of efficacy / progression,FALSE,rule,1,,Lack of efficacy / progression,rule_only_scanned
+not recorded,4,12,2,0.9094,0.9456,Other / unspecified,TRUE,no_rule,0,Reason not reported,Reason not reported,reviewed_changed
+protocol required discontinuation,4,11,2,0.9097,0.9457,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+censored - study completion,4,10,1,0.9099,0.9458,Other / unspecified,TRUE,no_rule,0,Study / sponsor / administrative,Study / sponsor / administrative,reviewed_changed
+excluded due to data integrity issues,4,9,1,0.9102,0.9459,Other / unspecified,TRUE,no_rule,0,Study / sponsor / administrative,Study / sponsor / administrative,reviewed_changed
+not reported,4,9,2,0.9105,0.946,Reason not reported,FALSE,blank_or_not_provided,0,,Reason not reported,rule_only_scanned
+protocol discontinuation criteria,4,9,2,0.9108,0.9461,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+lack of trial product,4,8,1,0.9111,0.9462,Other / unspecified,TRUE,no_rule,0,Study / sponsor / administrative,Study / sponsor / administrative,reviewed_changed
+allergic reaction,4,7,2,0.9114,0.9462,Other / unspecified,TRUE,no_rule,0,Adverse event / safety,Adverse event / safety,reviewed_changed
+not interested in participating,4,6,1,0.9117,0.9463,Other / unspecified,TRUE,no_rule,0,Withdrawal by subject,Withdrawal by subject,reviewed_changed
+perceived lack of efficacy,4,6,2,0.912,0.9463,Lack of efficacy / progression,FALSE,rule,1,,Lack of efficacy / progression,rule_only_scanned
+withdrawal,4,6,2,0.9123,0.9464,Withdrawal by subject,FALSE,rule,1,,Withdrawal by subject,rule_only_scanned
+intro of new anti-diabetic medication,4,5,1,0.9125,0.9464,Other / unspecified,TRUE,no_rule,0,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_changed
+missed study visits,4,5,1,0.9128,0.9465,Lost to follow-up,FALSE,rule,1,,Lost to follow-up,rule_only_scanned
+poor venous access,4,5,2,0.9131,0.9465,Other / unspecified,TRUE,no_rule,0,Other / unspecified,Other / unspecified,reviewed_confirmed
+quality issues,4,5,1,0.9134,0.9466,Other / unspecified,TRUE,no_rule,0,Other / unspecified,Other / unspecified,reviewed_confirmed
+covid-19 infection,4,4,1,0.9137,0.9466,Study / sponsor / administrative,FALSE,rule,1,,Study / sponsor / administrative,rule_only_scanned
+false treatment,4,4,1,0.914,0.9467,Other / unspecified,TRUE,no_rule,0,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_changed
+insufficient clinical response,4,4,1,0.9143,0.9467,Lack of efficacy / progression,FALSE,rule,1,,Lack of efficacy / progression,rule_only_scanned
+no longer willing to participate,4,4,1,0.9146,0.9468,Withdrawal by subject,FALSE,rule,1,,Withdrawal by subject,rule_only_scanned
+patient was non-compliant,4,4,1,0.9149,0.9468,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+patient's private reason,4,4,2,0.9151,0.9468,Other / unspecified,TRUE,no_rule,0,Personal / logistical,Personal / logistical,reviewed_changed
+study-specific withdrawal criteria,4,4,1,0.9154,0.9469,Protocol violation / eligibility,FALSE,rule,2,,Protocol violation / eligibility,rule_only_scanned
+did not meet trial criteria,4,3,1,0.9157,0.9469,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+fasting glucose more than 270 mg/dl,4,3,1,0.916,0.9469,Lack of efficacy / progression,FALSE,rule,1,,Lack of efficacy / progression,rule_only_scanned
+"inv decision, hba1c not controlled",4,3,1,0.9163,0.947,Lack of efficacy / progression,FALSE,rule,1,,Lack of efficacy / progression,rule_only_scanned
+met discontinuation criteria,4,3,1,0.9166,0.947,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+no longer met eligibility criteria,4,3,1,0.9169,0.947,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+study site reason,4,3,1,0.9172,0.947,Other / unspecified,TRUE,no_rule,0,Study / sponsor / administrative,Study / sponsor / administrative,reviewed_changed
+treatment noncompliance,4,3,1,0.9174,0.9471,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+withdrawal by patient,4,3,1,0.9177,0.9471,Withdrawal by subject,FALSE,rule,1,,Withdrawal by subject,rule_only_scanned
+did not receive treatment,4,2,2,0.918,0.9471,Other / unspecified,TRUE,no_rule,0,Not treated after randomisation,Not treated after randomisation,reviewed_changed
+insufficient therapeutic effects,4,2,1,0.9183,0.9471,Lack of efficacy / progression,FALSE,rule,1,,Lack of efficacy / progression,rule_only_scanned
+investigator judgment,4,2,1,0.9186,0.9472,Physician / investigator decision,FALSE,rule,1,,Physician / investigator decision,rule_only_scanned
+lab value,4,2,1,0.9189,0.9472,Other / unspecified,TRUE,no_rule,0,Adverse event / safety,Adverse event / safety,reviewed_changed
+non-adherence,4,2,1,0.9192,0.9472,Other / unspecified,TRUE,no_rule,0,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_changed
+not-specifed,4,2,1,0.9195,0.9472,Other / unspecified,TRUE,no_rule,0,Reason not reported,Reason not reported,reviewed_changed
+participant could not continue due to work related reasons,4,2,1,0.9198,0.9472,Personal / logistical,FALSE,rule,1,,Personal / logistical,rule_only_scanned
+taken inhibition medication eg prandin,4,2,1,0.92,0.9473,Other / unspecified,TRUE,no_rule,0,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_changed
+failed to attend safety followup period,4,1,1,0.9203,0.9473,Adverse event / safety,TRUE,rule,2,Lost to follow-up,Lost to follow-up,reviewed_changed
+family-related issues,4,1,1,0.9206,0.9473,Personal / logistical,FALSE,rule,1,,Personal / logistical,rule_only_scanned
+hcg positive (not pregnant),4,1,1,0.9209,0.9473,Pregnancy,FALSE,rule,1,Other / unspecified,Other / unspecified,reviewed_changed
+head injury not related to study,4,1,1,0.9212,0.9473,Other / unspecified,TRUE,no_rule,0,Other / unspecified,Other / unspecified,reviewed_confirmed
+"late syphilis, latent",4,1,1,0.9215,0.9473,Other / unspecified,TRUE,no_rule,0,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_changed
+new job,4,1,1,0.9218,0.9473,Other / unspecified,TRUE,no_rule,0,Personal / logistical,Personal / logistical,reviewed_changed
+non-accommodating anatomy,4,1,1,0.9221,0.9473,Other / unspecified,TRUE,no_rule,0,Other / unspecified,Other / unspecified,reviewed_confirmed
+noncompliant with study requirements,4,1,1,0.9224,0.9473,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+notification of change in address,4,1,1,0.9226,0.9473,Other / unspecified,TRUE,no_rule,0,Personal / logistical,Personal / logistical,reviewed_changed
+participant did not come for the visit,4,1,1,0.9229,0.9474,Other / unspecified,TRUE,no_rule,0,Lost to follow-up,Lost to follow-up,reviewed_changed
+participant left the country,4,1,1,0.9232,0.9474,Other / unspecified,TRUE,no_rule,0,Personal / logistical,Personal / logistical,reviewed_changed
+participant not entering safety follow-up,4,1,1,0.9235,0.9474,Adverse event / safety,TRUE,rule,2,Lost to follow-up,Lost to follow-up,reviewed_changed
+participant thought there were too many adverse events,4,1,1,0.9238,0.9474,Adverse event / safety,FALSE,rule,1,,Adverse event / safety,rule_only_scanned
+participant was reluctant to follow-up,4,1,1,0.9241,0.9474,Lost to follow-up,FALSE,rule,1,Withdrawal by subject,Withdrawal by subject,reviewed_changed
+procedural complication,4,1,1,0.9244,0.9474,Other / unspecified,TRUE,no_rule,0,Adverse event / safety,Adverse event / safety,reviewed_changed
+recommendation of primary care physician,4,1,1,0.9247,0.9474,Physician / investigator decision,FALSE,rule,1,,Physician / investigator decision,rule_only_scanned
+relocation to other city,4,1,1,0.925,0.9474,Personal / logistical,FALSE,rule,1,,Personal / logistical,rule_only_scanned
+study specific withdrawal criteria,4,1,1,0.9252,0.9474,Protocol violation / eligibility,FALSE,rule,2,,Protocol violation / eligibility,rule_only_scanned
+subject required long-term initiation of rescue antihyperglycemic medication,4,1,1,0.9255,0.9474,Lack of efficacy / progression,FALSE,rule,1,,Lack of efficacy / progression,rule_only_scanned
+treatment discontinuation,4,1,1,0.9258,0.9475,Other / unspecified,TRUE,no_rule,0,Other / unspecified,Other / unspecified,reviewed_confirmed
+unable to attend future visits,4,1,1,0.9261,0.9475,Other / unspecified,TRUE,no_rule,0,Personal / logistical,Personal / logistical,reviewed_changed
+weight loss,4,1,1,0.9264,0.9475,Other / unspecified,TRUE,no_rule,0,Other / unspecified,Other / unspecified,reviewed_confirmed
+withdrew treatment,4,1,1,0.9267,0.9475,Withdrawal by subject,FALSE,rule,1,,Withdrawal by subject,rule_only_scanned
+"participants who died, withdrew or did not enroll into dppos",3,455,1,0.9269,0.9519,Death,TRUE,rule,2,Other / unspecified,Other / unspecified,reviewed_changed
+only one reason for discontinuation,3,171,1,0.9271,0.9536,Other / unspecified,TRUE,no_rule,0,Other / unspecified,Other / unspecified,reviewed_confirmed
+study was stopped early,3,74,1,0.9273,0.9543,Other / unspecified,TRUE,no_rule,0,Study / sponsor / administrative,Study / sponsor / administrative,reviewed_changed
+withdrawal of consent by subject,3,58,1,0.9276,0.9549,Withdrawal by subject,FALSE,rule,1,,Withdrawal by subject,rule_only_scanned
+discontinuation of study,3,54,1,0.9278,0.9554,Other / unspecified,TRUE,no_rule,0,Other / unspecified,Other / unspecified,reviewed_confirmed
+two or more reasons for discontinuation,3,44,1,0.928,0.9559,Other / unspecified,TRUE,no_rule,0,Other / unspecified,Other / unspecified,reviewed_confirmed
+hyperglycemia rescue,3,42,1,0.9282,0.9563,Lack of efficacy / progression,FALSE,rule,1,,Lack of efficacy / progression,rule_only_scanned
+unable to take rescue therapy,3,41,1,0.9284,0.9567,Lack of efficacy / progression,FALSE,rule,1,,Lack of efficacy / progression,rule_only_scanned
+physician decision (other than adverse event),3,39,1,0.9286,0.9571,Physician / investigator decision,FALSE,rule,1,,Physician / investigator decision,rule_only_scanned
+study terminated,3,33,2,0.9288,0.9574,Study / sponsor / administrative,FALSE,rule,1,,Study / sponsor / administrative,rule_only_scanned
+study-specific discontinuation criteria,3,33,2,0.9291,0.9577,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+no reason for withdrawal,3,30,1,0.9293,0.958,Reason not reported,FALSE,blank_or_not_provided,0,,Reason not reported,rule_only_scanned
+sbirt program ended,3,29,1,0.9295,0.9583,Study / sponsor / administrative,FALSE,rule,1,,Study / sponsor / administrative,rule_only_scanned
+at the subject's own request,3,28,1,0.9297,0.9586,Withdrawal by subject,FALSE,rule,1,,Withdrawal by subject,rule_only_scanned
+no data from central lab (protocol violation),3,27,1,0.9299,0.9588,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+any other reason,3,18,1,0.9301,0.959,Other / unspecified,TRUE,no_rule,0,Other / unspecified,Other / unspecified,reviewed_confirmed
+moved/studycenter unable to participate,3,18,1,0.9304,0.9592,Personal / logistical,FALSE,rule,1,,Personal / logistical,rule_only_scanned
+received regimen < 24 hours,3,18,1,0.9306,0.9594,Other / unspecified,TRUE,no_rule,0,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_changed
+other cause,3,17,1,0.9308,0.9595,Other / unspecified,FALSE,generic_other,0,,Other / unspecified,rule_only_scanned
+unsclassified,3,17,1,0.931,0.9597,Other / unspecified,TRUE,no_rule,0,Other / unspecified,Other / unspecified,reviewed_confirmed
+"non-compl., not met criteria, etc.",3,13,1,0.9312,0.9598,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+patient non-compliant,3,13,1,0.9314,0.9599,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+participant moves,3,10,1,0.9317,0.96,Other / unspecified,TRUE,no_rule,0,Personal / logistical,Personal / logistical,reviewed_changed
+treated but excluded at 1 trial site,3,10,1,0.9319,0.9601,Other / unspecified,TRUE,no_rule,0,Study / sponsor / administrative,Study / sponsor / administrative,reviewed_changed
+missing hba1c and cgms of end-point,3,9,1,0.9321,0.9602,Lack of efficacy / progression,FALSE,rule,1,Other / unspecified,Other / unspecified,reviewed_changed
+subject met discontinuation criteria,3,8,1,0.9323,0.9603,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+withdrawal by pi,3,8,1,0.9325,0.9604,Withdrawal by subject,FALSE,rule,1,Physician / investigator decision,Physician / investigator decision,reviewed_changed
+deemed ineligible after randomization,3,7,1,0.9327,0.9605,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+developed study withdrawal criteria,3,7,1,0.933,0.9605,Protocol violation / eligibility,FALSE,rule,2,,Protocol violation / eligibility,rule_only_scanned
+did not take medication,3,7,1,0.9332,0.9606,Other / unspecified,TRUE,no_rule,0,Not treated after randomisation,Not treated after randomisation,reviewed_changed
+other - as reported by investigator,3,7,1,0.9334,0.9607,Other / unspecified,TRUE,generic_other,1,Other / unspecified,Other / unspecified,reviewed_confirmed
+withdrawal by subject and other,3,7,1,0.9336,0.9607,Withdrawal by subject,FALSE,rule,1,,Withdrawal by subject,rule_only_scanned
+never took study drug,3,6,1,0.9338,0.9608,Other / unspecified,TRUE,no_rule,0,Not treated after randomisation,Not treated after randomisation,reviewed_changed
+protocol specified criteria,3,6,1,0.934,0.9608,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+unknown/missing data,3,6,1,0.9343,0.9609,Other / unspecified,FALSE,generic_other,0,,Other / unspecified,rule_only_scanned
+early withdraw,3,5,1,0.9345,0.961,Withdrawal by subject,FALSE,rule,1,,Withdrawal by subject,rule_only_scanned
+irb withheld the data,3,5,1,0.9347,0.961,Other / unspecified,TRUE,no_rule,0,Study / sponsor / administrative,Study / sponsor / administrative,reviewed_changed
+uncontrolled hyperglycaemia,3,5,1,0.9349,0.9611,Lack of efficacy / progression,FALSE,rule,1,,Lack of efficacy / progression,rule_only_scanned
+dissat w/# of study medication (40/day),3,4,1,0.9351,0.9611,Other / unspecified,TRUE,no_rule,0,Withdrawal by subject,Withdrawal by subject,reviewed_changed
+hypoglycemic event,3,4,1,0.9353,0.9611,Adverse event / safety,FALSE,rule,1,,Adverse event / safety,rule_only_scanned
+not treated with double-blind study drug,3,4,1,0.9356,0.9612,Other / unspecified,TRUE,no_rule,0,Not treated after randomisation,Not treated after randomisation,reviewed_changed
+other reason than specified above,3,4,1,0.9358,0.9612,Other / unspecified,FALSE,generic_other,0,,Other / unspecified,rule_only_scanned
+transferred to icu,3,4,1,0.936,0.9612,Other / unspecified,TRUE,no_rule,0,Adverse event / safety,Adverse event / safety,reviewed_changed
+administrative. site closed,3,3,1,0.9362,0.9613,Study / sponsor / administrative,FALSE,rule,1,,Study / sponsor / administrative,rule_only_scanned
+discharged before med given,3,3,1,0.9364,0.9613,Other / unspecified,TRUE,no_rule,0,Not treated after randomisation,Not treated after randomisation,reviewed_changed
+discontinue study treatment,3,3,1,0.9366,0.9613,Other / unspecified,TRUE,no_rule,0,Other / unspecified,Other / unspecified,reviewed_confirmed
+missing completion status but alive at last contact,3,3,1,0.9369,0.9614,Other / unspecified,TRUE,no_rule,0,Other / unspecified,Other / unspecified,reviewed_confirmed
+non-specified,3,3,1,0.9371,0.9614,Other / unspecified,TRUE,no_rule,0,Reason not reported,Reason not reported,reviewed_changed
+participant moved out of area,3,3,1,0.9373,0.9614,Personal / logistical,FALSE,rule,1,,Personal / logistical,rule_only_scanned
+"patient withdrawal, not due to ae",3,3,1,0.9375,0.9615,Withdrawal by subject,FALSE,rule,1,,Withdrawal by subject,rule_only_scanned
+patient/guardian decision,3,3,1,0.9377,0.9615,Other / unspecified,TRUE,no_rule,0,Withdrawal by subject,Withdrawal by subject,reviewed_changed
+randomized by mistake,3,3,1,0.9379,0.9615,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+voluntary withdrawal of consent,3,3,1,0.9382,0.9615,Withdrawal by subject,FALSE,rule,1,,Withdrawal by subject,rule_only_scanned
+contraindications,3,2,1,0.9384,0.9616,Adverse event / safety,FALSE,rule,1,,Adverse event / safety,rule_only_scanned
+dev. of study spec. withdrawal criteria,3,2,1,0.9386,0.9616,Protocol violation / eligibility,FALSE,rule,2,,Protocol violation / eligibility,rule_only_scanned
+development of study-specific withdrawal criteria,3,2,1,0.9388,0.9616,Protocol violation / eligibility,FALSE,rule,2,,Protocol violation / eligibility,rule_only_scanned
+dosing error,3,2,1,0.939,0.9616,Other / unspecified,TRUE,no_rule,0,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_changed
+glycemic withdrawal criteria,3,2,1,0.9392,0.9616,Protocol violation / eligibility,FALSE,rule,2,Lack of efficacy / progression,Lack of efficacy / progression,reviewed_changed
+incomplete survey,3,2,2,0.9395,0.9617,Other / unspecified,TRUE,no_rule,0,Other / unspecified,Other / unspecified,reviewed_confirmed
+loss of site personnel,3,2,1,0.9397,0.9617,Other / unspecified,TRUE,no_rule,0,Study / sponsor / administrative,Study / sponsor / administrative,reviewed_changed
+missing cgms of end-point,3,2,1,0.9399,0.9617,Other / unspecified,TRUE,no_rule,0,Other / unspecified,Other / unspecified,reviewed_confirmed
+missing hba1c of end-point,3,2,1,0.9401,0.9617,Lack of efficacy / progression,FALSE,rule,1,Other / unspecified,Other / unspecified,reviewed_changed
+non-compliance or lack of cooperation,3,2,1,0.9403,0.9617,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+non-compliance towards treatment,3,2,1,0.9405,0.9618,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+non-compliant with study drug,3,2,1,0.9408,0.9618,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+participant moved out of country,3,2,1,0.941,0.9618,Personal / logistical,FALSE,rule,1,,Personal / logistical,rule_only_scanned
+reason 'other' in the protocol,3,2,1,0.9412,0.9618,Protocol violation / eligibility,FALSE,rule,1,Other / unspecified,Other / unspecified,reviewed_changed
+rescue criteria,3,2,1,0.9414,0.9618,Protocol violation / eligibility,TRUE,rule,2,Lack of efficacy / progression,Lack of efficacy / progression,reviewed_changed
+screen fail after consent,3,2,1,0.9416,0.9619,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+screening failure,3,2,2,0.9418,0.9619,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+"sponsor decision, randomized in error",3,2,1,0.9421,0.9619,Protocol violation / eligibility,FALSE,rule,2,,Protocol violation / eligibility,rule_only_scanned
+starting hba1c below 7%,3,2,1,0.9423,0.9619,Lack of efficacy / progression,FALSE,rule,1,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_changed
+subject meets glycemic withdrawal crit.,3,2,1,0.9425,0.9619,Withdrawal by subject,FALSE,rule,1,Lack of efficacy / progression,Lack of efficacy / progression,reviewed_changed
+withdrawn consent,3,2,1,0.9427,0.962,Withdrawal by subject,FALSE,rule,1,,Withdrawal by subject,rule_only_scanned
+administrative decision,3,1,1,0.9429,0.962,Study / sponsor / administrative,FALSE,rule,1,,Study / sponsor / administrative,rule_only_scanned
+arterial line unable to be placed,3,1,1,0.9431,0.962,Other / unspecified,TRUE,no_rule,0,Other / unspecified,Other / unspecified,reviewed_confirmed
+blood pressure withdrawal criteria,3,1,1,0.9434,0.962,Protocol violation / eligibility,FALSE,rule,2,,Protocol violation / eligibility,rule_only_scanned
+could not speak with the participant,3,1,1,0.9436,0.962,Other / unspecified,TRUE,no_rule,0,Lost to follow-up,Lost to follow-up,reviewed_changed
+creatinine/egfr,3,1,1,0.9438,0.962,Adverse event / safety,FALSE,rule,1,,Adverse event / safety,rule_only_scanned
+difficultulty in use of device,3,1,1,0.944,0.962,Other / unspecified,TRUE,no_rule,0,Other / unspecified,Other / unspecified,reviewed_confirmed
+discontinued prior to treatment,3,1,1,0.9442,0.962,Other / unspecified,TRUE,no_rule,0,Not treated after randomisation,Not treated after randomisation,reviewed_changed
+fasting blood glucose outside protocol,3,1,1,0.9444,0.962,Protocol violation / eligibility,TRUE,rule,2,Lack of efficacy / progression,Lack of efficacy / progression,reviewed_changed
+immigration,3,1,1,0.9447,0.962,Other / unspecified,TRUE,no_rule,0,Personal / logistical,Personal / logistical,reviewed_changed
+incorrect study drug,3,1,1,0.9449,0.9621,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+incorrect treatment assignment,3,1,1,0.9451,0.9621,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+lack of study medication compliance,3,1,1,0.9453,0.9621,Other / unspecified,TRUE,no_rule,0,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_changed
+lung cancer detected before transplant,3,1,1,0.9455,0.9621,Other / unspecified,TRUE,no_rule,0,Other / unspecified,Other / unspecified,reviewed_confirmed
+medication error without associated ae,3,1,1,0.9457,0.9621,Adverse event / safety,FALSE,rule,1,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_changed
+no longer meets criteria,3,1,1,0.946,0.9621,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+noncompliant with study visits,3,1,1,0.9462,0.9621,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+other: colon cancer,3,1,1,0.9464,0.9621,Other / unspecified,FALSE,generic_other,0,,Other / unspecified,rule_only_scanned
+other: stroke,3,1,1,0.9466,0.9621,Other / unspecified,TRUE,generic_other,1,Adverse event / safety,Adverse event / safety,reviewed_changed
+other:depression,3,1,1,0.9468,0.9621,Other / unspecified,FALSE,generic_other,0,,Other / unspecified,rule_only_scanned
+participant duplicated at another site,3,1,1,0.947,0.9621,Other / unspecified,TRUE,no_rule,0,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_changed
+participant moved or relocated,3,1,1,0.9473,0.9622,Personal / logistical,FALSE,rule,1,,Personal / logistical,rule_only_scanned
+participant started taking glipizide,3,1,1,0.9475,0.9622,Other / unspecified,TRUE,no_rule,0,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_changed
+participant was in rehabilitation,3,1,1,0.9477,0.9622,Other / unspecified,TRUE,no_rule,0,Personal / logistical,Personal / logistical,reviewed_changed
+participant was out of town,3,1,1,0.9479,0.9622,Other / unspecified,TRUE,no_rule,0,Personal / logistical,Personal / logistical,reviewed_changed
+participant's private reason,3,1,1,0.9481,0.9622,Other / unspecified,TRUE,no_rule,0,Personal / logistical,Personal / logistical,reviewed_changed
+patient required surgery,3,1,1,0.9483,0.9622,Other / unspecified,TRUE,no_rule,0,Other / unspecified,Other / unspecified,reviewed_confirmed
+primary care physician recommendation,3,1,1,0.9485,0.9622,Physician / investigator decision,FALSE,rule,1,,Physician / investigator decision,rule_only_scanned
+prohibited concomitant medication,3,1,1,0.9488,0.9622,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+randomized but not exposed,3,1,1,0.949,0.9622,Other / unspecified,TRUE,no_rule,0,Not treated after randomisation,Not treated after randomisation,reviewed_changed
+randomized in error. did not start investigational product. considered an et.,3,1,1,0.9492,0.9622,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+randomized. not transplanted,3,1,1,0.9494,0.9623,Other / unspecified,TRUE,no_rule,0,Not treated after randomisation,Not treated after randomisation,reviewed_changed
+relocated to another country,3,1,1,0.9496,0.9623,Personal / logistical,FALSE,rule,1,,Personal / logistical,rule_only_scanned
+severe hypoglycaemic episode,3,1,1,0.9498,0.9623,Adverse event / safety,FALSE,rule,1,,Adverse event / safety,rule_only_scanned
+study drug error,3,1,1,0.9501,0.9623,Other / unspecified,TRUE,no_rule,0,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_changed
+subject incarcerated,3,1,1,0.9503,0.9623,Other / unspecified,TRUE,no_rule,0,Personal / logistical,Personal / logistical,reviewed_changed
+subject relocated,3,1,1,0.9505,0.9623,Personal / logistical,FALSE,rule,1,,Personal / logistical,rule_only_scanned
+subject unable to receive medication,3,1,1,0.9507,0.9623,Other / unspecified,TRUE,no_rule,0,Not treated after randomisation,Not treated after randomisation,reviewed_changed
+treatment complications,3,1,1,0.9509,0.9623,Other / unspecified,TRUE,no_rule,0,Adverse event / safety,Adverse event / safety,reviewed_changed
+unable to visit site on schedule,3,1,1,0.9511,0.9623,Personal / logistical,FALSE,rule,1,,Personal / logistical,rule_only_scanned
+undetermined,3,1,1,0.9514,0.9623,Other / unspecified,TRUE,no_rule,0,Other / unspecified,Other / unspecified,reviewed_confirmed
+unspecified reason,3,1,1,0.9516,0.9624,Other / unspecified,TRUE,no_rule,0,Reason not reported,Reason not reported,reviewed_changed
+inadequate glycaemic control,2,841,1,0.9517,0.9706,Lack of efficacy / progression,FALSE,rule,1,,Lack of efficacy / progression,rule_only_scanned
+alive,2,269,1,0.9519,0.9732,Other / unspecified,TRUE,no_rule,0,Other / unspecified,Other / unspecified,reviewed_confirmed
+sponsor terminated study,2,141,1,0.952,0.9746,Study / sponsor / administrative,FALSE,rule,1,,Study / sponsor / administrative,rule_only_scanned
+discontinued due to ''randomization in error'',2,134,1,0.9522,0.9759,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+patient met glycemic withdrawal criteria,2,125,1,0.9523,0.9771,Protocol violation / eligibility,FALSE,rule,2,Lack of efficacy / progression,Lack of efficacy / progression,reviewed_changed
+did not meet revised inclusion criteria,2,118,1,0.9524,0.9783,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+nonparticipation in extension study,2,89,1,0.9526,0.9792,Study / sponsor / administrative,FALSE,rule,1,,Study / sponsor / administrative,rule_only_scanned
+other not defined above,2,86,1,0.9527,0.98,Other / unspecified,FALSE,generic_other,0,,Other / unspecified,rule_only_scanned
+"patient refusal to cont., not due to ae",2,85,1,0.9529,0.9808,Withdrawal by subject,FALSE,rule,1,,Withdrawal by subject,rule_only_scanned
+participant decision:discontinue insulin,2,84,1,0.953,0.9817,Withdrawal by subject,FALSE,rule,1,,Withdrawal by subject,rule_only_scanned
+withdrawn when sponsor terminated study,2,71,1,0.9532,0.9824,Study / sponsor / administrative,TRUE,rule,2,Study / sponsor / administrative,Study / sponsor / administrative,reviewed_confirmed
+administrative reason,2,64,1,0.9533,0.983,Study / sponsor / administrative,FALSE,rule,1,,Study / sponsor / administrative,rule_only_scanned
+patient received glycemic medication,2,63,1,0.9535,0.9836,Other / unspecified,TRUE,no_rule,0,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_changed
+study was terminated by the sponsor due to poor recruitment/severe recruitment delay,2,60,1,0.9536,0.9842,Study / sponsor / administrative,FALSE,rule,1,,Study / sponsor / administrative,rule_only_scanned
+site prematurely closed by sponsor,2,51,1,0.9537,0.9847,Study / sponsor / administrative,FALSE,rule,1,,Study / sponsor / administrative,rule_only_scanned
+did not enter long-term study,2,43,1,0.9539,0.9851,Other / unspecified,TRUE,no_rule,0,Study / sponsor / administrative,Study / sponsor / administrative,reviewed_changed
+close out sites,2,38,1,0.954,0.9855,Other / unspecified,TRUE,no_rule,0,Study / sponsor / administrative,Study / sponsor / administrative,reviewed_changed
+lost insurance eligibility,2,38,1,0.9542,0.9859,Protocol violation / eligibility,FALSE,rule,1,Personal / logistical,Personal / logistical,reviewed_changed
+insufficient therapeutic effect,2,36,1,0.9543,0.9862,Lack of efficacy / progression,FALSE,rule,1,,Lack of efficacy / progression,rule_only_scanned
+patient moving,2,33,1,0.9545,0.9865,Other / unspecified,TRUE,no_rule,0,Personal / logistical,Personal / logistical,reviewed_changed
+exclusion from mbfas,2,30,1,0.9546,0.9868,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+study specific discontinuation criteris,2,29,1,0.9548,0.9871,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+familial or personal reasons,2,27,1,0.9549,0.9874,Personal / logistical,FALSE,rule,1,,Personal / logistical,rule_only_scanned
+protocol specific criteria,2,26,1,0.955,0.9876,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+trial terminated,2,26,1,0.9552,0.9879,Study / sponsor / administrative,FALSE,rule,1,,Study / sponsor / administrative,rule_only_scanned
+had other reason,2,24,1,0.9553,0.9881,Other / unspecified,TRUE,no_rule,0,Other / unspecified,Other / unspecified,reviewed_confirmed
+protocol entry criteria not met,2,23,1,0.9555,0.9884,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+randomized but not dosed,2,23,1,0.9556,0.9886,Other / unspecified,TRUE,no_rule,0,Not treated after randomisation,Not treated after randomisation,reviewed_changed
+subject noncompliance,2,23,1,0.9558,0.9888,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+reason other than stated above,2,22,1,0.9559,0.989,Other / unspecified,FALSE,generic_other,0,,Other / unspecified,rule_only_scanned
+mostly lost to follow up,2,21,1,0.9561,0.9892,Lost to follow-up,FALSE,rule,1,,Lost to follow-up,rule_only_scanned
+selection criterion/protocol violation,2,18,1,0.9562,0.9894,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+study paused to address technical issues related to the app. participants removed from study .,2,17,1,0.9563,0.9896,Personal / logistical,FALSE,rule,1,Study / sponsor / administrative,Study / sponsor / administrative,reviewed_changed
+no session data recorded,2,16,1,0.9565,0.9897,Other / unspecified,TRUE,no_rule,0,Study / sponsor / administrative,Study / sponsor / administrative,reviewed_changed
+condition under investigation worsened,2,15,1,0.9566,0.9899,Other / unspecified,TRUE,no_rule,0,Lack of efficacy / progression,Lack of efficacy / progression,reviewed_changed
+"drug noncompliance, other",2,15,1,0.9568,0.99,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+< 24 hours of insulin treatment,2,14,1,0.9569,0.9902,Other / unspecified,TRUE,no_rule,0,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_changed
+discharged within 48 hours of study medication,2,14,1,0.9571,0.9903,Other / unspecified,TRUE,no_rule,0,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_changed
+new therapy for study indication,2,14,1,0.9572,0.9904,Other / unspecified,TRUE,no_rule,0,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_changed
+reason not reported,2,14,1,0.9574,0.9906,Reason not reported,FALSE,blank_or_not_provided,0,,Reason not reported,rule_only_scanned
+adverse event other than hyperglycemia,2,13,1,0.9575,0.9907,Adverse event / safety,TRUE,rule,2,Adverse event / safety,Adverse event / safety,reviewed_confirmed
+did not complete home monitoring activities after baseline visit,2,13,1,0.9576,0.9908,Other / unspecified,TRUE,no_rule,0,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_changed
+pretreatment event/adverse event (ae),2,13,1,0.9578,0.9909,Adverse event / safety,FALSE,rule,1,,Adverse event / safety,rule_only_scanned
+unable to complete study visits due to covid-19,2,13,1,0.9579,0.9911,Study / sponsor / administrative,FALSE,rule,1,,Study / sponsor / administrative,rule_only_scanned
+administrative withdrawal of consent,2,12,1,0.9581,0.9912,Study / sponsor / administrative,TRUE,rule,2,Study / sponsor / administrative,Study / sponsor / administrative,reviewed_confirmed
+"creatinine and egfr, excluded medication",2,12,1,0.9582,0.9913,Adverse event / safety,TRUE,rule,2,Adverse event / safety,Adverse event / safety,reviewed_confirmed
+hyperglycemia criteria,2,12,1,0.9584,0.9914,Protocol violation / eligibility,TRUE,rule,2,Lack of efficacy / progression,Lack of efficacy / progression,reviewed_changed
+serious protocol violation,2,12,1,0.9585,0.9915,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+stopped using the meters,2,12,1,0.9587,0.9917,Other / unspecified,TRUE,no_rule,0,Withdrawal by subject,Withdrawal by subject,reviewed_changed
+withdrawn - does not allow contact,2,12,1,0.9588,0.9918,Withdrawal by subject,FALSE,rule,1,,Withdrawal by subject,rule_only_scanned
+hospital readmission,2,11,1,0.9589,0.9919,Other / unspecified,TRUE,no_rule,0,Adverse event / safety,Adverse event / safety,reviewed_changed
+randomized but did not receive treatment,2,11,1,0.9591,0.992,Other / unspecified,TRUE,no_rule,0,Not treated after randomisation,Not treated after randomisation,reviewed_changed
+rejected the need of injections,2,11,1,0.9592,0.9921,Other / unspecified,TRUE,no_rule,0,Withdrawal by subject,Withdrawal by subject,reviewed_changed
+abnormal laboratory value(s),2,10,1,0.9594,0.9922,Adverse event / safety,FALSE,rule,1,,Adverse event / safety,rule_only_scanned
+investigator site closed,2,9,1,0.9595,0.9923,Study / sponsor / administrative,TRUE,rule,2,Study / sponsor / administrative,Study / sponsor / administrative,reviewed_confirmed
+lack of family interest,2,9,1,0.9597,0.9924,Personal / logistical,FALSE,rule,1,,Personal / logistical,rule_only_scanned
+moved or medical reason,2,9,1,0.9598,0.9925,Personal / logistical,TRUE,rule,2,Personal / logistical,Personal / logistical,reviewed_confirmed
+withdrawal due to covid-19,2,9,1,0.96,0.9926,Study / sponsor / administrative,TRUE,rule,2,Study / sponsor / administrative,Study / sponsor / administrative,reviewed_confirmed
+withdrawn,2,9,1,0.9601,0.9926,Withdrawal by subject,FALSE,rule,1,,Withdrawal by subject,rule_only_scanned
+bone mass density (bmd) loss >6%,2,8,1,0.9602,0.9927,Other / unspecified,TRUE,no_rule,0,Adverse event / safety,Adverse event / safety,reviewed_changed
+did not meet qualifying criteria,2,8,1,0.9604,0.9928,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+do not meet inclusion criteria,2,8,1,0.9605,0.9929,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+protocol specified,2,8,1,0.9607,0.993,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+did not receive randomized treatment,2,7,1,0.9608,0.993,Other / unspecified,TRUE,no_rule,0,Not treated after randomisation,Not treated after randomisation,reviewed_changed
+including: subject change of address,2,7,1,0.961,0.9931,Other / unspecified,TRUE,no_rule,0,Personal / logistical,Personal / logistical,reviewed_changed
+incorrectly randomised,2,7,1,0.9611,0.9932,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+intolerant to side effects,2,7,1,0.9612,0.9932,Adverse event / safety,FALSE,rule,1,,Adverse event / safety,rule_only_scanned
+procedure/device failure,2,7,1,0.9614,0.9933,Other / unspecified,TRUE,no_rule,0,Other / unspecified,Other / unspecified,reviewed_confirmed
+protocol specified withdrawal criterion met,2,7,1,0.9615,0.9934,Protocol violation / eligibility,FALSE,rule,2,,Protocol violation / eligibility,rule_only_scanned
+severity of outcome,2,7,1,0.9617,0.9934,Other / unspecified,TRUE,no_rule,0,Other / unspecified,Other / unspecified,reviewed_confirmed
+site closure for noncompliance,2,7,1,0.9618,0.9935,Protocol violation / eligibility,FALSE,rule,2,,Protocol violation / eligibility,rule_only_scanned
+no reason provided,2,6,1,0.962,0.9936,Reason not reported,FALSE,blank_or_not_provided,0,,Reason not reported,rule_only_scanned
+reasons unknown,2,6,1,0.9621,0.9936,Other / unspecified,FALSE,generic_other,0,,Other / unspecified,rule_only_scanned
+screen failure-after randomization,2,6,1,0.9623,0.9937,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+switched to oral hypoglycemic or diet,2,6,1,0.9624,0.9937,Adverse event / safety,FALSE,rule,1,Other / unspecified,Other / unspecified,reviewed_changed
+"trial stopped, reason missing",2,6,1,0.9625,0.9938,Other / unspecified,TRUE,no_rule,0,Study / sponsor / administrative,Study / sponsor / administrative,reviewed_changed
+bmd loss >7%,2,5,1,0.9627,0.9938,Other / unspecified,TRUE,no_rule,0,Adverse event / safety,Adverse event / safety,reviewed_changed
+device associated symptoms,2,5,1,0.9628,0.9939,Other / unspecified,TRUE,no_rule,0,Adverse event / safety,Adverse event / safety,reviewed_changed
+did not initiate study procedures,2,5,1,0.963,0.9939,Other / unspecified,TRUE,no_rule,0,Not treated after randomisation,Not treated after randomisation,reviewed_changed
+incomplete visit/missing data,2,5,1,0.9631,0.994,Other / unspecified,TRUE,no_rule,0,Study / sponsor / administrative,Study / sponsor / administrative,reviewed_changed
+insulin dropped below authorized dose,2,5,1,0.9633,0.994,Other / unspecified,TRUE,no_rule,0,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_changed
+patient's willing,2,5,1,0.9634,0.9941,Other / unspecified,TRUE,no_rule,0,Withdrawal by subject,Withdrawal by subject,reviewed_changed
+randomized but not dispensed study med,2,5,1,0.9636,0.9941,Other / unspecified,TRUE,no_rule,0,Not treated after randomisation,Not treated after randomisation,reviewed_changed
+serious noncompliance,2,5,1,0.9637,0.9942,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+site closure/site withdrawal,2,5,1,0.9638,0.9942,Study / sponsor / administrative,TRUE,rule,2,Study / sponsor / administrative,Study / sponsor / administrative,reviewed_confirmed
+undefined,2,5,1,0.964,0.9943,Other / unspecified,TRUE,no_rule,0,Reason not reported,Reason not reported,reviewed_changed
+various not noted previously,2,5,1,0.9641,0.9943,Other / unspecified,TRUE,no_rule,0,Other / unspecified,Other / unspecified,reviewed_confirmed
+early termination of study prior to participant completion,2,4,1,0.9643,0.9944,Study / sponsor / administrative,FALSE,rule,1,,Study / sponsor / administrative,rule_only_scanned
+hyperglycemia that met protocol-specifie,2,4,1,0.9644,0.9944,Protocol violation / eligibility,TRUE,rule,2,Lack of efficacy / progression,Lack of efficacy / progression,reviewed_changed
+logistic reason,2,4,1,0.9646,0.9945,Personal / logistical,FALSE,rule,1,,Personal / logistical,rule_only_scanned
+missing medication data at 6 and 12 months.,2,4,1,0.9647,0.9945,Other / unspecified,TRUE,no_rule,0,Study / sponsor / administrative,Study / sponsor / administrative,reviewed_changed
+non-compliance & consent withdrawn,2,4,1,0.9649,0.9945,Protocol violation / eligibility,FALSE,rule,2,,Protocol violation / eligibility,rule_only_scanned
+other adverse event,2,4,1,0.965,0.9946,Other / unspecified,TRUE,generic_other,1,Adverse event / safety,Adverse event / safety,reviewed_changed
+patient's refusal to come,2,4,1,0.9651,0.9946,Withdrawal by subject,FALSE,rule,1,,Withdrawal by subject,rule_only_scanned
+personal and familial reason,2,4,1,0.9653,0.9947,Personal / logistical,FALSE,rule,1,,Personal / logistical,rule_only_scanned
+positive pregnancy test,2,4,1,0.9654,0.9947,Pregnancy,FALSE,rule,1,,Pregnancy,rule_only_scanned
+protocol defined stopping criteria,2,4,1,0.9656,0.9947,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+protocol specified withdrawal critera,2,4,1,0.9657,0.9948,Protocol violation / eligibility,FALSE,rule,2,,Protocol violation / eligibility,rule_only_scanned
+relocation,2,4,1,0.9659,0.9948,Personal / logistical,FALSE,rule,1,,Personal / logistical,rule_only_scanned
+stopping criteria,2,4,1,0.966,0.9948,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+unable to establish iv access,2,4,1,0.9662,0.9949,Other / unspecified,TRUE,no_rule,0,Other / unspecified,Other / unspecified,reviewed_confirmed
+worsening of glycosolated hemoglobin,2,4,1,0.9663,0.9949,Lack of efficacy / progression,FALSE,rule,1,,Lack of efficacy / progression,rule_only_scanned
+abnormal laboratory measure,2,3,1,0.9664,0.995,Adverse event / safety,FALSE,rule,1,,Adverse event / safety,rule_only_scanned
+computer problem,2,3,1,0.9666,0.995,Other / unspecified,TRUE,no_rule,0,Study / sponsor / administrative,Study / sponsor / administrative,reviewed_changed
+continuous insulin infusion during tpn,2,3,1,0.9667,0.995,Other / unspecified,TRUE,no_rule,0,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_changed
+device migration,2,3,2,0.9669,0.995,Other / unspecified,TRUE,no_rule,0,Adverse event / safety,Adverse event / safety,reviewed_changed
+diagnosed with type 1 diabetes mellitus,2,3,1,0.967,0.9951,Other / unspecified,TRUE,no_rule,0,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_changed
+did not complete study but contacted at week 52,2,3,1,0.9672,0.9951,Other / unspecified,TRUE,no_rule,0,Other / unspecified,Other / unspecified,reviewed_confirmed
+did not receive insulin,2,3,1,0.9673,0.9951,Other / unspecified,TRUE,no_rule,0,Not treated after randomisation,Not treated after randomisation,reviewed_changed
+early study closure,2,3,1,0.9675,0.9952,Study / sponsor / administrative,FALSE,rule,1,,Study / sponsor / administrative,rule_only_scanned
+entry criterion not met,2,3,1,0.9676,0.9952,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+fasting glucose > 240 mg/dl,2,3,1,0.9677,0.9952,Lack of efficacy / progression,FALSE,rule,1,,Lack of efficacy / progression,rule_only_scanned
+hyperglycemia meeting protocol-specified discontinuation criteria,2,3,1,0.9679,0.9952,Protocol violation / eligibility,TRUE,rule,2,Lack of efficacy / progression,Lack of efficacy / progression,reviewed_changed
+incorrect enrolment to study,2,3,1,0.968,0.9953,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+medical diagnosis,2,3,1,0.9682,0.9953,Other / unspecified,TRUE,no_rule,0,Other / unspecified,Other / unspecified,reviewed_confirmed
+medication intolerance,2,3,1,0.9683,0.9953,Adverse event / safety,FALSE,rule,1,,Adverse event / safety,rule_only_scanned
+no evidence of study drug intake,2,3,1,0.9685,0.9954,Other / unspecified,TRUE,no_rule,0,Not treated after randomisation,Not treated after randomisation,reviewed_changed
+no post baseline data,2,3,1,0.9686,0.9954,Other / unspecified,TRUE,no_rule,0,Study / sponsor / administrative,Study / sponsor / administrative,reviewed_changed
+non-compliance with study schedule,2,3,1,0.9688,0.9954,Protocol violation / eligibility,FALSE,rule,2,,Protocol violation / eligibility,rule_only_scanned
+not performed pre-dose examination,2,3,1,0.9689,0.9955,Other / unspecified,TRUE,no_rule,0,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_changed
+other eligibility criteria,2,3,1,0.969,0.9955,Other / unspecified,TRUE,generic_other,1,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_changed
+other listed,2,3,1,0.9692,0.9955,Other / unspecified,FALSE,generic_other,0,,Other / unspecified,rule_only_scanned
+other reasons incl. lost for follow-up,2,3,1,0.9693,0.9955,Other / unspecified,TRUE,generic_other,1,Other / unspecified,Other / unspecified,reviewed_confirmed
+"potential misconduct,gcpcompliance issue",2,3,1,0.9695,0.9956,Other / unspecified,TRUE,no_rule,0,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_changed
+"randomized, but not treated",2,3,1,0.9696,0.9956,Other / unspecified,TRUE,no_rule,0,Not treated after randomisation,Not treated after randomisation,reviewed_changed
+screen failures,2,3,1,0.9698,0.9956,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+used prohibited medication,2,3,1,0.9699,0.9957,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+> three moderate hypoglycemic episodes,2,2,1,0.9701,0.9957,Adverse event / safety,FALSE,rule,1,,Adverse event / safety,rule_only_scanned
+abnormal laboratory value,2,2,1,0.9702,0.9957,Adverse event / safety,FALSE,rule,1,,Adverse event / safety,rule_only_scanned
+accidentally randomized,2,2,1,0.9703,0.9957,Other / unspecified,TRUE,no_rule,0,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_changed
+anaemia or excess drop in glycaemia,2,2,1,0.9705,0.9957,Other / unspecified,TRUE,no_rule,0,Adverse event / safety,Adverse event / safety,reviewed_changed
+antidiabetic drug prematurely stopped,2,2,1,0.9706,0.9958,Other / unspecified,TRUE,no_rule,0,Other / unspecified,Other / unspecified,reviewed_confirmed
+cancelled surgery,2,2,1,0.9708,0.9958,Other / unspecified,TRUE,no_rule,0,Other / unspecified,Other / unspecified,reviewed_confirmed
+change in injection schedule,2,2,1,0.9709,0.9958,Personal / logistical,FALSE,rule,1,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_changed
+change insulin dosage exceeding criteria,2,2,1,0.9711,0.9958,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+contradiction to study medication,2,2,1,0.9712,0.9958,Other / unspecified,TRUE,no_rule,0,Adverse event / safety,Adverse event / safety,reviewed_changed
+creatinine/creatinine clearance,2,2,1,0.9714,0.9959,Adverse event / safety,FALSE,rule,1,,Adverse event / safety,rule_only_scanned
+creatinine/creatinine clearance criteria,2,2,1,0.9715,0.9959,Adverse event / safety,TRUE,rule,2,Adverse event / safety,Adverse event / safety,reviewed_confirmed
+developed discontinuation criteria,2,2,1,0.9716,0.9959,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+did not receive iv loop diuretics,2,2,1,0.9718,0.9959,Other / unspecified,TRUE,no_rule,0,Not treated after randomisation,Not treated after randomisation,reviewed_changed
+didn't meet entry criteria,2,2,1,0.9719,0.9959,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+discharged same day,2,2,1,0.9721,0.996,Other / unspecified,TRUE,no_rule,0,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_changed
+discontinued due to injection,2,2,1,0.9722,0.996,Other / unspecified,TRUE,no_rule,0,Other / unspecified,Other / unspecified,reviewed_confirmed
+found to not meet inclusion criteria during baseline session data collection.,2,2,1,0.9724,0.996,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+glycemic discontinuation criteria,2,2,1,0.9725,0.996,Protocol violation / eligibility,FALSE,rule,1,Lack of efficacy / progression,Lack of efficacy / progression,reviewed_changed
+high fasting triglyceride,2,2,1,0.9727,0.996,Other / unspecified,TRUE,no_rule,0,Adverse event / safety,Adverse event / safety,reviewed_changed
+hypoglycaemic episodes,2,2,1,0.9728,0.9961,Adverse event / safety,FALSE,rule,1,,Adverse event / safety,rule_only_scanned
+incarceration,2,2,2,0.9729,0.9961,Other / unspecified,TRUE,no_rule,0,Personal / logistical,Personal / logistical,reviewed_changed
+lab abnormalities,2,2,1,0.9731,0.9961,Adverse event / safety,FALSE,rule,1,,Adverse event / safety,rule_only_scanned
+lab unable to analyze btm,2,2,1,0.9732,0.9961,Other / unspecified,TRUE,no_rule,0,Study / sponsor / administrative,Study / sponsor / administrative,reviewed_changed
+laboratory test,2,2,1,0.9734,0.9961,Adverse event / safety,FALSE,rule,1,,Adverse event / safety,rule_only_scanned
+lack of complance to study procedures and less than 14 days on closed-loop,2,2,1,0.9735,0.9962,Other / unspecified,TRUE,no_rule,0,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_changed
+lack of glycaemic control,2,2,1,0.9737,0.9962,Lack of efficacy / progression,FALSE,rule,1,,Lack of efficacy / progression,rule_only_scanned
+lack of insurance,2,2,1,0.9738,0.9962,Other / unspecified,TRUE,no_rule,0,Personal / logistical,Personal / logistical,reviewed_changed
+mis-randomization,2,2,1,0.974,0.9962,Other / unspecified,TRUE,no_rule,0,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_changed
+miss 3 classes in a row in first 12 wks,2,2,1,0.9741,0.9962,Other / unspecified,TRUE,no_rule,0,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_changed
+n=1 each arm,2,2,1,0.9742,0.9962,Other / unspecified,TRUE,no_rule,0,Other / unspecified,Other / unspecified,reviewed_confirmed
+needed excluded medication,2,2,1,0.9744,0.9963,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+new diagnosis,2,2,1,0.9745,0.9963,Other / unspecified,TRUE,no_rule,0,Other / unspecified,Other / unspecified,reviewed_confirmed
+no documented reason,2,2,1,0.9747,0.9963,Other / unspecified,TRUE,no_rule,0,Reason not reported,Reason not reported,reviewed_changed
+no longer requires study drug,2,2,1,0.9748,0.9963,Other / unspecified,TRUE,no_rule,0,Other / unspecified,Other / unspecified,reviewed_confirmed
+non serious hypoglycemia,2,2,1,0.975,0.9963,Adverse event / safety,FALSE,rule,1,,Adverse event / safety,rule_only_scanned
+non-compliance with protocol,2,2,1,0.9751,0.9964,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+participant moving out of state,2,2,1,0.9752,0.9964,Other / unspecified,TRUE,no_rule,0,Personal / logistical,Personal / logistical,reviewed_changed
+participant non-compliance: orientation not completed prior to class #2,2,2,1,0.9754,0.9964,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+principal investigator requested that the patient withdraw from the study,2,2,1,0.9755,0.9964,Withdrawal by subject,TRUE,rule,2,Physician / investigator decision,Physician / investigator decision,reviewed_changed
+protocol deviation w/o increased risk to pt,2,2,1,0.9757,0.9964,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+safety reason,2,2,1,0.9758,0.9965,Adverse event / safety,FALSE,rule,1,,Adverse event / safety,rule_only_scanned
+severe non-compliance to the protocol,2,2,1,0.976,0.9965,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+started insulin,2,2,1,0.9761,0.9965,Other / unspecified,TRUE,no_rule,0,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_changed
+subject non-compliant,2,2,1,0.9763,0.9965,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+surgery/illness,2,2,1,0.9764,0.9965,Other / unspecified,TRUE,no_rule,0,Other / unspecified,Other / unspecified,reviewed_confirmed
+unexplained,2,2,1,0.9765,0.9966,Other / unspecified,TRUE,no_rule,0,Reason not reported,Reason not reported,reviewed_changed
+7.6% bone loss,2,1,1,0.9767,0.9966,Other / unspecified,TRUE,no_rule,0,Adverse event / safety,Adverse event / safety,reviewed_changed
+abnormal lab value,2,1,1,0.9768,0.9966,Adverse event / safety,FALSE,rule,1,,Adverse event / safety,rule_only_scanned
+abnormal test procedure result(s),2,1,1,0.977,0.9966,Adverse event / safety,FALSE,rule,1,,Adverse event / safety,rule_only_scanned
+administered prohibit prior medication,2,1,1,0.9771,0.9966,Other / unspecified,TRUE,no_rule,0,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_changed
+administrative problem,2,1,1,0.9773,0.9966,Study / sponsor / administrative,FALSE,rule,1,,Study / sponsor / administrative,rule_only_scanned
+administrative reasons by sponsor,2,1,1,0.9774,0.9966,Study / sponsor / administrative,FALSE,rule,1,,Study / sponsor / administrative,rule_only_scanned
+adverse event (not hypoglycaemia),2,1,1,0.9776,0.9966,Adverse event / safety,FALSE,rule,1,,Adverse event / safety,rule_only_scanned
+adverse event + elevated fasting glucose,2,1,1,0.9777,0.9966,Adverse event / safety,TRUE,rule,2,Adverse event / safety,Adverse event / safety,reviewed_confirmed
+adverse event or serious adverse event,2,1,1,0.9778,0.9966,Adverse event / safety,FALSE,rule,1,,Adverse event / safety,rule_only_scanned
+adverse event prior to treatment,2,1,1,0.978,0.9967,Adverse event / safety,FALSE,rule,1,,Adverse event / safety,rule_only_scanned
+"adverse event, prior to treatment",2,1,1,0.9781,0.9967,Adverse event / safety,FALSE,rule,1,,Adverse event / safety,rule_only_scanned
+bad metabolic control & patient security,2,1,1,0.9783,0.9967,Other / unspecified,TRUE,no_rule,0,Lack of efficacy / progression,Lack of efficacy / progression,reviewed_changed
+bmd <2.5,2,1,1,0.9784,0.9967,Other / unspecified,TRUE,no_rule,0,Adverse event / safety,Adverse event / safety,reviewed_changed
+bone loss by dxa bone scan,2,1,1,0.9786,0.9967,Other / unspecified,TRUE,no_rule,0,Adverse event / safety,Adverse event / safety,reviewed_changed
+cgms data collection failed,2,1,1,0.9787,0.9967,Other / unspecified,TRUE,no_rule,0,Study / sponsor / administrative,Study / sponsor / administrative,reviewed_changed
+chest pain,2,1,1,0.9789,0.9967,Other / unspecified,TRUE,no_rule,0,Adverse event / safety,Adverse event / safety,reviewed_changed
+clinical adverse experience,2,1,1,0.979,0.9967,Adverse event / safety,FALSE,rule,1,,Adverse event / safety,rule_only_scanned
+conflicting hba1c results at screening,2,1,1,0.9791,0.9967,Protocol violation / eligibility,TRUE,rule,3,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_confirmed
+consecutive elevated hba1c,2,1,1,0.9793,0.9967,Adverse event / safety,TRUE,rule,2,Lack of efficacy / progression,Lack of efficacy / progression,reviewed_changed
+consistently high glucose values,2,1,1,0.9794,0.9968,Lack of efficacy / progression,FALSE,rule,1,,Lack of efficacy / progression,rule_only_scanned
+contraindication metformin/glimepiride,2,1,1,0.9796,0.9968,Adverse event / safety,FALSE,rule,1,,Adverse event / safety,rule_only_scanned
+covid,2,1,1,0.9797,0.9968,Study / sponsor / administrative,FALSE,rule,1,,Study / sponsor / administrative,rule_only_scanned
+covid shutdown march 2020,2,1,1,0.9799,0.9968,Study / sponsor / administrative,FALSE,rule,1,,Study / sponsor / administrative,rule_only_scanned
+dbp 93 mmhg at randomization,2,1,1,0.98,0.9968,Other / unspecified,TRUE,no_rule,0,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_changed
+"death, prior to treatment",2,1,1,0.9802,0.9968,Death,FALSE,rule,1,,Death,rule_only_scanned
+did not attend the termination visit,2,1,1,0.9803,0.9968,Lost to follow-up,TRUE,rule,2,Lost to follow-up,Lost to follow-up,reviewed_confirmed
+did not receive any treatment,2,1,1,0.9804,0.9968,Other / unspecified,TRUE,no_rule,0,Not treated after randomisation,Not treated after randomisation,reviewed_changed
+did not take study medication,2,1,1,0.9806,0.9968,Other / unspecified,TRUE,no_rule,0,Not treated after randomisation,Not treated after randomisation,reviewed_changed
+due to bariatric surgery,2,1,1,0.9807,0.9968,Other / unspecified,TRUE,no_rule,0,Other / unspecified,Other / unspecified,reviewed_confirmed
+due to long-term overseas business trips,2,1,1,0.9809,0.9969,Other / unspecified,TRUE,no_rule,0,Personal / logistical,Personal / logistical,reviewed_changed
+early termination,2,1,1,0.981,0.9969,Study / sponsor / administrative,FALSE,rule,1,,Study / sponsor / administrative,rule_only_scanned
+elevated triglyceride,2,1,1,0.9812,0.9969,Adverse event / safety,FALSE,rule,1,,Adverse event / safety,rule_only_scanned
+error in data records,2,1,1,0.9813,0.9969,Other / unspecified,TRUE,no_rule,0,Study / sponsor / administrative,Study / sponsor / administrative,reviewed_changed
+excessive bone loss vs. baseline value,2,1,1,0.9815,0.9969,Other / unspecified,TRUE,no_rule,0,Adverse event / safety,Adverse event / safety,reviewed_changed
+exclusion criterion found the day after initiation visit,2,1,1,0.9816,0.9969,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+failure to comply with an eligibility,2,1,1,0.9817,0.9969,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+glucose >300mg/dl,2,1,1,0.9819,0.9969,Lack of efficacy / progression,FALSE,rule,1,,Lack of efficacy / progression,rule_only_scanned
+hb1ac >8%,2,1,1,0.982,0.9969,Other / unspecified,TRUE,no_rule,0,Lack of efficacy / progression,Lack of efficacy / progression,reviewed_changed
+hospitalized due to kidney transplant,2,1,1,0.9822,0.9969,Adverse event / safety,FALSE,rule,1,,Adverse event / safety,rule_only_scanned
+impossible to determine hba1c,2,1,1,0.9823,0.997,Lack of efficacy / progression,FALSE,rule,1,Other / unspecified,Other / unspecified,reviewed_changed
+in receipt of disallowed medication,2,1,1,0.9825,0.997,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+inability to obtain intravenous (iv) access,2,1,1,0.9826,0.997,Other / unspecified,TRUE,no_rule,0,Other / unspecified,Other / unspecified,reviewed_confirmed
+incarcerated,2,1,1,0.9828,0.997,Other / unspecified,TRUE,no_rule,0,Personal / logistical,Personal / logistical,reviewed_changed
+inclusion criteria were not met,2,1,1,0.9829,0.997,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+inclusion/exclusion,2,1,1,0.983,0.997,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+incomplete cgm dataset,2,1,1,0.9832,0.997,Other / unspecified,TRUE,no_rule,0,Study / sponsor / administrative,Study / sponsor / administrative,reviewed_changed
+incorrect medication administration,2,1,1,0.9833,0.997,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+incorrect randomization (not treated),2,1,1,0.9835,0.997,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+incorrectly enrolled in study,2,1,1,0.9836,0.997,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+indigestion,2,1,1,0.9838,0.9971,Other / unspecified,TRUE,no_rule,0,Adverse event / safety,Adverse event / safety,reviewed_changed
+informed consent withdrawal,2,1,1,0.9839,0.9971,Withdrawal by subject,FALSE,rule,1,,Withdrawal by subject,rule_only_scanned
+ingestion of drugs not allowed in study,2,1,1,0.9841,0.9971,Other / unspecified,TRUE,no_rule,0,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_changed
+inter-current finding at procedure,2,1,1,0.9842,0.9971,Other / unspecified,TRUE,no_rule,0,Other / unspecified,Other / unspecified,reviewed_confirmed
+iodinated contrast allergy,2,1,1,0.9843,0.9971,Other / unspecified,TRUE,no_rule,0,Adverse event / safety,Adverse event / safety,reviewed_changed
+laboratory findings,2,1,1,0.9845,0.9971,Adverse event / safety,FALSE,rule,1,,Adverse event / safety,rule_only_scanned
+lack of efficacy and subject compliance,2,1,1,0.9846,0.9971,Lack of efficacy / progression,FALSE,rule,1,,Lack of efficacy / progression,rule_only_scanned
+lack of time and intolerance to drug,2,1,1,0.9848,0.9971,Adverse event / safety,FALSE,rule,1,,Adverse event / safety,rule_only_scanned
+medical history of anemia,2,1,1,0.9849,0.9971,Other / unspecified,TRUE,no_rule,0,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_changed
+metformin dose haven't decreasd to 2.5 g,2,1,1,0.9851,0.9971,Other / unspecified,TRUE,no_rule,0,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_changed
+minor infection,2,1,1,0.9852,0.9971,Other / unspecified,TRUE,no_rule,0,Adverse event / safety,Adverse event / safety,reviewed_changed
+missed measurement,2,1,1,0.9854,0.9972,Lost to follow-up,FALSE,rule,1,Other / unspecified,Other / unspecified,reviewed_changed
+move,2,1,1,0.9855,0.9972,Other / unspecified,TRUE,no_rule,0,Personal / logistical,Personal / logistical,reviewed_changed
+move to another city,2,1,1,0.9856,0.9972,Other / unspecified,TRUE,no_rule,0,Personal / logistical,Personal / logistical,reviewed_changed
+move to another state,2,1,1,0.9858,0.9972,Other / unspecified,TRUE,no_rule,0,Personal / logistical,Personal / logistical,reviewed_changed
+moved out of country,2,1,1,0.9859,0.9972,Personal / logistical,FALSE,rule,1,,Personal / logistical,rule_only_scanned
+mri incompatibility: pacemaker implanted prior to subject final mri scan,2,1,1,0.9861,0.9972,Other / unspecified,TRUE,no_rule,0,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_changed
+nausea,2,1,1,0.9862,0.9972,Other / unspecified,TRUE,no_rule,0,Adverse event / safety,Adverse event / safety,reviewed_changed
+no longer interested in participating,2,1,1,0.9864,0.9972,Other / unspecified,TRUE,no_rule,0,Withdrawal by subject,Withdrawal by subject,reviewed_changed
+no longer met criteria,2,1,1,0.9865,0.9972,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+no more need of insulin,2,1,1,0.9867,0.9972,Other / unspecified,TRUE,no_rule,0,Other / unspecified,Other / unspecified,reviewed_confirmed
+no need of study drug to treat diabetes,2,1,1,0.9868,0.9973,Other / unspecified,TRUE,no_rule,0,Other / unspecified,Other / unspecified,reviewed_confirmed
+no wish to keep taking avandia,2,1,1,0.9869,0.9973,Other / unspecified,TRUE,no_rule,0,Withdrawal by subject,Withdrawal by subject,reviewed_changed
+non-completion of visit activity,2,1,1,0.9871,0.9973,Other / unspecified,TRUE,no_rule,0,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_changed
+non-compliance with study procedures,2,1,1,0.9872,0.9973,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+non-serious hypoglycemia,2,1,1,0.9874,0.9973,Adverse event / safety,FALSE,rule,1,,Adverse event / safety,rule_only_scanned
+noncompliance with study procedures,2,1,1,0.9875,0.9973,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+not eligible,2,1,1,0.9877,0.9973,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+not received study drug,2,1,1,0.9878,0.9973,Other / unspecified,TRUE,no_rule,0,Not treated after randomisation,Not treated after randomisation,reviewed_changed
+open-label aha treatment requested,2,1,1,0.9879,0.9973,Other / unspecified,TRUE,no_rule,0,Other / unspecified,Other / unspecified,reviewed_confirmed
+osteoporosis,2,1,1,0.9881,0.9973,Other / unspecified,TRUE,no_rule,0,Adverse event / safety,Adverse event / safety,reviewed_changed
+osteoporosis findings on visit 2 dxa,2,1,1,0.9882,0.9974,Other / unspecified,TRUE,no_rule,0,Adverse event / safety,Adverse event / safety,reviewed_changed
+other than listed above,2,1,1,0.9884,0.9974,Other / unspecified,FALSE,generic_other,0,,Other / unspecified,rule_only_scanned
+other than the reason specified,2,1,1,0.9885,0.9974,Other / unspecified,FALSE,generic_other,0,,Other / unspecified,rule_only_scanned
+"other, subject moved out of the country",2,1,1,0.9887,0.9974,Other / unspecified,TRUE,generic_other,1,Personal / logistical,Personal / logistical,reviewed_changed
+"other, subject wanted hba1c to be > 7%",2,1,1,0.9888,0.9974,Other / unspecified,TRUE,generic_other,1,Withdrawal by subject,Withdrawal by subject,reviewed_changed
+"other, weight gain, hypoglycaemic events",2,1,1,0.989,0.9974,Other / unspecified,TRUE,generic_other,1,Adverse event / safety,Adverse event / safety,reviewed_changed
+out of country for 2 months,2,1,1,0.9891,0.9974,Other / unspecified,TRUE,no_rule,0,Personal / logistical,Personal / logistical,reviewed_changed
+out of country for 5 months,2,1,1,0.9892,0.9974,Other / unspecified,TRUE,no_rule,0,Personal / logistical,Personal / logistical,reviewed_changed
+pancreatic cancer,2,1,1,0.9894,0.9974,Other / unspecified,TRUE,no_rule,0,Adverse event / safety,Adverse event / safety,reviewed_changed
+participant did not have diabetes,2,1,1,0.9895,0.9974,Other / unspecified,TRUE,no_rule,0,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_changed
+participant living too far from hospital,2,1,1,0.9897,0.9975,Other / unspecified,TRUE,no_rule,0,Personal / logistical,Personal / logistical,reviewed_changed
+participant randomized in error,2,1,1,0.9898,0.9975,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+participant unavailable due to extended travel,2,1,1,0.99,0.9975,Personal / logistical,FALSE,rule,1,,Personal / logistical,rule_only_scanned
+participant's concern due to cpk levels,2,1,1,0.9901,0.9975,Other / unspecified,TRUE,no_rule,0,Adverse event / safety,Adverse event / safety,reviewed_changed
+participant's pcp wanted to stop drug,2,1,1,0.9903,0.9975,Other / unspecified,TRUE,no_rule,0,Physician / investigator decision,Physician / investigator decision,reviewed_changed
+patient accidentally unblinded,2,1,1,0.9904,0.9975,Other / unspecified,TRUE,no_rule,0,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_changed
+patient was not eligible,2,1,1,0.9905,0.9975,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+patient withdrew consent,2,1,1,0.9907,0.9975,Withdrawal by subject,FALSE,rule,1,,Withdrawal by subject,rule_only_scanned
+planned major surgery,2,1,1,0.9908,0.9975,Other / unspecified,TRUE,no_rule,0,Other / unspecified,Other / unspecified,reviewed_confirmed
+positive drug screen,2,1,1,0.991,0.9975,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+positive drug screen at admission,2,1,1,0.9911,0.9976,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+prolonged bleeding,2,1,1,0.9913,0.9976,Other / unspecified,TRUE,no_rule,0,Adverse event / safety,Adverse event / safety,reviewed_changed
+randomised more than once,2,1,1,0.9914,0.9976,Other / unspecified,TRUE,no_rule,0,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_changed
+reason not given,2,1,1,0.9916,0.9976,Reason not reported,FALSE,blank_or_not_provided,0,,Reason not reported,rule_only_scanned
+removed from analysis,2,1,1,0.9917,0.9976,Personal / logistical,FALSE,rule,1,Other / unspecified,Other / unspecified,reviewed_changed
+revascularization,2,1,1,0.9918,0.9976,Other / unspecified,TRUE,no_rule,0,Adverse event / safety,Adverse event / safety,reviewed_changed
+scheduled kidney transplant,2,1,1,0.992,0.9976,Personal / logistical,FALSE,rule,1,Other / unspecified,Other / unspecified,reviewed_changed
+"scheduled, but no show",2,1,1,0.9921,0.9976,Lost to follow-up,TRUE,rule,2,Lost to follow-up,Lost to follow-up,reviewed_confirmed
+site closing,2,1,1,0.9923,0.9976,Study / sponsor / administrative,FALSE,rule,1,,Study / sponsor / administrative,rule_only_scanned
+sponsor request,2,1,1,0.9924,0.9976,Study / sponsor / administrative,FALSE,rule,1,,Study / sponsor / administrative,rule_only_scanned
+sponsor termination,2,1,1,0.9926,0.9976,Study / sponsor / administrative,FALSE,rule,1,,Study / sponsor / administrative,rule_only_scanned
+stopping criterion met,2,1,1,0.9927,0.9977,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+study terminated prematurely,2,1,1,0.9929,0.9977,Study / sponsor / administrative,FALSE,rule,1,,Study / sponsor / administrative,rule_only_scanned
+subject discontinued intervention,2,1,1,0.993,0.9977,Other / unspecified,TRUE,no_rule,0,Withdrawal by subject,Withdrawal by subject,reviewed_changed
+subject does not want to continue with pi,2,1,1,0.9931,0.9977,Other / unspecified,TRUE,no_rule,0,Withdrawal by subject,Withdrawal by subject,reviewed_changed
+subject missed the schedule,2,1,1,0.9933,0.9977,Lost to follow-up,TRUE,rule,2,Lost to follow-up,Lost to follow-up,reviewed_confirmed
+subject moving out of state,2,1,1,0.9934,0.9977,Other / unspecified,TRUE,no_rule,0,Personal / logistical,Personal / logistical,reviewed_changed
+subject off study drug for too long,2,1,1,0.9936,0.9977,Other / unspecified,TRUE,no_rule,0,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_changed
+technical problems,2,1,1,0.9937,0.9977,Other / unspecified,TRUE,no_rule,0,Study / sponsor / administrative,Study / sponsor / administrative,reviewed_changed
+the patient moved to another city,2,1,1,0.9939,0.9977,Personal / logistical,FALSE,rule,1,,Personal / logistical,rule_only_scanned
+the sponsor was not able to provide the investigational product,2,1,1,0.994,0.9977,Study / sponsor / administrative,FALSE,rule,1,,Study / sponsor / administrative,rule_only_scanned
+took avandamet instead of glim/met,2,1,1,0.9942,0.9978,Other / unspecified,TRUE,no_rule,0,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_changed
+toothache,2,1,1,0.9943,0.9978,Other / unspecified,TRUE,no_rule,0,Adverse event / safety,Adverse event / safety,reviewed_changed
+treatment refusal,2,1,1,0.9944,0.9978,Withdrawal by subject,FALSE,rule,1,,Withdrawal by subject,rule_only_scanned
+trial terminated ( site closed),2,1,1,0.9946,0.9978,Study / sponsor / administrative,FALSE,rule,1,,Study / sponsor / administrative,rule_only_scanned
+unable to re-enter us,2,1,1,0.9947,0.9978,Other / unspecified,TRUE,no_rule,0,Personal / logistical,Personal / logistical,reviewed_changed
+unacceptable inability of site visit,2,1,1,0.9949,0.9978,Other / unspecified,TRUE,no_rule,0,Personal / logistical,Personal / logistical,reviewed_changed
+unsatisfactory response,2,1,1,0.995,0.9978,Lack of efficacy / progression,FALSE,rule,1,,Lack of efficacy / progression,rule_only_scanned
+unsuccessful procedure,2,1,1,0.9952,0.9978,Other / unspecified,TRUE,no_rule,0,Other / unspecified,Other / unspecified,reviewed_confirmed
+use of corticosteroid,2,1,1,0.9953,0.9978,Other / unspecified,TRUE,no_rule,0,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_changed
+use of lipid lowering drug,2,1,1,0.9955,0.9978,Other / unspecified,TRUE,no_rule,0,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_changed
+veins would not stay open during the pet scan.,2,1,1,0.9956,0.9979,Other / unspecified,TRUE,no_rule,0,Other / unspecified,Other / unspecified,reviewed_confirmed
+visit 11 dxa showed excessive bone loss,2,1,1,0.9957,0.9979,Other / unspecified,TRUE,no_rule,0,Adverse event / safety,Adverse event / safety,reviewed_changed
+withdrawal by parent,2,1,1,0.9959,0.9979,Withdrawal by subject,FALSE,rule,1,,Withdrawal by subject,rule_only_scanned
+withdrawn as birth control pill stopped,2,1,1,0.996,0.9979,Withdrawal by subject,FALSE,rule,1,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_changed
+withdrawn by pi due to dietary miscompliance,2,1,1,0.9962,0.9979,Withdrawal by subject,FALSE,rule,1,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_changed
+withdrawn by pi due to veins not suitable for multiple blood draws,2,1,1,0.9963,0.9979,Withdrawal by subject,FALSE,rule,1,Physician / investigator decision,Physician / investigator decision,reviewed_changed
+screen failed,1,28,1,0.9964,0.9982,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+study terminated due to slow enrolment,1,18,1,0.9965,0.9984,Protocol violation / eligibility,FALSE,rule,2,Study / sponsor / administrative,Study / sponsor / administrative,reviewed_changed
+non-compliance with trial procedures,1,15,1,0.9965,0.9985,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+withdrawal by investigator,1,15,1,0.9966,0.9986,Withdrawal by subject,TRUE,rule,2,Physician / investigator decision,Physician / investigator decision,reviewed_changed
+discontinuation of the study,1,14,1,0.9967,0.9988,Other / unspecified,TRUE,no_rule,0,Other / unspecified,Other / unspecified,reviewed_confirmed
+inadvertent enrolment,1,12,1,0.9968,0.9989,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+inclusion/exclusion criteria violation,1,9,1,0.9968,0.999,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+study closed/terminated,1,8,1,0.9969,0.9991,Study / sponsor / administrative,FALSE,rule,1,,Study / sponsor / administrative,rule_only_scanned
+withdrawal of informed consent,1,8,1,0.997,0.9991,Withdrawal by subject,FALSE,rule,1,,Withdrawal by subject,rule_only_scanned
+did not show up for visit 2,1,7,1,0.997,0.9992,Lost to follow-up,FALSE,rule,1,,Lost to follow-up,rule_only_scanned
+poor enrollment,1,6,1,0.9971,0.9993,Protocol violation / eligibility,FALSE,rule,1,Study / sponsor / administrative,Study / sponsor / administrative,reviewed_changed
+ineligible,1,5,1,0.9972,0.9993,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+participant dropped out as required laboratory test was not performed,1,5,1,0.9973,0.9994,Adverse event / safety,FALSE,rule,1,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_changed
+additional antihypertensive required,1,4,1,0.9973,0.9994,Other / unspecified,TRUE,no_rule,0,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_changed
+inability to tolerate trial medication,1,4,1,0.9974,0.9995,Other / unspecified,TRUE,no_rule,0,Adverse event / safety,Adverse event / safety,reviewed_changed
+"bood sugar too high, etc.",1,3,1,0.9975,0.9995,Other / unspecified,TRUE,no_rule,0,Lack of efficacy / progression,Lack of efficacy / progression,reviewed_changed
+could not place iv lines.,1,3,1,0.9975,0.9995,Other / unspecified,TRUE,no_rule,0,Other / unspecified,Other / unspecified,reviewed_confirmed
+migration from the study site such that follow up visits are not possible,1,3,1,0.9976,0.9995,Lost to follow-up,FALSE,rule,1,Personal / logistical,Personal / logistical,reviewed_changed
+"poor abpm, noncompliance, lab mas",1,3,1,0.9977,0.9996,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+protocol violation/non-compliance,1,3,1,0.9978,0.9996,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+scheduling conflicts,1,3,1,0.9978,0.9996,Personal / logistical,FALSE,rule,1,,Personal / logistical,rule_only_scanned
+"study closed, sponsor decision",1,3,1,0.9979,0.9997,Study / sponsor / administrative,FALSE,rule,1,,Study / sponsor / administrative,rule_only_scanned
+unsuccessful implant procedure,1,3,1,0.998,0.9997,Other / unspecified,TRUE,no_rule,0,Other / unspecified,Other / unspecified,reviewed_confirmed
+did not return for the clinic visit,1,2,1,0.9981,0.9997,Lost to follow-up,FALSE,rule,1,,Lost to follow-up,rule_only_scanned
+did not use the intervention,1,2,1,0.9981,0.9997,Other / unspecified,TRUE,no_rule,0,Not treated after randomisation,Not treated after randomisation,reviewed_changed
+non-compliance by subject,1,2,1,0.9982,0.9997,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+volunteer failed to make the next visit,1,2,1,0.9983,0.9998,Other / unspecified,TRUE,no_rule,0,Lost to follow-up,Lost to follow-up,reviewed_changed
+"abdominal tumor, unrelated to device",1,1,1,0.9983,0.9998,Other / unspecified,TRUE,no_rule,0,Adverse event / safety,Adverse event / safety,reviewed_changed
+clamp protocol deviation; excluded from ultrasound insonification effect pop; included in safety pop,1,1,1,0.9984,0.9998,Adverse event / safety,TRUE,rule,2,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_changed
+concomitant medication,1,1,1,0.9985,0.9998,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+device did not connect,1,1,1,0.9986,0.9998,Other / unspecified,TRUE,no_rule,0,Other / unspecified,Other / unspecified,reviewed_confirmed
+diagnosis changed from type 2 to type 1,1,1,1,0.9986,0.9998,Other / unspecified,TRUE,no_rule,0,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_changed
+dropout due to insulin administration,1,1,1,0.9987,0.9998,Other / unspecified,TRUE,no_rule,0,Other / unspecified,Other / unspecified,reviewed_confirmed
+drug/dose adjustment required,1,1,1,0.9988,0.9998,Other / unspecified,TRUE,no_rule,0,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_changed
+due to low fasting blood sugar levels,1,1,1,0.9988,0.9998,Other / unspecified,TRUE,no_rule,0,Adverse event / safety,Adverse event / safety,reviewed_changed
+due to unavailable glucometer,1,1,1,0.9989,0.9999,Personal / logistical,FALSE,rule,1,Study / sponsor / administrative,Study / sponsor / administrative,reviewed_changed
+early discontinuation due to hyperglycemia,1,1,1,0.999,0.9999,Lack of efficacy / progression,FALSE,rule,1,,Lack of efficacy / progression,rule_only_scanned
+failure to control blood pressure,1,1,1,0.9991,0.9999,Other / unspecified,TRUE,no_rule,0,Lack of efficacy / progression,Lack of efficacy / progression,reviewed_changed
+high plasma glucose-fasting and hba1c; investigator decision to withdraw participant,1,1,1,0.9991,0.9999,Withdrawal by subject,TRUE,rule,3,Lack of efficacy / progression,Lack of efficacy / progression,reviewed_changed
+investigator's request,1,1,1,0.9992,0.9999,Physician / investigator decision,FALSE,rule,1,,Physician / investigator decision,rule_only_scanned
+non-compliance with study,1,1,1,0.9993,0.9999,Protocol violation / eligibility,FALSE,rule,1,,Protocol violation / eligibility,rule_only_scanned
+participant had low absolute neutrophil count value,1,1,1,0.9994,0.9999,Other / unspecified,TRUE,no_rule,0,Adverse event / safety,Adverse event / safety,reviewed_changed
+participant moved out of state,1,1,1,0.9994,0.9999,Personal / logistical,FALSE,rule,1,,Personal / logistical,rule_only_scanned
+participant moved to another city and will not come back to santiago,1,1,1,0.9995,0.9999,Personal / logistical,FALSE,rule,1,,Personal / logistical,rule_only_scanned
+"participant no longer wants to participate in study, has other priorities",1,1,1,0.9996,0.9999,Other / unspecified,TRUE,no_rule,0,Withdrawal by subject,Withdrawal by subject,reviewed_changed
+participant was suffering from anaemia,1,1,1,0.9996,1,Other / unspecified,TRUE,no_rule,0,Adverse event / safety,Adverse event / safety,reviewed_changed
+personal reasons,1,1,1,0.9997,1,Personal / logistical,FALSE,rule,1,,Personal / logistical,rule_only_scanned
+"subject missed visit 3,4, came in for v5",1,1,1,0.9998,1,Lost to follow-up,FALSE,rule,1,Protocol violation / eligibility,Protocol violation / eligibility,reviewed_changed
+unevaluable data; excluded from ultrasound insonification effect pop; included in safety pop,1,1,1,0.9999,1,Adverse event / safety,FALSE,rule,1,Other / unspecified,Other / unspecified,reviewed_changed
+well controlled fpg without insulin,1,1,1,0.9999,1,Lack of efficacy / progression,FALSE,rule,1,Other / unspecified,Other / unspecified,reviewed_changed
+worsening of asthma symptoms resulting in oral prednisolone use.,1,1,1,1,1,Lack of efficacy / progression,FALSE,rule,1,Adverse event / safety,Adverse event / safety,reviewed_changed

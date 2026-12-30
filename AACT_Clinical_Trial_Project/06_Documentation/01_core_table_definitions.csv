@@ -1,0 +1,33 @@
+Table,Column,Type,Nullable,PK,FK,References,Description
+participant_flows,id,integer,No,Yes,No,,Surrogate primary key — the AACT-assigned row id.
+participant_flows,nct_id,text,Yes,No,Yes,studies(nct_id),ClinicalTrials.gov identifier (NCT number) of the trial this row belongs to.
+participant_flows,recruitment_details,text,Yes,No,No,,A note on how and where participants were recruited into the study.
+participant_flows,pre_assignment_details,text,Yes,No,No,,A note on any steps participants went through before being assigned to a group.
+participant_flows,units_analyzed,text,Yes,No,No,,"When participant flow is counted in a unit other than participants, the name of that unit — for example `sites`."
+milestones,id,integer,No,Yes,No,,Surrogate primary key — the AACT-assigned row id.
+milestones,nct_id,text,Yes,No,Yes,studies(nct_id),ClinicalTrials.gov identifier (NCT number) of the trial this row belongs to.
+milestones,result_group_id,integer,Yes,No,Yes,result_groups(id),Foreign key to `result_groups`.
+milestones,ctgov_group_code,text,Yes,No,No,,A code marking the arm or comparison group this row reports on. `result_group_id` is the foreign key to that group's full definition in `result_groups`.
+milestones,title,text,Yes,No,No,,"The participant-flow milestone this row counts — for example `STARTED`, `COMPLETED`, or `NOT_COMPLETED`."
+milestones,period,text,Yes,No,No,,The flow period this milestone belongs to — for example `Overall Study` or a specific period.
+milestones,description,text,Yes,No,No,,"Free-text note about the milestone, when provided. Blank when none."
+milestones,count,integer,Yes,No,No,,"Number of participants reaching this milestone, in this group."
+milestones,milestone_description,text,Yes,No,No,,"A note about the milestone, when the label needs explanation."
+milestones,count_units,text,Yes,No,No,,"The unit the milestone count is expressed in, when it is not participants."
+drop_withdrawals,id,integer,No,Yes,No,,Surrogate primary key — the AACT-assigned row id.
+drop_withdrawals,nct_id,text,Yes,No,Yes,studies(nct_id),ClinicalTrials.gov identifier (NCT number) of the trial this row belongs to.
+drop_withdrawals,result_group_id,integer,Yes,No,Yes,result_groups(id),Foreign key to `result_groups`.
+drop_withdrawals,ctgov_group_code,text,Yes,No,No,,A code marking the arm or comparison group this row reports on. `result_group_id` is the foreign key to that group's full definition in `result_groups`.
+drop_withdrawals,period,text,Yes,No,No,,The flow period this row belongs to — for example `Overall Study` or a specific study period.
+drop_withdrawals,reason,text,Yes,No,No,,"The reason participants did not complete the period — for example withdrawal by subject, an adverse event, or lost to follow-up."
+drop_withdrawals,count,integer,Yes,No,No,,"Number of participants who did not complete the period for this reason, in this group."
+drop_withdrawals,drop_withdraw_comment,text,Yes,No,No,,"A brief description of the reason for non-completion, if ""Other"" Reason Not Completed Type is selected."
+drop_withdrawals,reason_comment,text,Yes,No,No,,Free-text note expanding on why participants dropped out or withdrew. Blank when none.
+drop_withdrawals,count_units,integer,Yes,No,No,,"Unit for the count when it is not a simple participant count (e.g. eyes, lesions). Blank when participants."
+result_groups,id,integer,No,Yes,No,,Surrogate primary key — the AACT-assigned row id.
+result_groups,nct_id,text,Yes,No,Yes,studies(nct_id),ClinicalTrials.gov identifier (NCT number) of the trial this row belongs to.
+result_groups,ctgov_group_code,text,Yes,No,No,,"A code identifying this arm or comparison group within the study's reported results (e.g. `BG000` for a baseline group, `OG001` for an outcome group). Other results tables reference it through `result_group_id`."
+result_groups,result_type,text,Yes,No,No,,"Which results section this group is defined for — e.g. `Baseline`, `Outcome`, `Participant Flow`, `Reported Event`."
+result_groups,title,text,Yes,No,No,,Short label for the arm/group as shown in the results — e.g. 'Control Group'.
+result_groups,description,text,Yes,No,No,,Description of the arm/group and what its participants received.
+result_groups,outcome_id,integer,Yes,No,Yes,outcomes(id),Foreign key to `outcomes`.

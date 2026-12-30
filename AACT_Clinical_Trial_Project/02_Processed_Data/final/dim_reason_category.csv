@@ -1,0 +1,14 @@
+reason_category,reason_group,sort_order
+Adverse event / safety,Safety & efficacy,1
+Lack of efficacy / progression,Safety & efficacy,2
+Death,Safety & efficacy,3
+Pregnancy,Safety & efficacy,4
+Withdrawal by subject,Participant-driven,5
+Personal / logistical,Participant-driven,6
+Lost to follow-up,Participant-driven,7
+Physician / investigator decision,Clinician & protocol,8
+Protocol violation / eligibility,Clinician & protocol,9
+Not treated after randomisation,Clinician & protocol,10
+Study / sponsor / administrative,Study-level,11
+Other / unspecified,Unclassified,12
+Reason not reported,Unclassified,13
